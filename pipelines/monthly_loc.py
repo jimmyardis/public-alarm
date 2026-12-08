@@ -15,6 +15,8 @@ def count(p,root):
         digest=hashlib.sha256(raw).hexdigest(); raw_file=digest+'.raw.json'; (root/raw_file).write_bytes(raw)
         receipt={'url':url,'sha256':digest,'raw_file':raw_file,'retrieved_at':datetime.datetime.now(datetime.timezone.utc).isoformat()};path.write_text(json.dumps(receipt,indent=2))
     data=json.loads(raw); n=data['pagination']['of']
+    if any(not p['start_date'] <= row.get('date', '') <= p['end_date'] for row in data['results']):
+        raise ValueError('Archive returned pages outside the requested month')
     if not isinstance(n,int) or not 0<=n<100000: raise ValueError('invalid or capped count')
     return n,key
 

@@ -1,0 +1,2 @@
+# Status
+Baseline 965b8e4b22ad637c6097999169a18311e69810b7 contained 17 program rows and six leads. The consolidated branch restores 78 provisional episodes and adds one separately identified NBC special with two contemporary sources. Five leads await identification. Public belief, reviewed airtime and historical attention series remain unmeasured.
