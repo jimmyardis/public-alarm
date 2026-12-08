@@ -1,0 +1,20 @@
+name: Historical attention pilot
+on: workflow_dispatch
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests
+      - run: |
+          python -m pipelines.monthly_loc --lccn sn83045462 --term bolshevism --year 1919 --output runs/pilot
+          python -m pipelines.discover runs/pilot/monthly.csv --output runs/pilot/candidates.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: historical-pilot
+          path: runs/

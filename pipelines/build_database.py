@@ -1,0 +1,38 @@
+"""Build a queryable research database from the versioned source files."""
+import csv
+import os
+from pathlib import Path
+import sqlite3
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def build(destination):
+    destination = Path(destination)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    fd, temp = tempfile.mkstemp(dir=destination.parent)
+    os.close(fd)
+    try:
+        conn = sqlite3.connect(temp)
+        try:
+            for name in ("ontology/schema.sql", "ontology/broadcast.sql"):
+                conn.executescript((ROOT / name).read_text(encoding="utf-8"))
+            for table, file in (("episode", "episodes"), ("program", "programs")):
+                with (ROOT / f"data/{file}.csv").open(encoding="utf-8", newline="") as src:
+                    rows = csv.DictReader(src)
+                    columns = ", ".join(rows.fieldnames)
+                    values = ", ".join(":" + key for key in rows.fieldnames)
+                    conn.executemany(f"INSERT INTO {table} ({columns}) VALUES ({values})", rows)
+            conn.executescript((ROOT / "data/broadcast_records.sql").read_text(encoding="utf-8"))
+            if conn.execute("PRAGMA integrity_check").fetchone() != ("ok",):
+                raise ValueError("Database failed integrity check")
+        finally:
+            conn.close()
+        os.replace(temp, destination)
+    finally:
+        Path(temp).unlink(missing_ok=True)
+
+
+if __name__ == "__main__":
+    build(ROOT / "runs/atlas.sqlite")
