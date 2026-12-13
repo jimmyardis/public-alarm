@@ -21,13 +21,14 @@ def count(p,root):
     return n,key
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--lccn',required=True);p.add_argument('--term',required=True);p.add_argument('--year',type=int,required=True);p.add_argument('--output',required=True);a=p.parse_args();root=pathlib.Path(a.output);root.mkdir(parents=True,exist_ok=True)
+    p=argparse.ArgumentParser();p.add_argument('--lccn',required=True);p.add_argument('--term',required=True);p.add_argument('--year',type=int,required=True);p.add_argument('--output',required=True);p.add_argument('--month',type=int,choices=range(1,13),help='Collect one month of the specified year');a=p.parse_args();root=pathlib.Path(a.output);root.mkdir(parents=True,exist_ok=True)
     rows=[]
-    for y in [a.year-1,a.year]:
-        for m in range(1,13):
+    for y in ([a.year] if a.month else [a.year-1,a.year]):
+        for m in ([a.month] if a.month else range(1,13)):
             d,dr=count(params(y,m,a.lccn),root);n,nr=count(params(y,m,a.lccn,a.term),root)
             if n>d: raise ValueError('inconsistent matched counts')
             rows.append(dict(term=a.term,panel=a.lccn,month=f'{y:04d}-{m:02d}',hits=n,pages=d,receipt=nr+';'+dr))
-    with (root/'monthly.csv').open('w') as f:
+    filename = f'monthly-{a.year:04d}-{a.month:02d}.csv' if a.month else 'monthly.csv'
+    with (root/filename).open('w', newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
 if __name__=='__main__':main()

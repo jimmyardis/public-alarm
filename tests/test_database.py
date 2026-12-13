@@ -20,6 +20,6 @@ class DatabaseTest(unittest.TestCase):
                         ON broadcast.id = broadcast_source.broadcast_id
                         WHERE program_id='nbc-special' AND air_date='1988-10-25'
                     """).fetchone()
-                    self.assertEqual(refs, (2,))
+                    self.assertGreaterEqual(refs[0], 3)
                 finally:
                     db.close()

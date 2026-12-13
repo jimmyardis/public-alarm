@@ -1,2 +1,4 @@
 # Handoff
 Use autonomous-research-phase-1. Read STATUS.md, BLOCKERS.md and ROADMAP.md. Run python -m unittest discover -s tests and python -m pipelines.build_database from the checkout. Open index.html for the year filter and the linked broadcast record. Begin with the single-month validation in ROADMAP.md. Check RESEARCH_LOG.md before resolving another lead.
+
+Run python -m pipelines.monthly_loc --year 1918 --month 1 --term influenza --lccn sn83045462 --output runs/pilot to reproduce the cached rejection. Reconcile the remaining January issues and editions against the nine dated checks in research/evening-star-1918-01-issue-checks.csv. Retrieve the applicable Chronicling America bulk OCR batch if the search API remains unavailable. Audit keyword hits against page scans. Use local listings when reconstructing NBC affiliate schedules.
