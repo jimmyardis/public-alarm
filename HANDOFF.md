@@ -6,3 +6,5 @@ Run python -m pipelines.monthly_loc --year 1918 --month 1 --term influenza --lcc
 The American Stories pilot is complete. Run python -m pipelines.american_stories_pilot to rebuild the scan CSV from cached or remote article records. Open newspaper-audit.html. Retrieve the original January 18 image 18 for visual review, reconcile the January 1 gap and check remaining editions, then compare full-page OCR to the article extraction.
 
 December 18. The first local daytime grid is in schedule_grid and schedule_listing. Cross-check printed page 9C against the scan, then seek date-specific listings from the same market. Keep the grid separate from broadcast and sampling_frame counts.
+
+For the NewsHour pilot, check missing dates against other catalog indexes. Inspect data/newshour.sql and sample_coverage. Verify the October 11 full transcript if accessible. A separate high-priority task is testing the NBC special claims against contemporary and later investigative sources.

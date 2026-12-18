@@ -26,6 +26,7 @@ def build(destination):
                     conn.executemany(f"INSERT INTO {table} ({columns}) VALUES ({values})", rows)
             conn.executescript((ROOT / "data/broadcast_records.sql").read_text(encoding="utf-8"))
             conn.executescript((ROOT / "data/schedule_records.sql").read_text(encoding="utf-8"))
+            conn.executescript((ROOT / "data/newshour.sql").read_text(encoding="utf-8"))
             if conn.execute("PRAGMA integrity_check").fetchone() != ("ok",):
                 raise ValueError("Database failed integrity check")
         finally:

@@ -37,3 +37,23 @@ class DatabaseTest(unittest.TestCase):
                 self.assertEqual(counts, (7, 6))
             finally:
                 db.close()
+
+    def test_sample_distinguishes_partial_review_and_missing_dates(self):
+        with tempfile.TemporaryDirectory() as folder:
+            destination = Path(folder) / "atlas.sqlite"
+            build(destination)
+            db = sqlite3.connect(destination)
+            try:
+                db.execute("PRAGMA foreign_keys=ON")
+                coverage = db.execute("""
+                    SELECT targets, located, partial_reviews, full_reviews
+                    FROM sample_coverage WHERE panel_id='fall-1988-pilot'
+                """).fetchone()
+                self.assertEqual(coverage, (5, 2, 2, 0))
+                with self.assertRaises(sqlite3.IntegrityError):
+                    db.execute("""
+                        UPDATE sample_target SET broadcast_id='nh-19881011'
+                        WHERE target_date='1988-10-19'
+                    """)
+            finally:
+                db.close()
