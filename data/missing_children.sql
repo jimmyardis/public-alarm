@@ -33,3 +33,33 @@ SELECT 'nis2-' || id, 'apa-0079', 'nismart-' || source, locator, 1999,
        CASE WHEN id='nonfamily-reported' THEN 'Very small sample. Authors flag estimate and interval as unreliable.' END
 FROM estimates;
 COMMIT;
+
+BEGIN;
+INSERT INTO source (id,url,publisher,published_at,retrieved_at) VALUES
+('pell-19810611','https://www.govinfo.gov/content/pkg/GPO-CRECB-1981-pt9/pdf/GPO-CRECB-1981-pt9-7-1.pdf#page=95','Congressional Record, Senate','1981-06-11','2026-12-18'),
+('monitor-19811216','https://www.csmonitor.com/1981/1216/121638.html','The Christian Science Monitor','1981-12-16','2026-12-18'),
+('monitor-19831021','https://www.csmonitor.com/layout/set/amphtml/1983/1021/102149.html','The Christian Science Monitor','1983-10-21','2026-12-18'),
+('marriott-19840604','https://www.govinfo.gov/content/pkg/GPO-CRECB-1984-pt11/pdf/GPO-CRECB-1984-pt11-3.pdf#page=13','Congressional Record, House','1984-06-04','2026-12-18');
+INSERT INTO claim VALUES
+('pell-disappearances','apa-0079','pell-19810611',
+ 'Senator Pell attributed to HHS an estimate of about 50,000 annual disappearances among children under 17, excluding runaways and parental custody abductions.',
+ '1981-06-11','attributed estimate'),
+('simon-disappearances','apa-0079','monitor-19811216',
+ 'The Monitor attributed to Representative Simon an estimate of about 50,000 annual disappearances apart from runaways and parental abductions.',
+ '1981-12-16','reported estimate'),
+('monitor-strangers','apa-0079','monitor-19831021',
+ 'The Monitor described 50,000 annual stranger abductions as a commonly circulated figure.',
+ '1983-10-21','reported estimate'),
+('marriott-disappearances','apa-0079','marriott-19840604',
+ 'Representative Marriott said that 50,000 children vanished each year. His remarks separately enumerated parental abductions.',
+ '1984-06-04','legislative statement');
+INSERT INTO provenance VALUES
+('missing-pell-monitor','pell-19810611','monitor-19811216','parallel wording',
+ 'Pell opening under Missing Children: The Need for a Stronger Federal Role. Monitor paragraph naming Paul Simon. Distinct stated attributions. No transmission established.'),
+('missing-monitor-scope','monitor-19811216','monitor-19831021','shared number, changed scope',
+ 'Compare Paul Simon paragraph with the 1983 passage on commonly used figures. The latter specifies strangers. No citation chain established.'),
+('missing-monitor-house','monitor-19831021','marriott-19840604','shared number, changed scope',
+ 'House page 14793, Marriott on H.R. 4971. The numerical match does not show that Marriott relied on the Monitor.'),
+('missing-house-column','marriott-19840604','goodman-1985-missing','shared number, changed scope',
+ 'Compare House page 14793 with the Goodman paragraph on media statistics. No evidence of direct uptake.');
+COMMIT;

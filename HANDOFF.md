@@ -12,3 +12,5 @@ For the NewsHour pilot, check missing dates against other catalog indexes. Inspe
 NBC case. The episode ledger now includes the conditional claim reported by Tom Shales. Verify speaker, context and timing against the recording before adding a broadcast_claim. Query claim joined to evidence using claim.id = evidence.claim_id to inspect the two later assessments.
 
 After source edits run python -m pipelines.export_site before the tests and database rebuild. Inspect missing-children.html for the first benchmark table. Trace the 1985 column's reported figures to their earliest attributable sources and look for comparable study definitions before testing changes over time.
+
+The June 1981 Pell statement is the earliest use of 50,000 found in this pass. Treat the Monitor attributions as indexed excerpts. Seek the HHS calculation or Paul Simon committee files. The comparison links in provenance do not establish copying.

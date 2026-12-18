@@ -271,6 +271,16 @@ const episodes = [
     "evidence_status": "unreviewed"
   },
   {
+    "id": "apa-0079",
+    "start_year": 1981,
+    "end_year": 2002,
+    "title": "Missing children and stranger danger",
+    "topic": "crime",
+    "status": "candidate",
+    "date_precision": "year",
+    "evidence_status": "partial"
+  },
+  {
     "id": "apa-0028",
     "start_year": 1982,
     "end_year": 1982,
@@ -299,16 +309,6 @@ const episodes = [
     "status": "candidate",
     "date_precision": "year",
     "evidence_status": "unreviewed"
-  },
-  {
-    "id": "apa-0079",
-    "start_year": 1984,
-    "end_year": 2002,
-    "title": "Missing children and stranger danger",
-    "topic": "crime",
-    "status": "candidate",
-    "date_precision": "year",
-    "evidence_status": "partial"
   },
   {
     "id": "apa-0031",
