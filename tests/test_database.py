@@ -23,3 +23,17 @@ class DatabaseTest(unittest.TestCase):
                     self.assertGreaterEqual(refs[0], 3)
                 finally:
                     db.close()
+
+    def test_channel_listings_preserve_multiple_outlets(self):
+        with tempfile.TemporaryDirectory() as folder:
+            destination = Path(folder) / "atlas.sqlite"
+            build(destination)
+            db = sqlite3.connect(destination)
+            try:
+                counts = db.execute("""
+                    SELECT count(*), count(DISTINCT program_id)
+                    FROM schedule_listing WHERE grid_id='island-reporter-19930702-9c'
+                """).fetchone()
+                self.assertEqual(counts, (7, 6))
+            finally:
+                db.close()

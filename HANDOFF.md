@@ -4,3 +4,5 @@ Use autonomous-research-phase-1. Read STATUS.md, BLOCKERS.md and ROADMAP.md. Run
 Run python -m pipelines.monthly_loc --year 1918 --month 1 --term influenza --lccn sn83045462 --output runs/pilot to reproduce the cached rejection. Reconcile the remaining January issues and editions against the nine dated checks in research/evening-star-1918-01-issue-checks.csv. Retrieve the applicable Chronicling America bulk OCR batch if the search API remains unavailable. Audit keyword hits against page scans. Use local listings when reconstructing NBC affiliate schedules.
 
 The American Stories pilot is complete. Run python -m pipelines.american_stories_pilot to rebuild the scan CSV from cached or remote article records. Open newspaper-audit.html. Retrieve the original January 18 image 18 for visual review, reconcile the January 1 gap and check remaining editions, then compare full-page OCR to the article extraction.
+
+December 18. The first local daytime grid is in schedule_grid and schedule_listing. Cross-check printed page 9C against the scan, then seek date-specific listings from the same market. Keep the grid separate from broadcast and sampling_frame counts.
