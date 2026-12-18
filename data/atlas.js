@@ -791,6 +791,308 @@ const episodes = [
     "evidence_status": "unreviewed"
   }
 ];
+const annualEstimates = [
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1976,
+    "value": 1903.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1977,
+    "value": 1771.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1978,
+    "value": 1709.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1979,
+    "value": 1996.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1980,
+    "value": 2087.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1981,
+    "value": 1940.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1982,
+    "value": 1734.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1983,
+    "value": 1557.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1984,
+    "value": 1359.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1985,
+    "value": 1545.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1986,
+    "value": 1851.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1987,
+    "value": 1867.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1988,
+    "value": 2421.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1989,
+    "value": 2638.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1990,
+    "value": 3428.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1991,
+    "value": 3777.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1992,
+    "value": 3827.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1993,
+    "value": 4320.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1994,
+    "value": 4384.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1995,
+    "value": 3653.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1996,
+    "value": 3126.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1997,
+    "value": 2677.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1998,
+    "value": 2133.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 1999,
+    "value": 1736.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 2000,
+    "value": 1533.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 2001,
+    "value": 1512.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 2002,
+    "value": 1477.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 2003,
+    "value": 1474.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 2004,
+    "value": 1546.0
+  },
+  {
+    "series_id": "bjs-teen-count",
+    "year": 2005,
+    "value": 1612.0
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1976,
+    "value": 11.4
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1977,
+    "value": 10.7
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1978,
+    "value": 10.5
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1979,
+    "value": 12.4
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1980,
+    "value": 13.0
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1981,
+    "value": 12.2
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1982,
+    "value": 11.1
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1983,
+    "value": 10.2
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1984,
+    "value": 9.2
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1985,
+    "value": 10.5
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1986,
+    "value": 12.7
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1987,
+    "value": 12.9
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1988,
+    "value": 16.8
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1989,
+    "value": 18.5
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1990,
+    "value": 25.7
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1991,
+    "value": 28.1
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1992,
+    "value": 28.0
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1993,
+    "value": 31.3
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1994,
+    "value": 31.2
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1995,
+    "value": 25.1
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1996,
+    "value": 21.0
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1997,
+    "value": 17.5
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1998,
+    "value": 13.7
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 1999,
+    "value": 11.1
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 2000,
+    "value": 9.5
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 2001,
+    "value": 9.3
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 2002,
+    "value": 9.0
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 2003,
+    "value": 8.8
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 2004,
+    "value": 9.1
+  },
+  {
+    "series_id": "bjs-teen-rate",
+    "year": 2005,
+    "value": 9.3
+  }
+];
 const benchmarks = [
   {
     "id": "nis2-all-caretaker",

@@ -2,3 +2,5 @@
 Retain the six original leads for provenance. Count lead-001 as resolved and give the NBC special its own program identifier. Inclusion is purposive. It cannot establish the prevalence of the topic.
 
 December 18. Added public television as a separate comparison panel. A target is a research lookup, with no presumption of transmission. Retain unlocated dates in the denominator for retrieval coverage only. The sample is purposive. Count transcript excerpts separately from entire program reviews. Leave length blank because catalog asset runtimes may include production material.
+
+December 18. The forecast comparison uses Fox's approximate prose and preserves his assumptions. A numeric point error applies only to an exact point forecast. DiIulio's attributed statement lacks a precise baseline and refers to people, so only a proxy comparison is recorded. Both source series use criminal justice records. Their agreement does not independently identify changes in all youth violence.

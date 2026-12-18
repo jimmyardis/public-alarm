@@ -14,3 +14,5 @@ NBC case. The episode ledger now includes the conditional claim reported by Tom 
 After source edits run python -m pipelines.export_site before the tests and database rebuild. Inspect missing-children.html for the first benchmark table. Trace the 1985 column's reported figures to their earliest attributable sources and look for comparable study definitions before testing changes over time.
 
 The June 1981 Pell statement is the earliest use of 50,000 found in this pass. Treat the Monitor attributions as indexed excerpts. Seek the HHS calculation or Paul Simon committee files. The comparison links in provenance do not establish copying.
+
+For youth crime, inspect SELECT * FROM forecast_review and the four-offense arrest rows in outcome. Next look for a contemporaneous local treatment of the forecasts, an independent youth victimization benchmark and dated state policy changes. Do not label the homicide data as gang offenses.
