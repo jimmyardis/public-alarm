@@ -8,3 +8,5 @@ The American Stories pilot is complete. Run python -m pipelines.american_stories
 December 18. The first local daytime grid is in schedule_grid and schedule_listing. Cross-check printed page 9C against the scan, then seek date-specific listings from the same market. Keep the grid separate from broadcast and sampling_frame counts.
 
 For the NewsHour pilot, check missing dates against other catalog indexes. Inspect data/newshour.sql and sample_coverage. Verify the October 11 full transcript if accessible. A separate high-priority task is testing the NBC special claims against contemporary and later investigative sources.
+
+NBC case. The episode ledger now includes the conditional claim reported by Tom Shales. Verify speaker, context and timing against the recording before adding a broadcast_claim. Query claim joined to evidence using claim.id = evidence.claim_id to inspect the two later assessments.
