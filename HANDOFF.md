@@ -10,3 +10,5 @@ December 18. The first local daytime grid is in schedule_grid and schedule_listi
 For the NewsHour pilot, check missing dates against other catalog indexes. Inspect data/newshour.sql and sample_coverage. Verify the October 11 full transcript if accessible. A separate high-priority task is testing the NBC special claims against contemporary and later investigative sources.
 
 NBC case. The episode ledger now includes the conditional claim reported by Tom Shales. Verify speaker, context and timing against the recording before adding a broadcast_claim. Query claim joined to evidence using claim.id = evidence.claim_id to inspect the two later assessments.
+
+After source edits run python -m pipelines.export_site before the tests and database rebuild. Inspect missing-children.html for the first benchmark table. Trace the 1985 column's reported figures to their earliest attributable sources and look for comparable study definitions before testing changes over time.

@@ -8,3 +8,5 @@ January transcription pilot completed across 31 dates, with 628 represented scan
 December 18. Seven Sanibel schedule listings across six daytime programs are in the database and broadcast archive. No individual airing inferred.
 
 NewsHour pilot. Two of five target dates have archived transcripts with partial review. Two forecasts coded from the October 19, 1988 interview. No full-program reviews. Inspect sample_coverage in runs/atlas.sqlite.
+
+December 18. The missing-children case adds candidate apa-0079 and 13 NISMART-2 estimates. The live CSV now has 79 candidates. The study uses 1999 as a reference year for multiple collection periods. The archived SQLite snapshot still has 78.

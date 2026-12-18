@@ -14,7 +14,7 @@ class DatabaseTest(unittest.TestCase):
                 db = sqlite3.connect(destination)
                 try:
                     self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
-                    self.assertEqual(db.execute("SELECT count(*) FROM episode WHERE status='candidate'").fetchone(), (78,))
+                    self.assertEqual(db.execute("SELECT count(*) FROM episode WHERE status='candidate'").fetchone(), (79,))
                     refs = db.execute("""
                         SELECT count(*) FROM broadcast_source JOIN broadcast
                         ON broadcast.id = broadcast_source.broadcast_id

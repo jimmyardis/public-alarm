@@ -16,7 +16,10 @@ def build(destination):
     try:
         conn = sqlite3.connect(temp)
         try:
-            for name in ("ontology/schema.sql", "ontology/broadcast.sql", "ontology/schedule.sql"):
+            for name in (
+                "ontology/schema.sql", "ontology/broadcast.sql",
+                "ontology/schedule.sql", "ontology/benchmark.sql",
+            ):
                 conn.executescript((ROOT / name).read_text(encoding="utf-8"))
             for table, file in (("episode", "episodes"), ("program", "programs")):
                 with (ROOT / f"data/{file}.csv").open(encoding="utf-8", newline="") as src:
@@ -24,9 +27,11 @@ def build(destination):
                     columns = ", ".join(rows.fieldnames)
                     values = ", ".join(":" + key for key in rows.fieldnames)
                     conn.executemany(f"INSERT INTO {table} ({columns}) VALUES ({values})", rows)
-            conn.executescript((ROOT / "data/broadcast_records.sql").read_text(encoding="utf-8"))
-            conn.executescript((ROOT / "data/schedule_records.sql").read_text(encoding="utf-8"))
-            conn.executescript((ROOT / "data/newshour.sql").read_text(encoding="utf-8"))
+            for name in (
+                "broadcast_records.sql", "schedule_records.sql",
+                "newshour.sql", "missing_children.sql",
+            ):
+                conn.executescript((ROOT / "data" / name).read_text(encoding="utf-8"))
             if conn.execute("PRAGMA integrity_check").fetchone() != ("ok",):
                 raise ValueError("Database failed integrity check")
         finally:
