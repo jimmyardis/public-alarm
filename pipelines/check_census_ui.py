@@ -42,6 +42,19 @@ def check(browser, db, width):
     conflict.locator("summary").click()
     assert "frequency conflict" in conflict.inner_text()
     assert page.evaluate("document.documentElement.scrollWidth") <= width
+    network = page.locator("#network-table tbody")
+    assert network.locator("tr").count() == 14
+    page.locator("#try-wswn").click()
+    assert network.locator("tr").count() == 4
+    assert "WSWN 900 AM" in network.inner_text() and "WSWN 93.5 FM" in network.inner_text()
+    page.select_option("#group-network", "signal")
+    assert network.locator("tr").count() == 2
+    page.locator("#network-reset").click()
+    assert network.locator("tr").count() == 76
+    page.fill("#network-query", "West Palm Beach")
+    assert network.locator("a").count() == 4
+    assert network.locator("a").last.get_attribute("href").endswith("#page=169")
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
     with page.expect_download() as event:
         page.locator("#download").click()
     assert json.loads(event.value.path().read_bytes()) == census.dataset(db)

@@ -212,3 +212,74 @@ function compareRosters(comparison) {
   cite(container, secondary.source_id);
 }
 census.roster_comparison.forEach(compareRosters);
+
+function showDistribution() {
+  const panels = ['net88', 'net89'];
+  const dial = d => d.call_sign + ' ' + (d.band === 'FM' ? d.frequency_khz / 1000 : d.frequency_khz) + ' ' + d.band;
+  const pageSource = d => census.distribution_page.find(p => p.panel === d.panel && p.page === d.page).source_id;
+  const evidence = byId('network-sources');
+  for (const panel of panels) {
+    const info = census.distribution_panel.find(p => p.id === panel);
+    const counts = census.distribution_counts.find(c => c.panel === panel);
+    const tr = byId('network-counts').insertRow();
+    add(tr, 'th', info.season);
+    for (const field of ['listings','places','calls','dial_labels','matched_labels']) add(tr, 'td', counts[field]);
+    add(evidence, 'strong', info.season + ' / ' + info.service);
+    const pages = census.distribution_page.filter(p => p.panel === panel);
+    for (const source of new Set(pages.map(p => p.source_id))) cite(evidence, source);
+    for (const signal of census.distribution_signals.filter(s => s.panel === panel && s.entity_id)) {
+      add(evidence, 'div', dial(signal) + ' / ' + signal.places + ' places. ' + signal.rationale);
+      cite(evidence, signal.identity_source);
+    }
+  }
+  const group = byId('group-network');
+  const filter = byId('network-filter');
+  const query = byId('network-query');
+  const table = byId('network-table');
+  function compare() {
+    const byPlace = group.value === 'place';
+    const term = query.value.toLowerCase().trim();
+    table.tHead.rows[0].cells[0].textContent = byPlace ? 'Place' : 'Dial label';
+    const body = table.tBodies[0];
+    body.replaceChildren();
+    const groups = new Map();
+    for (const listing of census.distribution_listing) {
+      const column = panels.indexOf(listing.panel);
+      if (column < 0) continue;
+      const key = byPlace ? listing.place_label : dial(listing);
+      if (!groups.has(key)) groups.set(key, [[], []]);
+      groups.get(key)[column].push(listing);
+    }
+    const label = d => byPlace ? dial(d) : d.place_label;
+    const signature = rows => JSON.stringify(rows.map(label).sort());
+    for (const key of [...groups.keys()].sort()) {
+      const columns = groups.get(key);
+      if (filter.value === 'changed' && signature(columns[0]) === signature(columns[1])) continue;
+      if (term && !columns.flat().some(d => (d.place_label + ' ' + dial(d)).toLowerCase().includes(term))) continue;
+      const tr = body.insertRow();
+      add(tr, 'th', key).scope = 'row';
+      for (const rows of columns) {
+        const cell = tr.insertCell();
+        if (!rows.length) cell.textContent = '\u2014';
+        for (const d of rows) {
+          const line = add(cell, 'div', label(d) + ' ');
+          const link = add(line, 'a', 'p. ' + d.page + ', line ' + d.line_no);
+          link.href = sources.get(pageSource(d)).url;
+        }
+      }
+    }
+    byId('network-status').textContent = body.rows.length + ' of ' + groups.size +
+      (byPlace ? ' place labels' : ' dial labels') + ' shown across both editions.';
+  }
+  for (const control of [group, filter, query]) control.oninput = compare;
+  function lookup(term) {
+    query.value = term;
+    filter.value = 'all';
+    group.value = 'place';
+    compare();
+  }
+  byId('try-wswn').onclick = () => lookup('WSWN');
+  byId('network-reset').onclick = () => lookup('');
+  compare();
+}
+showDistribution();

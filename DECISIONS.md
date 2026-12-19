@@ -8,3 +8,5 @@ December 18. The forecast comparison uses Fox's approximate prose and preserves 
 Count continuing outlets separately from names, licenses, programming, owners and appearances. A merger creates a successor in the pilot. Geography and relationships require explicit period evidence. No inferred continuity across an observation gap. Purposive samples support internal accounting only.
 
 December 19. Annual sports guide comparison retains all entries on both sides. Agreement means identity and channel agree, even across network changes. A listed contact city is distinct from a city of license. Program carriage joins program IDs and census outlets only in the full Atlas database, preserving the standalone census export.
+
+Keep advertised distribution separate from outlet presence, station contact and confirmed carriage. Retain source labels before geocoding. A printed place can be a resort, neighborhood or region. Do not count distinct place names as broadcast markets. Network sizes phrased as strict lower bounds are encoded as the smallest compatible integers and never used as completeness denominators.

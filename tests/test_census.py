@@ -130,3 +130,28 @@ class CensusTest(unittest.TestCase):
         self.db.execute("UPDATE roster_comparison SET primary_frame='fl-team88' WHERE id='am-1988'")
         with self.assertRaisesRegex(ValueError, 'ambiguous'):
             census.validate(self.db)
+
+    def test_network_units(self):
+        self.assertEqual(self.db.execute("""
+            SELECT * FROM distribution_counts ORDER BY panel
+        """).fetchall(), [('net88',79,75,28,28,1,1), ('net89',79,75,29,30,1,1)])
+        self.assertEqual(self.db.execute("""
+            SELECT band,frequency_khz,places FROM distribution_signals
+            WHERE panel='net89' AND call_sign='WSWN' ORDER BY band
+        """).fetchall(), [('AM',900,2), ('FM',93500,2)])
+        self.assertEqual(dict(self.db.execute("""
+            SELECT finding,count(*) FROM distribution_changes GROUP BY finding
+        """)), {'same':62,'changed':12,'1988 only':1,'1989 only':1})
+        self.assertEqual(self.db.execute("""
+            SELECT places,entity_id FROM distribution_signals WHERE call_sign='WIOD'
+        """).fetchall(), [(6,'wiod'),(6,'wiod')])
+
+    def test_distribution_pages_are_complete(self):
+        self.db.execute("DELETE FROM distribution_listing WHERE page=331 AND line_no=7")
+        with self.assertRaisesRegex(ValueError, 'incomplete distribution'):
+            census.validate(self.db)
+
+    def test_directory_match_has_to_be_contemporaneous(self):
+        self.db.execute("UPDATE distribution_match SET frame_id='mia-am88' WHERE panel='net89'")
+        with self.assertRaisesRegex(ValueError, 'unsubstantiated distribution'):
+            census.validate(self.db)

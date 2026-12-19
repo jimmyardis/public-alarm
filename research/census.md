@@ -61,3 +61,7 @@ Only top-level News Organizations labels enter these frames. Keep writer affilia
 ## Compare broadcast lists
 
 Match TV by call sign with a terminal -TV removed and by channel. Match AM by exact call sign and kHz. Require a reviewed entity match for agreement. Keep both sides, unmatched rows and conflicts. A discrepancy in dial position takes precedence over identity status in the comparison display. Inspect the underlying member before resolving it. Treat format labels as classifications by the source. Language, target audience and format are separate variables. The American Radio exercise includes the contiguous AM Stations section only. Separate ratings tables may include other stations and use different inclusion rules. Never infer audience coverage from a share of matching stations.
+
+## Distribution across places
+
+The network panel records each advertised place and dial option in source order. A second line under the same place inherits its label. Preserve call sign, band and integer kHz. Convert FM MHz by multiplying by 1,000. Distinguish a dial label, a call sign, a unique place label, a station identity and a measured audience. Compare exact sets by printed place and retain both one-sided lists. Record any place-name crosswalk separately before comparing renamed areas. The directory match currently requires same-season AM evidence, call, frequency and explicit review. A single confirmed identity can have many place listings and contributes once per panel to distinct outlets. No advertised place becomes a station address or an observed airing.

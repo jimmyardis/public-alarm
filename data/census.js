@@ -122,6 +122,36 @@ const census = {
       "rights": "Metadata and links only"
     },
     {
+      "id": "net88",
+      "title": "Miami Dolphins Media Guide, 1988",
+      "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1988-miami-dolphins-media-guide.pdf#page=157",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "Dolphins on the Air, printed pages 308 and 309. WIOD introduction and four columns of radio listings.",
+      "source_type": "listing",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "net89",
+      "title": "Miami Dolphins Media Guide, 1989",
+      "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1989-miami-dolphins-media-guide.pdf#page=168",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Dolphins on the Air, printed page 331. WIOD introduction and first two columns.",
+      "source_type": "listing",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "net89b",
+      "title": "Miami Dolphins Media Guide, 1989",
+      "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1989-miami-dolphins-media-guide.pdf#page=169",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Printed page 332. Two continuation columns above the WQBA heading.",
+      "source_type": "listing",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "news",
       "title": "Library of Congress, Washington Daily News",
       "url": "https://www.loc.gov/item/sn82016181/",
@@ -4264,6 +4294,2632 @@ const census = {
       "event_date": "1987-09-25",
       "event": "ceased publication",
       "source_id": "times-end"
+    }
+  ],
+  "distribution_panel": [
+    {
+      "id": "net88",
+      "season": 1988,
+      "service": "Dolphin Network",
+      "region_id": "fl",
+      "source_id": "net88",
+      "claimed_station_min": 36,
+      "claimed_market_min": 81
+    },
+    {
+      "id": "net89",
+      "season": 1989,
+      "service": "Dolphin Network",
+      "region_id": "fl",
+      "source_id": "net89",
+      "claimed_station_min": 36,
+      "claimed_market_min": 81
+    }
+  ],
+  "distribution_page": [
+    {
+      "panel": "net88",
+      "page": 308,
+      "expected_lines": 32,
+      "source_id": "net88"
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "expected_lines": 47,
+      "source_id": "net88"
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "expected_lines": 32,
+      "source_id": "net89"
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "expected_lines": 47,
+      "source_id": "net89b"
+    }
+  ],
+  "distribution_listing": [
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 1,
+      "place_label": "Apopka",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 2,
+      "place_label": "Arcadia",
+      "call_sign": "WVHG",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 3,
+      "place_label": "Atlantic Beach",
+      "call_sign": "WOKV",
+      "band": "AM",
+      "frequency_khz": 600
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 4,
+      "place_label": "Avon Park",
+      "call_sign": "WJCM",
+      "band": "AM",
+      "frequency_khz": 960
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 5,
+      "place_label": "Bartow",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 6,
+      "place_label": "Belle Glade",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 7,
+      "place_label": "Boca Raton",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 8,
+      "place_label": "Bonita Springs",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 9,
+      "place_label": "Bradenton",
+      "call_sign": "WBRD",
+      "band": "AM",
+      "frequency_khz": 1420
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 10,
+      "place_label": "Cape Coral",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 11,
+      "place_label": "Clearwater",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 12,
+      "place_label": "Clermont",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 13,
+      "place_label": "Clewiston",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 14,
+      "place_label": "Cocoa",
+      "call_sign": "WLRQ",
+      "band": "AM",
+      "frequency_khz": 1350
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 15,
+      "place_label": "Cocoa Beach",
+      "call_sign": "WLRQ",
+      "band": "AM",
+      "frequency_khz": 1350
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 16,
+      "place_label": "Crestview",
+      "call_sign": "WCNU",
+      "band": "AM",
+      "frequency_khz": 1010
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 17,
+      "place_label": "Daytona Beach",
+      "call_sign": "WNDB",
+      "band": "AM",
+      "frequency_khz": 1150
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 18,
+      "place_label": "Deland",
+      "call_sign": "WXVQ",
+      "band": "AM",
+      "frequency_khz": 1490
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 19,
+      "place_label": "Disney World",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 20,
+      "place_label": "Englewood",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 21,
+      "place_label": "Eustis",
+      "call_sign": "WEUS",
+      "band": "AM",
+      "frequency_khz": 1240
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 22,
+      "place_label": "Ft. Lauderdale",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 23,
+      "place_label": "Ft. Myers",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 24,
+      "place_label": "Ft. Pierce",
+      "call_sign": "WDKC",
+      "band": "AM",
+      "frequency_khz": 1330
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 25,
+      "place_label": "Gainesville",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 26,
+      "place_label": "Haines City",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 27,
+      "place_label": "Hollywood",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 28,
+      "place_label": "Jacksonville",
+      "call_sign": "WOKV",
+      "band": "AM",
+      "frequency_khz": 600
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 29,
+      "place_label": "Key West",
+      "call_sign": "WKIZ",
+      "band": "AM",
+      "frequency_khz": 1500
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 30,
+      "place_label": "Kissimmee",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 31,
+      "place_label": "La Belle",
+      "call_sign": "WVHG",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 308,
+      "line_no": 32,
+      "place_label": "Lake Butler",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 1,
+      "place_label": "Lake City",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 2,
+      "place_label": "Lakeland",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 3,
+      "place_label": "Lake Wales",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 4,
+      "place_label": "Leesburg",
+      "call_sign": "WEUS",
+      "band": "AM",
+      "frequency_khz": 1240
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 5,
+      "place_label": "Live Oak",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 6,
+      "place_label": "Macclenny",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 7,
+      "place_label": "Madison",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 8,
+      "place_label": "Marathon",
+      "call_sign": "WKIZ",
+      "band": "AM",
+      "frequency_khz": 1500
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 9,
+      "place_label": "Marco Island",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 10,
+      "place_label": "Melbourne",
+      "call_sign": "WLRQ",
+      "band": "AM",
+      "frequency_khz": 1350
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 11,
+      "place_label": "Miami",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 12,
+      "place_label": "Moore Haven",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 13,
+      "place_label": "Naples",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 14,
+      "place_label": "New Port Richey",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 15,
+      "place_label": "New Smyrna Beach",
+      "call_sign": "WNDB",
+      "band": "AM",
+      "frequency_khz": 1150
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 16,
+      "place_label": "Ocala",
+      "call_sign": "WTMC",
+      "band": "AM",
+      "frequency_khz": 1290
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 17,
+      "place_label": "Okeechobee",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 18,
+      "place_label": "Orlando",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 19,
+      "place_label": "Ormond Beach",
+      "call_sign": "WNDB",
+      "band": "AM",
+      "frequency_khz": 1150
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 20,
+      "place_label": "Palatka",
+      "call_sign": "WSUZ",
+      "band": "AM",
+      "frequency_khz": 800
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 21,
+      "place_label": "Palmetto",
+      "call_sign": "WBRD",
+      "band": "AM",
+      "frequency_khz": 1420
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 22,
+      "place_label": "Perry",
+      "call_sign": "WGKR",
+      "band": "AM",
+      "frequency_khz": 1310
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 23,
+      "place_label": "Plant City",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 24,
+      "place_label": "Ponte Vedra Beach",
+      "call_sign": "WOKV",
+      "band": "AM",
+      "frequency_khz": 600
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 25,
+      "place_label": "Port Charlotte",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 26,
+      "place_label": "Port Charlotte",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 27,
+      "place_label": "Punta Gorda",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 28,
+      "place_label": "Punta Gorda",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 29,
+      "place_label": "St. Augustine",
+      "call_sign": "WFOY",
+      "band": "AM",
+      "frequency_khz": 1240
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 30,
+      "place_label": "St. Petersburg",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 31,
+      "place_label": "Sanford",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 32,
+      "place_label": "Sarasota",
+      "call_sign": "WBRD",
+      "band": "AM",
+      "frequency_khz": 1420
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 33,
+      "place_label": "Sarasota",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 34,
+      "place_label": "Sebring",
+      "call_sign": "WJCM",
+      "band": "AM",
+      "frequency_khz": 960
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 35,
+      "place_label": "South Bay",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 36,
+      "place_label": "Starke",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 37,
+      "place_label": "Stuart",
+      "call_sign": "WSTU",
+      "band": "AM",
+      "frequency_khz": 1450
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 38,
+      "place_label": "Tampa",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 39,
+      "place_label": "Titusville",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 40,
+      "place_label": "Vero Beach",
+      "call_sign": "WTTB",
+      "band": "AM",
+      "frequency_khz": 1490
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 41,
+      "place_label": "Venice",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 42,
+      "place_label": "Wauchula",
+      "call_sign": "WAUC",
+      "band": "AM",
+      "frequency_khz": 1310
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 43,
+      "place_label": "West Palm Beach",
+      "call_sign": "WJNO",
+      "band": "AM",
+      "frequency_khz": 1230
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 44,
+      "place_label": "West Palm Beach",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 45,
+      "place_label": "Wildwood",
+      "call_sign": "WEUS",
+      "band": "AM",
+      "frequency_khz": 1240
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 46,
+      "place_label": "Winter Haven",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net88",
+      "page": 309,
+      "line_no": 47,
+      "place_label": "Winter Park",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 1,
+      "place_label": "Apopka",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 2,
+      "place_label": "Arcadia",
+      "call_sign": "WVHG",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 3,
+      "place_label": "Atlantic Beach",
+      "call_sign": "WOKV",
+      "band": "AM",
+      "frequency_khz": 600
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 4,
+      "place_label": "Avon Park",
+      "call_sign": "WJCM",
+      "band": "AM",
+      "frequency_khz": 960
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 5,
+      "place_label": "Bartow",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 6,
+      "place_label": "Belle Glade",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 7,
+      "place_label": "Boca Raton",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 8,
+      "place_label": "Bonita Springs",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 9,
+      "place_label": "Bradenton",
+      "call_sign": "WBRD",
+      "band": "AM",
+      "frequency_khz": 1420
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 10,
+      "place_label": "Cape Coral",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 11,
+      "place_label": "Clearwater",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 12,
+      "place_label": "Clermont",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 13,
+      "place_label": "Clewiston",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 14,
+      "place_label": "Cocoa",
+      "call_sign": "WLRQ",
+      "band": "AM",
+      "frequency_khz": 1350
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 15,
+      "place_label": "Cocoa Beach",
+      "call_sign": "WLRQ",
+      "band": "AM",
+      "frequency_khz": 1350
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 16,
+      "place_label": "Crestview",
+      "call_sign": "WCNU",
+      "band": "AM",
+      "frequency_khz": 1010
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 17,
+      "place_label": "Daytona Beach",
+      "call_sign": "WNDB",
+      "band": "AM",
+      "frequency_khz": 1150
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 18,
+      "place_label": "Deland",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 19,
+      "place_label": "Disney World",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 20,
+      "place_label": "Englewood",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 21,
+      "place_label": "Eustis",
+      "call_sign": "WKIQ",
+      "band": "AM",
+      "frequency_khz": 1240
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 22,
+      "place_label": "Ft. Lauderdale",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 23,
+      "place_label": "Ft. Myers",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 24,
+      "place_label": "Ft. Pierce",
+      "call_sign": "WIRA",
+      "band": "AM",
+      "frequency_khz": 1400
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 25,
+      "place_label": "Gainesville",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 26,
+      "place_label": "Haines City",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 27,
+      "place_label": "Hollywood",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 28,
+      "place_label": "Jacksonville",
+      "call_sign": "WOKV",
+      "band": "AM",
+      "frequency_khz": 600
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 29,
+      "place_label": "Key West",
+      "call_sign": "WKIZ",
+      "band": "AM",
+      "frequency_khz": 1500
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 30,
+      "place_label": "Kissimmee",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 31,
+      "place_label": "La Belle",
+      "call_sign": "WKZY",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net89",
+      "page": 331,
+      "line_no": 32,
+      "place_label": "Lake Butler",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 1,
+      "place_label": "Lake City",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 2,
+      "place_label": "Lakeland",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 3,
+      "place_label": "Lake Wales",
+      "call_sign": "WKZJ",
+      "band": "AM",
+      "frequency_khz": 1280
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 4,
+      "place_label": "Leesburg",
+      "call_sign": "WKIQ",
+      "band": "AM",
+      "frequency_khz": 1240
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 5,
+      "place_label": "Live Oak",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 6,
+      "place_label": "Macclenny",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 7,
+      "place_label": "Madison",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 8,
+      "place_label": "Marathon",
+      "call_sign": "WKIZ",
+      "band": "AM",
+      "frequency_khz": 1500
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 9,
+      "place_label": "Marco Island",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 10,
+      "place_label": "Melbourne",
+      "call_sign": "WLRQ",
+      "band": "AM",
+      "frequency_khz": 1350
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 11,
+      "place_label": "Miami",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 12,
+      "place_label": "Moore Haven",
+      "call_sign": "WSWN",
+      "band": "AM",
+      "frequency_khz": 900
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 13,
+      "place_label": "Naples",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 14,
+      "place_label": "New Port Richey",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 15,
+      "place_label": "New Smyrna Beach",
+      "call_sign": "WNDB",
+      "band": "AM",
+      "frequency_khz": 1150
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 16,
+      "place_label": "Ocala",
+      "call_sign": "WTMC",
+      "band": "AM",
+      "frequency_khz": 1290
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 17,
+      "place_label": "Okeechobee",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 18,
+      "place_label": "Orlando",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 19,
+      "place_label": "Ormond Beach",
+      "call_sign": "WNDB",
+      "band": "AM",
+      "frequency_khz": 1150
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 20,
+      "place_label": "Palatka",
+      "call_sign": "WSUZ",
+      "band": "AM",
+      "frequency_khz": 800
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 21,
+      "place_label": "Palmetto",
+      "call_sign": "WBRD",
+      "band": "AM",
+      "frequency_khz": 1420
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 22,
+      "place_label": "Pensacola",
+      "call_sign": "WFXT",
+      "band": "AM",
+      "frequency_khz": 980
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 23,
+      "place_label": "Plant City",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 24,
+      "place_label": "Ponte Vedra Beach",
+      "call_sign": "WOKV",
+      "band": "AM",
+      "frequency_khz": 600
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 25,
+      "place_label": "Port Charlotte",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 26,
+      "place_label": "Port Charlotte",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 27,
+      "place_label": "Punta Gorda",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 28,
+      "place_label": "Punta Gorda",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 29,
+      "place_label": "St. Augustine",
+      "call_sign": "WFOY",
+      "band": "AM",
+      "frequency_khz": 1240
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 30,
+      "place_label": "St. Petersburg",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 31,
+      "place_label": "Sanford",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 32,
+      "place_label": "Sarasota",
+      "call_sign": "WBRD",
+      "band": "AM",
+      "frequency_khz": 1420
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 33,
+      "place_label": "Sarasota",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 34,
+      "place_label": "Sebring",
+      "call_sign": "WJCM",
+      "band": "AM",
+      "frequency_khz": 960
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 35,
+      "place_label": "South Bay",
+      "call_sign": "WSWN",
+      "band": "AM",
+      "frequency_khz": 900
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 36,
+      "place_label": "Starke",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 37,
+      "place_label": "Stuart",
+      "call_sign": "WSTU",
+      "band": "AM",
+      "frequency_khz": 1450
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 38,
+      "place_label": "Tampa",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 39,
+      "place_label": "Titusville",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 40,
+      "place_label": "Vero Beach",
+      "call_sign": "WTTB",
+      "band": "AM",
+      "frequency_khz": 1490
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 41,
+      "place_label": "Venice",
+      "call_sign": "WBRD",
+      "band": "AM",
+      "frequency_khz": 1420
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 42,
+      "place_label": "Wauchula",
+      "call_sign": "WAUC",
+      "band": "AM",
+      "frequency_khz": 1310
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 43,
+      "place_label": "West Palm Beach",
+      "call_sign": "WJNO",
+      "band": "AM",
+      "frequency_khz": 1230
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 44,
+      "place_label": "West Palm Beach",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 45,
+      "place_label": "Wildwood",
+      "call_sign": "WTMC",
+      "band": "AM",
+      "frequency_khz": 1290
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 46,
+      "place_label": "Winter Haven",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430
+    },
+    {
+      "panel": "net89",
+      "page": 332,
+      "line_no": 47,
+      "place_label": "Winter Park",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990
+    }
+  ],
+  "distribution_signals": [
+    {
+      "panel": "net88",
+      "call_sign": "WAUC",
+      "band": "AM",
+      "frequency_khz": 1310,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WBRD",
+      "band": "AM",
+      "frequency_khz": 1420,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WCNU",
+      "band": "AM",
+      "frequency_khz": 1010,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "places": 6,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WDKC",
+      "band": "AM",
+      "frequency_khz": 1330,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WEUS",
+      "band": "AM",
+      "frequency_khz": 1240,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WFOY",
+      "band": "AM",
+      "frequency_khz": 1240,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WGKR",
+      "band": "AM",
+      "frequency_khz": 1310,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990,
+      "places": 9,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610,
+      "places": 6,
+      "entity_id": "wiod",
+      "identity_source": "am88",
+      "rationale": "Guide identifies Miami flagship. Miami winter directory independently matches call and frequency."
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WJCM",
+      "band": "AM",
+      "frequency_khz": 960,
+      "places": 2,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WJNO",
+      "band": "AM",
+      "frequency_khz": 1230,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WKIZ",
+      "band": "AM",
+      "frequency_khz": 1500,
+      "places": 2,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430,
+      "places": 5,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WLRQ",
+      "band": "AM",
+      "frequency_khz": 1350,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WNDB",
+      "band": "AM",
+      "frequency_khz": 1150,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WOKV",
+      "band": "AM",
+      "frequency_khz": 600,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100,
+      "places": 4,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WSTU",
+      "band": "AM",
+      "frequency_khz": 1450,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WSUZ",
+      "band": "AM",
+      "frequency_khz": 800,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500,
+      "places": 4,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570,
+      "places": 4,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WTMC",
+      "band": "AM",
+      "frequency_khz": 1290,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WTTB",
+      "band": "AM",
+      "frequency_khz": 1490,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WVHG",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "places": 2,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770,
+      "places": 6,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WXVQ",
+      "band": "AM",
+      "frequency_khz": 1490,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WAUC",
+      "band": "AM",
+      "frequency_khz": 1310,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WBRD",
+      "band": "AM",
+      "frequency_khz": 1420,
+      "places": 4,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WCNU",
+      "band": "AM",
+      "frequency_khz": 1010,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WFOY",
+      "band": "AM",
+      "frequency_khz": 1240,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WFXT",
+      "band": "AM",
+      "frequency_khz": 980,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WHOO",
+      "band": "AM",
+      "frequency_khz": 990,
+      "places": 10,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610,
+      "places": 6,
+      "entity_id": "wiod",
+      "identity_source": "am89",
+      "rationale": "Guide identifies Miami flagship. Miami winter directory independently matches call and frequency."
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WIRA",
+      "band": "AM",
+      "frequency_khz": 1400,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WJCM",
+      "band": "AM",
+      "frequency_khz": 960,
+      "places": 2,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WJNO",
+      "band": "AM",
+      "frequency_khz": 1230,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WKIQ",
+      "band": "AM",
+      "frequency_khz": 1240,
+      "places": 2,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WKIZ",
+      "band": "AM",
+      "frequency_khz": 1500,
+      "places": 2,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WKZJ",
+      "band": "AM",
+      "frequency_khz": 1280,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WKZY",
+      "band": "AM",
+      "frequency_khz": 1430,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WLKF",
+      "band": "AM",
+      "frequency_khz": 1430,
+      "places": 4,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WLRQ",
+      "band": "AM",
+      "frequency_khz": 1350,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WNDB",
+      "band": "AM",
+      "frequency_khz": 1150,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WOKV",
+      "band": "AM",
+      "frequency_khz": 600,
+      "places": 3,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100,
+      "places": 4,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WSTU",
+      "band": "AM",
+      "frequency_khz": 1450,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WSUZ",
+      "band": "AM",
+      "frequency_khz": 800,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WSWN",
+      "band": "AM",
+      "frequency_khz": 900,
+      "places": 2,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500,
+      "places": 2,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WTKN",
+      "band": "AM",
+      "frequency_khz": 570,
+      "places": 4,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WTMC",
+      "band": "AM",
+      "frequency_khz": 1290,
+      "places": 2,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WTTB",
+      "band": "AM",
+      "frequency_khz": 1490,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WVHG",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "places": 1,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WWAM",
+      "band": "AM",
+      "frequency_khz": 770,
+      "places": 8,
+      "entity_id": null,
+      "identity_source": null,
+      "rationale": null
+    }
+  ],
+  "distribution_counts": [
+    {
+      "panel": "net88",
+      "listings": 79,
+      "places": 75,
+      "calls": 28,
+      "dial_labels": 28,
+      "matched_labels": 1,
+      "distinct_outlets": 1
+    },
+    {
+      "panel": "net89",
+      "listings": 79,
+      "places": 75,
+      "calls": 29,
+      "dial_labels": 30,
+      "matched_labels": 1,
+      "distinct_outlets": 1
+    }
+  ],
+  "distribution_match": [
+    {
+      "panel": "net88",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610,
+      "frame_id": "mia-am88",
+      "entry_key": "WIOD",
+      "rationale": "Guide identifies Miami flagship. Miami winter directory independently matches call and frequency."
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WIOD",
+      "band": "AM",
+      "frequency_khz": 610,
+      "frame_id": "mia-am89",
+      "entry_key": "WIOD",
+      "rationale": "Guide identifies Miami flagship. Miami winter directory independently matches call and frequency."
+    }
+  ],
+  "distribution_changes": [
+    {
+      "place_label": "Apopka",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Arcadia",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Atlantic Beach",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Avon Park",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Bartow",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Belle Glade",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Boca Raton",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Bonita Springs",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Bradenton",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Cape Coral",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Clearwater",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Clermont",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Clewiston",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Cocoa",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Cocoa Beach",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Crestview",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Daytona Beach",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Deland",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Disney World",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Englewood",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Eustis",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Ft. Lauderdale",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Ft. Myers",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Ft. Pierce",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Gainesville",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Haines City",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Hollywood",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Jacksonville",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Key West",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Kissimmee",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "La Belle",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Lake Butler",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Lake City",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Lake Wales",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Lakeland",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Leesburg",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Live Oak",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Macclenny",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Madison",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Marathon",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Marco Island",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Melbourne",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Miami",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Moore Haven",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Naples",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "New Port Richey",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "New Smyrna Beach",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Ocala",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Okeechobee",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Orlando",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Ormond Beach",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Palatka",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Palmetto",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Pensacola",
+      "before_count": 0,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "1989 only"
+    },
+    {
+      "place_label": "Perry",
+      "before_count": 1,
+      "after_count": 0,
+      "retained": 0,
+      "finding": "1988 only"
+    },
+    {
+      "place_label": "Plant City",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Ponte Vedra Beach",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Port Charlotte",
+      "before_count": 2,
+      "after_count": 2,
+      "retained": 2,
+      "finding": "same"
+    },
+    {
+      "place_label": "Punta Gorda",
+      "before_count": 2,
+      "after_count": 2,
+      "retained": 2,
+      "finding": "same"
+    },
+    {
+      "place_label": "Sanford",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Sarasota",
+      "before_count": 2,
+      "after_count": 2,
+      "retained": 2,
+      "finding": "same"
+    },
+    {
+      "place_label": "Sebring",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "South Bay",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "St. Augustine",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "St. Petersburg",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Starke",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Stuart",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Tampa",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Titusville",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Venice",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Vero Beach",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Wauchula",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "West Palm Beach",
+      "before_count": 2,
+      "after_count": 2,
+      "retained": 2,
+      "finding": "same"
+    },
+    {
+      "place_label": "Wildwood",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 0,
+      "finding": "changed"
+    },
+    {
+      "place_label": "Winter Haven",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
+    },
+    {
+      "place_label": "Winter Park",
+      "before_count": 1,
+      "after_count": 1,
+      "retained": 1,
+      "finding": "same"
     }
   ],
   "census_audit": [

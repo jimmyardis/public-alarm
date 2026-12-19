@@ -1,4 +1,5 @@
 """Portable, independently buildable census. All inputs are versioned metadata."""
+import csv
 import json
 from pathlib import Path
 import sqlite3
@@ -8,12 +9,18 @@ TABLES = (
     "census_source", "census_place", "media_entity", "media_identity",
     "media_link", "media_presence", "census_coverage", "census_member",
     "directory_section", "directory_item", "directory_dispute", "outlet_event",
+    "distribution_panel", "distribution_page", "distribution_listing",
+    "distribution_signals", "distribution_counts", "distribution_match", "distribution_changes",
     "census_audit", "census_stages", "station_listing", "roster_comparison", "station_crosswalk",
 )
 
 
 def validate(db):
-    errors = db.execute("SELECT * FROM census_violations UNION ALL SELECT * FROM directory_violations").fetchall()
+    errors = db.execute("""
+        SELECT * FROM census_violations
+        UNION ALL SELECT * FROM directory_violations
+        UNION ALL SELECT * FROM distribution_violations
+    """).fetchall()
     if errors:
         raise ValueError(f"Census validation failed: {list(map(tuple, errors))}")
     invalid_frames = db.execute("""
@@ -48,8 +55,15 @@ def validate(db):
 
 def load(db):
     for filename in ("ontology/census.sql", "data/census.sql", "data/miami_1988.sql", "data/florida_1989.sql",
-                     "data/florida_contacts.sql", "data/miami_radio.sql"):
+                     "data/florida_contacts.sql", "data/miami_radio.sql",
+                     "ontology/distribution.sql", "data/distribution.sql"):
         db.executescript((ROOT / filename).read_text(encoding="utf-8"))
+    with (ROOT / "data/dolphins_distribution.csv").open(encoding="utf-8", newline="") as src:
+        rows = csv.reader(src)
+        columns = [r[1] for r in db.execute("PRAGMA table_info(distribution_listing)")]
+        if next(rows, None) != columns:
+            raise ValueError("Unexpected distribution columns")
+        db.executemany("INSERT INTO distribution_listing VALUES (?,?,?,?,?,?,?)", rows)
     validate(db)
 
 
