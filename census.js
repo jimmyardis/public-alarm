@@ -30,6 +30,14 @@ for (const place of places.values()) {
 const media = new Set([...entities.values()].filter(e => e.kind === 'outlet').map(e => e.medium));
 for (const medium of media) byId('medium').add(new Option(medium, medium));
 
+const organizationRoles = new Set(['license_held_by','owned_by','affiliated_with','supplied_by',
+  'operated_by','distributed_by']);
+const targets = new Set(census.media_link.filter(r => organizationRoles.has(r.relation) &&
+  entities.get(r.subject_id).kind === 'outlet').map(r => r.object_id));
+for (const target of [...targets].map(id => entities.get(id)).sort((a,b) => a.label.localeCompare(b.label))) {
+  byId('connected').add(new Option(target.label, target.id));
+}
+
 const frequencyText = row => row.band === 'FM'
   ? (row.frequency_khz / 1000) + ' MHz FM' : row.frequency_khz + ' kHz AM';
 function render() {
@@ -50,6 +58,9 @@ function render() {
     const presence = census.media_presence.filter(p => p.outlet_id === entity.id &&
       visible(p) && inPlace(p.place_id, selectedPlace));
     if (!presence.length) continue;
+    const connected = byId('connected').value;
+    const relations = census.media_link.filter(r => r.subject_id === entity.id && visible(r));
+    if (connected && !relations.some(r => r.object_id === connected && organizationRoles.has(r.relation))) continue;
     const identities = census.media_identity.filter(i => i.entity_id === entity.id && active(i) &&
       (all || sources.get(i.source_id).source_type !== 'retrospective'));
     const titles = identities.filter(i => i.scheme === 'title').map(i => i.identifier);
@@ -80,7 +91,6 @@ function render() {
         cite(line, listing.source_id);
       }
     }
-    const relations = census.media_link.filter(r => r.subject_id === entity.id && visible(r));
     for (const relation of relations) {
       const target = entities.get(relation.object_id);
       const line = add(body, 'div', readable(relation.relation) + ' → ' + target.label + ' · ');
@@ -112,15 +122,58 @@ function render() {
     : 'No matching observations. Coverage is unknown for this selection.';
 }
 
-for (const id of ['year', 'place', 'medium', 'quality']) byId(id).oninput = render;
+for (const id of ['year', 'place', 'medium', 'quality', 'connected']) byId(id).oninput = render;
 for (const button of document.querySelectorAll('[data-year]')) {
   button.onclick = () => {
     byId('year').value = button.dataset.year;
-    byId('place').value = byId('medium').value = '';
+    byId('connected').value = byId('place').value = byId('medium').value = '';
     byId('quality').value = 'all';
     render();
   };
 }
+byId('show-ap').onclick = () => {
+  document.querySelector('[data-year="1988"]').click();
+  byId('connected').value = 'ap';
+  render();
+  byId('connected').focus();
+  byId('connected').scrollIntoView({block: 'center'});
+};
+
+function showLicenses(frame) {
+  const rows = census.license_audit.filter(r => r.frame_id === frame.id);
+  if (!rows.length) return;
+  const section = add(byId('license-panels'), 'details');
+  const listed = rows.filter(r => r.finding === 'listed').length;
+  const disputed = rows.filter(r => r.finding === 'disputed').length;
+  const unchecked = rows.filter(r => r.finding === 'unchecked').length;
+  add(section, 'summary', frame.label + ' / ' + frame.snapshot + ' / ' + listed + ' listed, ' +
+      disputed + ' disputed, ' + unchecked + ' unchecked');
+  cite(section, frame.source_id);
+  const table = add(add(section, 'div'), 'table');
+  table.parentNode.className = 'scroll';
+  const header = table.createTHead().insertRow();
+  for (const label of ['Station','License holder','Group owner','Evidence']) add(header, 'th', label);
+  const body = table.createTBody();
+  for (const row of rows) {
+    const tr = body.insertRow();
+    add(tr,'th',row.entry_key).scope = 'row';
+    add(tr,'td',entities.get(row.licensee)?.label || 'Unchecked');
+    const group = tr.insertCell();
+    if (row.group_owner) {
+      add(group,'a',entities.get(row.group_owner).label).href = sources.get(row.group_source).url;
+    } else group.textContent = 'Unknown';
+    const cell = tr.insertCell();
+    if (row.source_id) {
+      add(cell, 'a', row.finding).href = sources.get(row.source_id).url;
+      if (row.contrary_source) {
+        add(cell, 'small', row.note);
+        cite(cell, row.contrary_source);
+      }
+    }
+  }
+}
+census.census_coverage.forEach(showLicenses);
+
 function showFrame(frame) {
   const article = add(byId('frames'), 'article');
   const heading = add(article, 'div');

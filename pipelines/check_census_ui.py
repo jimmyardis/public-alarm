@@ -29,6 +29,19 @@ def check(browser, db, width):
         assert page.evaluate("document.documentElement.scrollWidth") <= width
 
     compare_directory(1988)
+    page.locator("#show-ap").click()
+    assert page.locator("#directory article").count() == 2
+    assert {"WNWS", "WFTL"} == set(page.locator("#directory h3").all_text_contents())
+    page.select_option("#connected", "cox")
+    assert "WIOD" in page.locator("#directory").inner_text()
+    page.select_option("#quality", "documented")
+    assert "license held by" not in page.locator("#directory").inner_text()
+    assert page.locator("#directory h3").all_text_contents() == ["WIOD"]
+    audit = page.locator("#license-panels details").filter(has_text="Miami AM directory")
+    audit.locator("summary").click()
+    assert audit.locator("tbody tr").count() == 16
+    assert "P07800" in audit.inner_text()
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
     total = db.execute("SELECT count(*) FROM station_crosswalk").fetchone()[0]
     assert page.locator("#comparisons tbody tr").count() == total
     page.locator('button[data-year="1972"]').click()

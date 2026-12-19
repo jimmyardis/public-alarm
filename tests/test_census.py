@@ -179,3 +179,41 @@ class CensusTest(unittest.TestCase):
         self.db.execute("UPDATE radio_reference SET frequency_khz=92 WHERE entry_key='WKZY'")
         with self.assertRaisesRegex(ValueError, 'invalid radio reference'):
             census.validate(self.db)
+
+    def test_license_review_does_not_impute_a_group_owner(self):
+        self.assertEqual(self.db.execute('''
+            SELECT finding,count(*),count(group_owner) FROM license_audit
+            WHERE frame_id='mia-am88' GROUP BY finding ORDER BY finding
+        ''').fetchall(), [('disputed',1,1),('listed',15,5)])
+        self.assertEqual(self.db.execute('''
+            SELECT licensee,group_owner,contrary_source FROM license_audit WHERE entry_key='WIOD'
+        ''').fetchone(), ('wiod-corp','cox','fl-p07800'))
+        self.assertEqual(self.db.execute('''
+            SELECT count(*) FROM license_audit WHERE frame_id='fl-fm88' AND finding='unchecked'
+        ''').fetchone()[0], 3)
+
+    def test_license_reference_requires_matching_band_and_holder(self):
+        self.db.execute("UPDATE license_review SET observed_band='AM' WHERE entry_key='WJXR'")
+        with self.assertRaisesRegex(ValueError, 'invalid license review'):
+            census.validate(self.db)
+        self.db.execute("UPDATE license_review SET observed_band='FM' WHERE entry_key='WJXR'")
+        self.db.execute("UPDATE license_review SET license_link='lic-WQAM' WHERE entry_key='WQBA'")
+        with self.assertRaisesRegex(ValueError, 'invalid license review'):
+            census.validate(self.db)
+
+    def test_ownership_cycle_requires_shared_observation_year(self):
+        self.db.execute('''INSERT INTO media_link VALUES
+            ('reverse','ge','owned_by','nbc',1989,1989,'documented','oct','test')''')
+        census.validate(self.db)
+        self.db.execute("UPDATE media_link SET first_year=1988 WHERE id='reverse'")
+        with self.assertRaisesRegex(ValueError, 'ownership cycle'):
+            census.validate(self.db)
+
+    def test_wire_service_is_separate_from_license_holder(self):
+        self.assertEqual(self.db.execute('''
+            SELECT subject_id FROM media_link WHERE relation='supplied_by' AND object_id='ap'
+            ORDER BY subject_id
+        ''').fetchall(), [('wftl',),('wnws',)])
+        self.db.execute("UPDATE media_link SET relation='license_held_by' WHERE object_id='ap'")
+        with self.assertRaisesRegex(ValueError, 'invalid license holder'):
+            census.validate(self.db)

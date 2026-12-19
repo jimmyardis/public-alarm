@@ -122,6 +122,16 @@ const census = {
       "rights": "Metadata and links only"
     },
     {
+      "id": "fl-p07800",
+      "title": "Florida Division of Corporations, event history P07800",
+      "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/EventHistory?CurrentPage=0&InquiryType=EntityName&ListNameOrder=WINZIGPM+P090000509630&SearchNameOrder=WIOD+P078002&SearchTerm=WINZIG+P&aggregateId=forp-p07800-ae4d9cf1-f69f-4215-8081-e4254b25c3f7&entityId=P07800&inquiryDirectionType=CurrentList",
+      "published": null,
+      "retrieved": "2026-12-19",
+      "locator": "Name amendments filed in 1986 and 1996. Corporate name evidence only.",
+      "source_type": "regulator",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "fl-yb88",
       "title": "Broadcasting/Cablecasting Yearbook 1988",
       "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=60",
@@ -340,6 +350,116 @@ const census = {
       "locator": "Florida directory, Venice row, WCTQ.",
       "source_type": "trade",
       "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb-alt",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/1988-BC-YB.pdf#page=145",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "Full volume B-61, alternate indexed rendering of WIOD and WINZ.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb-cross",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/1988-BC-YB.pdf#page=79",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "A-61, Florida crossownership, Miami entries. Same publication as the station listings.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb1",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=1",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "B-1. Directory key, fields 4 and 5. Incorporates submissions through January 1.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb55",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=55",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "B-55. Belle Glade, WSWN AM and FM. Separate programming.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb56",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=56",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "B-56. Coral Gables, WRHC and WVCG.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb57",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=57",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "B-57. Fort Lauderdale, WFTL.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb59",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=59",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "B-59. Jacksonville, WJXR FM.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb61",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=61",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "B-61. Miami, WAQI, WCMQ, WINZ, WIOD, WOCN, WQAM, WQBA and WSUA.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb62",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=62",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "B-62. WMBM and WKAT listings.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb64",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/1988-BC-YB.pdf#page=148",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "Pompano Beach, WRBD and WWNN. Full volume.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "yb66",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=66",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "B-66. South Miami, WNWS. Use operating frequency, excluding the construction permit.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
     }
   ],
   "census_place": [
@@ -460,6 +580,13 @@ const census = {
   ],
   "media_entity": [
     {
+      "id": "777-com",
+      "label": "777 Communications Ltd.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb64"
+    },
+    {
       "id": "abc-net",
       "label": "ABC",
       "kind": "network",
@@ -530,11 +657,25 @@ const census = {
       "source_id": "press89"
     },
     {
+      "id": "gannett-pub",
+      "label": "Gannett Publishing Co.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb61"
+    },
+    {
       "id": "ge",
       "label": "General Electric",
       "kind": "organization",
       "medium": null,
       "source_id": "oct"
+    },
+    {
+      "id": "guy-gannett",
+      "label": "Guy Gannett Broadcasting Services Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb-cross"
     },
     {
       "id": "herald",
@@ -544,11 +685,67 @@ const census = {
       "source_id": "press88"
     },
     {
+      "id": "hg-dade",
+      "label": "H & G Communications of Dade County Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb56"
+    },
+    {
+      "id": "hg-group",
+      "label": "H & G Communications Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb56"
+    },
+    {
+      "id": "howard-bc",
+      "label": "Howard Broadcasting Corp.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb62"
+    },
+    {
+      "id": "jeff-pilot",
+      "label": "Jefferson-Pilot Communications",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb66"
+    },
+    {
+      "id": "king-bc",
+      "label": "King Broadcasting Co.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb57"
+    },
+    {
       "id": "la-belle-fm",
       "label": "La Belle 92.1 FM",
       "kind": "outlet",
       "medium": "radio",
       "source_id": "fm88"
+    },
+    {
+      "id": "labelle-bc",
+      "label": "La Belle Broadcasting Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "fl-yb88"
+    },
+    {
+      "id": "mambisa",
+      "label": "Mambisa Broadcasting Corp.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb61"
+    },
+    {
+      "id": "margolis",
+      "label": "Margolis Broadcasting Co. Ltd.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb62"
     },
     {
       "id": "merged",
@@ -565,11 +762,25 @@ const census = {
       "source_id": "press88"
     },
     {
+      "id": "minority-bc",
+      "label": "Minority Broadcasting",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb61"
+    },
+    {
       "id": "nbc",
       "label": "NBC",
       "kind": "network",
       "medium": "television",
       "source_id": "aug"
+    },
+    {
+      "id": "post-newsweek",
+      "label": "Post-Newsweek Stations Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb-cross"
     },
     {
       "id": "postpb",
@@ -579,6 +790,76 @@ const census = {
       "source_id": "press88"
     },
     {
+      "id": "radio-abc-e",
+      "label": "ABC/E radio",
+      "kind": "network",
+      "medium": "radio",
+      "source_id": "yb66"
+    },
+    {
+      "id": "radio-abc-i",
+      "label": "ABC/I radio",
+      "kind": "network",
+      "medium": "radio",
+      "source_id": "yb61"
+    },
+    {
+      "id": "radio-black",
+      "label": "Natl Black radio",
+      "kind": "network",
+      "medium": "radio",
+      "source_id": "yb62"
+    },
+    {
+      "id": "radio-cbs",
+      "label": "CBS radio",
+      "kind": "network",
+      "medium": "radio",
+      "source_id": "yb61"
+    },
+    {
+      "id": "radio-centro",
+      "label": "Radio-centro Broadcasting Co.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb56"
+    },
+    {
+      "id": "radio-mbs",
+      "label": "MBS radio",
+      "kind": "network",
+      "medium": "radio",
+      "source_id": "yb62"
+    },
+    {
+      "id": "radio-nbc",
+      "label": "NBC radio",
+      "kind": "network",
+      "medium": "radio",
+      "source_id": "yb61"
+    },
+    {
+      "id": "radio-sheridan",
+      "label": "Sheridan radio",
+      "kind": "network",
+      "medium": "radio",
+      "source_id": "yb64"
+    },
+    {
+      "id": "sbs-fl",
+      "label": "Spanish Broadcasting System of Florida Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb61"
+    },
+    {
+      "id": "sbs-group",
+      "label": "Spanish Broadcasting Systems Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb61"
+    },
+    {
       "id": "sentinel",
       "label": "Sun-Sentinel",
       "kind": "outlet",
@@ -586,11 +867,46 @@ const census = {
       "source_id": "press88"
     },
     {
+      "id": "sr-assoc",
+      "label": "S.R. Associates Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb61"
+    },
+    {
       "id": "star",
       "label": "Evening Star",
       "kind": "outlet",
       "medium": "newspaper",
       "source_id": "star"
+    },
+    {
+      "id": "sunao",
+      "label": "Sunao Broadcasting Co.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb64"
+    },
+    {
+      "id": "sunshine",
+      "label": "Sunshine Wireless Co. Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb61"
+    },
+    {
+      "id": "susq-bc",
+      "label": "Susquehanna Broadcasting Co.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb61"
+    },
+    {
+      "id": "susq-radio",
+      "label": "Susquehanna Radio Corp.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb61"
     },
     {
       "id": "tattler",
@@ -684,11 +1000,25 @@ const census = {
       "source_id": "radio88"
     },
     {
+      "id": "wiod-corp",
+      "label": "WIOD corporate licensee (name disputed)",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb-alt"
+    },
+    {
       "id": "wjxr",
       "label": "WJXR",
       "kind": "outlet",
       "medium": "radio",
       "source_id": "fm88"
+    },
+    {
+      "id": "wjxr-inc",
+      "label": "WJXR Inc.",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "yb59"
     },
     {
       "id": "wkat",
@@ -1917,6 +2247,281 @@ const census = {
       "note": "Both predecessor records point to the same successor."
     },
     {
+      "id": "group-WCMQ",
+      "subject_id": "wcmq",
+      "relation": "owned_by",
+      "object_id": "sbs-group",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook group ownership. Intermediate entities may be omitted."
+    },
+    {
+      "id": "group-WINZ",
+      "subject_id": "winz",
+      "relation": "owned_by",
+      "object_id": "guy-gannett",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb-cross",
+      "note": "Yearbook group ownership. Intermediate entities may be omitted."
+    },
+    {
+      "id": "group-WIOD",
+      "subject_id": "wiod",
+      "relation": "owned_by",
+      "object_id": "cox",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb-cross",
+      "note": "Yearbook group ownership. Intermediate entities may be omitted."
+    },
+    {
+      "id": "group-WQAM",
+      "subject_id": "wqam",
+      "relation": "owned_by",
+      "object_id": "sunshine",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook identifies the licensee itself as a group owner."
+    },
+    {
+      "id": "group-WQBA",
+      "subject_id": "wqba",
+      "relation": "owned_by",
+      "object_id": "susq-bc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook group ownership. Intermediate entities may be omitted."
+    },
+    {
+      "id": "group-WVCG",
+      "subject_id": "wvcg",
+      "relation": "owned_by",
+      "object_id": "hg-group",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb56",
+      "note": "Yearbook group ownership. Intermediate entities may be omitted."
+    },
+    {
+      "id": "group-wplg",
+      "subject_id": "wplg",
+      "relation": "owned_by",
+      "object_id": "post-newsweek",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb-cross",
+      "note": "Florida crossownership listing."
+    },
+    {
+      "id": "lic-WAQI",
+      "subject_id": "waqi",
+      "relation": "license_held_by",
+      "object_id": "mambisa",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WCMQ",
+      "subject_id": "wcmq",
+      "relation": "license_held_by",
+      "object_id": "sbs-fl",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WFTL",
+      "subject_id": "wftl",
+      "relation": "license_held_by",
+      "object_id": "king-bc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb57",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WINZ",
+      "subject_id": "winz",
+      "relation": "license_held_by",
+      "object_id": "gannett-pub",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WIOD",
+      "subject_id": "wiod",
+      "relation": "license_held_by",
+      "object_id": "wiod-corp",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "disputed",
+      "source_id": "yb-alt",
+      "note": "Full-volume index reads WIOD/WAIA Inc. The section index reads WIOD/WIAI Inc. Florida P07800 reports a name amendment in 1986. Verify against the station license."
+    },
+    {
+      "id": "lic-WJXR",
+      "subject_id": "wjxr",
+      "relation": "license_held_by",
+      "object_id": "wjxr-inc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb59",
+      "note": "Jacksonville listing for the Macclenny station."
+    },
+    {
+      "id": "lic-WKAT",
+      "subject_id": "wkat",
+      "relation": "license_held_by",
+      "object_id": "howard-bc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb62",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WMBM",
+      "subject_id": "wmbm",
+      "relation": "license_held_by",
+      "object_id": "margolis",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb62",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WNWS",
+      "subject_id": "wnws",
+      "relation": "license_held_by",
+      "object_id": "jeff-pilot",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb66",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WOCN",
+      "subject_id": "wocn",
+      "relation": "license_held_by",
+      "object_id": "minority-bc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WQAM",
+      "subject_id": "wqam",
+      "relation": "license_held_by",
+      "object_id": "sunshine",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WQBA",
+      "subject_id": "wqba",
+      "relation": "license_held_by",
+      "object_id": "susq-radio",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WRBD",
+      "subject_id": "wrbd",
+      "relation": "license_held_by",
+      "object_id": "sunao",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb64",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WRHC",
+      "subject_id": "wrhc",
+      "relation": "license_held_by",
+      "object_id": "radio-centro",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb56",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WSUA",
+      "subject_id": "wsua",
+      "relation": "license_held_by",
+      "object_id": "sr-assoc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WVCG",
+      "subject_id": "wvcg",
+      "relation": "license_held_by",
+      "object_id": "hg-dade",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb56",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
+      "id": "lic-WVHG",
+      "subject_id": "la-belle-fm",
+      "relation": "license_held_by",
+      "object_id": "labelle-bc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "fl-yb88",
+      "note": "Yearbook observation under WVHG. No inference after the call change."
+    },
+    {
+      "id": "lic-WWNN",
+      "subject_id": "wwnn",
+      "relation": "license_held_by",
+      "object_id": "777-com",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb64",
+      "note": "Yearbook licensee field. A listing does not establish ultimate control."
+    },
+    {
       "id": "nbc-parent",
       "subject_id": "nbc",
       "relation": "owned_by",
@@ -1926,6 +2531,138 @@ const census = {
       "status": "documented",
       "source_id": "oct",
       "note": "NBC parent identified in trade reporting."
+    },
+    {
+      "id": "net-la-belle-fm-nbc",
+      "subject_id": "la-belle-fm",
+      "relation": "affiliated_with",
+      "object_id": "radio-nbc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "fl-yb88",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-winz-cbs",
+      "subject_id": "winz",
+      "relation": "affiliated_with",
+      "object_id": "radio-cbs",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wiod-abc-i",
+      "subject_id": "wiod",
+      "relation": "affiliated_with",
+      "object_id": "radio-abc-i",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wkat-mbs",
+      "subject_id": "wkat",
+      "relation": "affiliated_with",
+      "object_id": "radio-mbs",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb62",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wmbm-black",
+      "subject_id": "wmbm",
+      "relation": "affiliated_with",
+      "object_id": "radio-black",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb62",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wnws-abc-e",
+      "subject_id": "wnws",
+      "relation": "affiliated_with",
+      "object_id": "radio-abc-e",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb66",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wqam-nbc",
+      "subject_id": "wqam",
+      "relation": "affiliated_with",
+      "object_id": "radio-nbc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wqhl-fm-abc-i",
+      "subject_id": "wqhl-fm",
+      "relation": "affiliated_with",
+      "object_id": "radio-abc-i",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "fl-yb88",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wrbd-black",
+      "subject_id": "wrbd",
+      "relation": "affiliated_with",
+      "object_id": "radio-black",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb64",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wrbd-sheridan",
+      "subject_id": "wrbd",
+      "relation": "affiliated_with",
+      "object_id": "radio-sheridan",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb64",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wswn-fm-mbs",
+      "subject_id": "wswn-fm",
+      "relation": "affiliated_with",
+      "object_id": "radio-mbs",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb55",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
+    },
+    {
+      "id": "net-wwnn-abc-e",
+      "subject_id": "wwnn",
+      "relation": "affiliated_with",
+      "object_id": "radio-abc-e",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb64",
+      "note": "Yearbook network listing. Specific program carriage remains unknown."
     },
     {
       "id": "news-cox",
@@ -1970,6 +2707,39 @@ const census = {
       "status": "documented",
       "source_id": "star",
       "note": "Merger recorded in the title history."
+    },
+    {
+      "id": "supply-wftl",
+      "subject_id": "wftl",
+      "relation": "supplied_by",
+      "object_id": "ap",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb57",
+      "note": "Listed news service. No individual story or reuse established."
+    },
+    {
+      "id": "supply-winz",
+      "subject_id": "winz",
+      "relation": "supplied_by",
+      "object_id": "upi",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb61",
+      "note": "Listed news service. No individual story or reuse established."
+    },
+    {
+      "id": "supply-wnws",
+      "subject_id": "wnws",
+      "relation": "supplied_by",
+      "object_id": "ap",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "yb66",
+      "note": "Listed news service. No individual story or reuse established."
     },
     {
       "id": "svn-88",
@@ -4786,6 +5556,565 @@ const census = {
       "event_date": "1987-09-25",
       "event": "ceased publication",
       "source_id": "times-end"
+    }
+  ],
+  "license_review": [
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WJXR",
+      "observed_call": "WJXR",
+      "observed_band": "FM",
+      "observed_khz": 92100,
+      "license_link": "lic-WJXR",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WVHG",
+      "observed_call": "WVHG",
+      "observed_band": "FM",
+      "observed_khz": 92100,
+      "license_link": "lic-WVHG",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WAQI",
+      "observed_call": "WAQI",
+      "observed_band": "AM",
+      "observed_khz": 710,
+      "license_link": "lic-WAQI",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WCMQ",
+      "observed_call": "WCMQ",
+      "observed_band": "AM",
+      "observed_khz": 1210,
+      "license_link": "lic-WCMQ",
+      "group_link": "group-WCMQ",
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WFTL",
+      "observed_call": "WFTL",
+      "observed_band": "AM",
+      "observed_khz": 1400,
+      "license_link": "lic-WFTL",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WINZ",
+      "observed_call": "WINZ",
+      "observed_band": "AM",
+      "observed_khz": 940,
+      "license_link": "lic-WINZ",
+      "group_link": "group-WINZ",
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WIOD",
+      "observed_call": "WIOD",
+      "observed_band": "AM",
+      "observed_khz": 610,
+      "license_link": "lic-WIOD",
+      "group_link": "group-WIOD",
+      "guide_source": "yb1",
+      "contrary_source": "fl-p07800"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WKAT",
+      "observed_call": "WKAT",
+      "observed_band": "AM",
+      "observed_khz": 1360,
+      "license_link": "lic-WKAT",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WMBM",
+      "observed_call": "WMBM",
+      "observed_band": "AM",
+      "observed_khz": 1490,
+      "license_link": "lic-WMBM",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WNWS",
+      "observed_call": "WNWS",
+      "observed_band": "AM",
+      "observed_khz": 790,
+      "license_link": "lic-WNWS",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WOCN",
+      "observed_call": "WOCN",
+      "observed_band": "AM",
+      "observed_khz": 1450,
+      "license_link": "lic-WOCN",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WQAM",
+      "observed_call": "WQAM",
+      "observed_band": "AM",
+      "observed_khz": 560,
+      "license_link": "lic-WQAM",
+      "group_link": "group-WQAM",
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WQBA",
+      "observed_call": "WQBA",
+      "observed_band": "AM",
+      "observed_khz": 1140,
+      "license_link": "lic-WQBA",
+      "group_link": "group-WQBA",
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WRBD",
+      "observed_call": "WRBD",
+      "observed_band": "AM",
+      "observed_khz": 1470,
+      "license_link": "lic-WRBD",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WRHC",
+      "observed_call": "WRHC",
+      "observed_band": "AM",
+      "observed_khz": 1550,
+      "license_link": "lic-WRHC",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WSUA",
+      "observed_call": "WSUA",
+      "observed_band": "AM",
+      "observed_khz": 1260,
+      "license_link": "lic-WSUA",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WVCG",
+      "observed_call": "WVCG",
+      "observed_band": "AM",
+      "observed_khz": 1080,
+      "license_link": "lic-WVCG",
+      "group_link": "group-WVCG",
+      "guide_source": "yb1",
+      "contrary_source": null
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WWNN",
+      "observed_call": "WWNN",
+      "observed_band": "AM",
+      "observed_khz": 980,
+      "license_link": "lic-WWNN",
+      "group_link": null,
+      "guide_source": "yb1",
+      "contrary_source": null
+    }
+  ],
+  "license_audit": [
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WCTQ",
+      "entity_id": "wctq",
+      "observed_call": null,
+      "observed_band": null,
+      "observed_khz": null,
+      "licensee": null,
+      "license_status": null,
+      "group_owner": null,
+      "source_id": null,
+      "group_source": null,
+      "guide_source": null,
+      "contrary_source": null,
+      "note": null,
+      "finding": "unchecked"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WJXR",
+      "entity_id": "wjxr",
+      "observed_call": "WJXR",
+      "observed_band": "FM",
+      "observed_khz": 92100,
+      "licensee": "wjxr-inc",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb59",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Jacksonville listing for the Macclenny station.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WQHL",
+      "entity_id": "wqhl-fm",
+      "observed_call": null,
+      "observed_band": null,
+      "observed_khz": null,
+      "licensee": null,
+      "license_status": null,
+      "group_owner": null,
+      "source_id": null,
+      "group_source": null,
+      "guide_source": null,
+      "contrary_source": null,
+      "note": null,
+      "finding": "unchecked"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WSWN",
+      "entity_id": "wswn-fm",
+      "observed_call": null,
+      "observed_band": null,
+      "observed_khz": null,
+      "licensee": null,
+      "license_status": null,
+      "group_owner": null,
+      "source_id": null,
+      "group_source": null,
+      "guide_source": null,
+      "contrary_source": null,
+      "note": null,
+      "finding": "unchecked"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WVHG",
+      "entity_id": "la-belle-fm",
+      "observed_call": "WVHG",
+      "observed_band": "FM",
+      "observed_khz": 92100,
+      "licensee": "labelle-bc",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "fl-yb88",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook observation under WVHG. No inference after the call change.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WAQI",
+      "entity_id": "waqi",
+      "observed_call": "WAQI",
+      "observed_band": "AM",
+      "observed_khz": 710,
+      "licensee": "mambisa",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb61",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WCMQ",
+      "entity_id": "wcmq",
+      "observed_call": "WCMQ",
+      "observed_band": "AM",
+      "observed_khz": 1210,
+      "licensee": "sbs-fl",
+      "license_status": "documented",
+      "group_owner": "sbs-group",
+      "source_id": "yb61",
+      "group_source": "yb61",
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WFTL",
+      "entity_id": "wftl",
+      "observed_call": "WFTL",
+      "observed_band": "AM",
+      "observed_khz": 1400,
+      "licensee": "king-bc",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb57",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WINZ",
+      "entity_id": "winz",
+      "observed_call": "WINZ",
+      "observed_band": "AM",
+      "observed_khz": 940,
+      "licensee": "gannett-pub",
+      "license_status": "documented",
+      "group_owner": "guy-gannett",
+      "source_id": "yb61",
+      "group_source": "yb-cross",
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WIOD",
+      "entity_id": "wiod",
+      "observed_call": "WIOD",
+      "observed_band": "AM",
+      "observed_khz": 610,
+      "licensee": "wiod-corp",
+      "license_status": "disputed",
+      "group_owner": "cox",
+      "source_id": "yb-alt",
+      "group_source": "yb-cross",
+      "guide_source": "yb1",
+      "contrary_source": "fl-p07800",
+      "note": "Full-volume index reads WIOD/WAIA Inc. The section index reads WIOD/WIAI Inc. Florida P07800 reports a name amendment in 1986. Verify against the station license.",
+      "finding": "disputed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WKAT",
+      "entity_id": "wkat",
+      "observed_call": "WKAT",
+      "observed_band": "AM",
+      "observed_khz": 1360,
+      "licensee": "howard-bc",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb62",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WMBM",
+      "entity_id": "wmbm",
+      "observed_call": "WMBM",
+      "observed_band": "AM",
+      "observed_khz": 1490,
+      "licensee": "margolis",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb62",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WNWS",
+      "entity_id": "wnws",
+      "observed_call": "WNWS",
+      "observed_band": "AM",
+      "observed_khz": 790,
+      "licensee": "jeff-pilot",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb66",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WOCN",
+      "entity_id": "wocn",
+      "observed_call": "WOCN",
+      "observed_band": "AM",
+      "observed_khz": 1450,
+      "licensee": "minority-bc",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb61",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WQAM",
+      "entity_id": "wqam",
+      "observed_call": "WQAM",
+      "observed_band": "AM",
+      "observed_khz": 560,
+      "licensee": "sunshine",
+      "license_status": "documented",
+      "group_owner": "sunshine",
+      "source_id": "yb61",
+      "group_source": "yb61",
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WQBA",
+      "entity_id": "wqba",
+      "observed_call": "WQBA",
+      "observed_band": "AM",
+      "observed_khz": 1140,
+      "licensee": "susq-radio",
+      "license_status": "documented",
+      "group_owner": "susq-bc",
+      "source_id": "yb61",
+      "group_source": "yb61",
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WRBD",
+      "entity_id": "wrbd",
+      "observed_call": "WRBD",
+      "observed_band": "AM",
+      "observed_khz": 1470,
+      "licensee": "sunao",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb64",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WRHC",
+      "entity_id": "wrhc",
+      "observed_call": "WRHC",
+      "observed_band": "AM",
+      "observed_khz": 1550,
+      "licensee": "radio-centro",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb56",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WSUA",
+      "entity_id": "wsua",
+      "observed_call": "WSUA",
+      "observed_band": "AM",
+      "observed_khz": 1260,
+      "licensee": "sr-assoc",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb61",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WVCG",
+      "entity_id": "wvcg",
+      "observed_call": "WVCG",
+      "observed_band": "AM",
+      "observed_khz": 1080,
+      "licensee": "hg-dade",
+      "license_status": "documented",
+      "group_owner": "hg-group",
+      "source_id": "yb56",
+      "group_source": "yb56",
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WWNN",
+      "entity_id": "wwnn",
+      "observed_call": "WWNN",
+      "observed_band": "AM",
+      "observed_khz": 980,
+      "licensee": "777-com",
+      "license_status": "documented",
+      "group_owner": null,
+      "source_id": "yb64",
+      "group_source": null,
+      "guide_source": "yb1",
+      "contrary_source": null,
+      "note": "Yearbook licensee field. A listing does not establish ultimate control.",
+      "finding": "listed"
     }
   ],
   "radio_reference": [

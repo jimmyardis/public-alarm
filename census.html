@@ -39,7 +39,7 @@ em{color:#8b431e}
 </style>
 </head>
 <body>
-<nav><a href="index.html">Atlas of Public Alarm</a><a href="#comparison">Compare lists</a><a href="#distribution">Distribution</a><a href="#coverage">Coverage</a><a href="#method">Counting rules</a><button id="download">Export JSON</button></nav>
+<nav><a href="index.html">Atlas of Public Alarm</a><a href="#ownership">Ownership</a><a href="#comparison">Compare lists</a><a href="#distribution">Distribution</a><a href="#coverage">Coverage</a><a href="#method">Counting rules</a><button id="download">Export JSON</button></nav>
 <main>
 <h1>Historical media census</h1>
 <p>Who published, owned or carried the news in a given year? Explore a Washington newspaper merger and compare Florida press, TV and radio lists. National totals and local samples have separate scopes.</p>
@@ -49,11 +49,18 @@ em{color:#8b431e}
 <label>Year<input id="year" type="number" min="1800" max="2100" value="1988"></label>
 <label>Geography<select id="place"><option value="">All places</option></select></label>
 <label>Medium<select id="medium"><option value="">All media</option></select></label>
+<label>Direct relationship<select id="connected"><option value="">All organizations</option></select></label>
 <label>Evidence<select id="quality"><option value="all">All evidence</option><option value="documented">Documented only</option></select></label>
 </div>
 <p class="controls"><button data-year="1972">1972 merger</button><button data-year="1988">1988 affiliations</button><button data-year="1989">1989 follow-up</button></p>
 <output id="status" aria-live="polite"></output>
 <div id="directory"></div>
+</section>
+<section id="ownership">
+<h2>Who holds the license?</h2>
+<p>In 1988, WNWS and WFTL listed the Associated Press as a news service. They had different license holders. <button id="show-ap">See both outlets</button> to compare their sources. The relationship filter above follows direct links only.</p>
+<p>Compare the Miami AM list and selected Florida FM stations against the <a href="https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=1">1988 yearbook</a>. Its directory includes information supplied through January 1. A blank group field means the review has no documented group owner. It cannot establish independence.</p>
+<div id="license-panels"></div>
 </section>
 <section id="comparison">
 <h2>Which stations appear across directories?</h2>

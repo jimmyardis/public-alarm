@@ -40,7 +40,7 @@ CREATE TABLE media_link (
     id TEXT PRIMARY KEY NOT NULL,
     subject_id TEXT NOT NULL REFERENCES media_entity(id),
     relation TEXT NOT NULL CHECK(relation IN
-        ('affiliated_with','owned_by','operated_by','supplied_by','distributed_by',
+        ('affiliated_with','owned_by','license_held_by','operated_by','supplied_by','distributed_by',
          'merged_into','succeeded_by','uses_facility','simulcasts','reprints_from')),
     object_id TEXT NOT NULL REFERENCES media_entity(id),
     first_year INTEGER NOT NULL,
@@ -144,6 +144,13 @@ WHERE e.medium IS NOT f.medium OR (f.unit IN ('title','outlet','channel_label') 
 UNION ALL
 SELECT p.outlet_id,'place attached to non-outlet' FROM media_presence p
 JOIN media_entity e ON p.outlet_id=e.id WHERE e.kind<>'outlet'
+UNION ALL
+SELECT l.id,'invalid license holder' FROM media_link l
+JOIN media_entity a ON a.id=l.subject_id JOIN media_entity b ON b.id=l.object_id
+WHERE l.relation='license_held_by' AND (a.kind<>'outlet' OR b.kind<>'organization')
+UNION ALL
+SELECT l.id,'invalid owner' FROM media_link l JOIN media_entity b ON b.id=l.object_id
+WHERE l.relation='owned_by' AND b.kind NOT IN ('organization','network')
 UNION ALL
 SELECT l.id,'affiliation requires outlet and network' FROM media_link l
 JOIN media_entity a ON a.id=l.subject_id JOIN media_entity b ON b.id=l.object_id

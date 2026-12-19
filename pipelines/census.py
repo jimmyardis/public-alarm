@@ -9,6 +9,7 @@ TABLES = (
     "census_source", "census_place", "media_entity", "media_identity",
     "media_link", "media_presence", "census_coverage", "census_member",
     "directory_section", "directory_item", "directory_dispute", "outlet_event",
+    "license_review", "license_audit",
     "radio_reference", "distribution_dispute",
     "distribution_panel", "distribution_page", "distribution_listing",
     "distribution_signals", "distribution_counts", "distribution_match", "distribution_changes",
@@ -21,6 +22,7 @@ def validate(db):
         SELECT * FROM census_violations
         UNION ALL SELECT * FROM directory_violations
         UNION ALL SELECT * FROM distribution_violations
+        UNION ALL SELECT * FROM license_violations
     """).fetchall()
     if errors:
         raise ValueError(f"Census validation failed: {list(map(tuple, errors))}")
@@ -57,7 +59,8 @@ def validate(db):
 def load(db):
     for filename in ("ontology/census.sql", "data/census.sql", "data/miami_1988.sql", "data/florida_1989.sql",
                      "data/florida_contacts.sql", "data/miami_radio.sql",
-                     "ontology/distribution.sql", "data/distribution.sql", "data/florida_fm.sql"):
+                     "ontology/distribution.sql", "data/distribution.sql", "data/florida_fm.sql",
+                     "ontology/licensing.sql", "data/miami_licenses.sql"):
         db.executescript((ROOT / filename).read_text(encoding="utf-8"))
     with (ROOT / "data/dolphins_distribution.csv").open(encoding="utf-8", newline="") as src:
         rows = csv.reader(src)
