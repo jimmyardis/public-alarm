@@ -16,3 +16,5 @@ Youth crime. Added 30 years of national homicide offender counts and rates for a
 December 18 evening. The database contains 79 candidates, 19 programs, three documented broadcasts, seven schedule entries, 13 survey benchmarks and 60 annual estimates. The newspaper audit covers January and October 1918. The October keyword results have not been classified by subject. No complete newspaper attention series is available.
 
 Census pilot v1. Six outlet identities, five scoped frames, two national license totals, three selected local panels and seven source records. The 1989 affiliation evidence remains provisional. No nationwide outlet coverage estimate is available.
+
+December 19. Miami crosswalk completed at edition precision. Query station_crosswalk and inspect census.html. Six matches across nine commercial entries and eight team contacts. National completeness remains unknown. Local SQLite and the browser export are restored.

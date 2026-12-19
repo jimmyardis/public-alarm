@@ -144,3 +144,32 @@ byId('download').onclick = () => {
   setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 };
 render();
+
+function compareRosters(comparison) {
+  const container = add(byId('comparisons'), 'div');
+  const frames = indexById(census.census_coverage);
+  const primary = frames.get(comparison.primary_frame);
+  const secondary = frames.get(comparison.comparison_frame);
+  const rows = census.station_crosswalk.filter(row => row.id === comparison.id);
+  const matches = rows.filter(row => row.result === 'agreement').length;
+  add(container, 'strong', matches + ' of ' + primary.expected + ' primary entries match by call sign and channel.');
+  add(container, 'p', comparison.interpretation);
+  const table = add(add(container, 'div'), 'table');
+  table.parentNode.className = 'scroll';
+  const header = table.createTHead().insertRow();
+  for (const label of [primary.label, secondary.label, 'Comparison']) add(header, 'th', label);
+  const body = table.createTBody();
+  for (const row of rows) {
+    const tr = body.insertRow();
+    for (const side of ['primary', 'comparison']) {
+      const key = row[side + '_entry'];
+      const value = key ? key + ' (' + row[side + '_channel'] + ')' : 'Absent from list';
+      add(tr, side === 'primary' ? 'th' : 'td', value);
+    }
+    add(tr, 'td', row.result);
+  }
+  add(container, 'small', 'Numbers in parentheses are channels. Matching ignores a terminal -TV suffix. Absence applies only to the named list.');
+  cite(container, primary.source_id);
+  cite(container, secondary.source_id);
+}
+census.roster_comparison.forEach(compareRosters);

@@ -45,3 +45,9 @@ Link content through edition or program, item or segment, claim, speaker and sou
 For broadcast licenses begin with dated FCC records. Check operators and affiliations separately in contemporary trade directories, local listings and station records. Start print identity resolution with Library of Congress catalog records, then compare publisher directories and mastheads. Seek audited circulation, carriage and audience data separately. Audience size and distinct ownership answer different questions.
 
 The pilot uses the FCC December 1990 notice as an aggregate control. The 1988 trade reports document existing Miami affiliations and future plans. The retrospective 1989 crosswalk stays provisional. Sanibel channel numbers remain unmatched pending a local lineup. Source locators are in data/census.sql and in the explorer.
+
+## Miami directory reconciliation
+
+The 1988 Television Factbook market table supplies the bounded primary frame. Take the entire Miami row in the commercial station column. Exclude household figures and market ranks, which refer to a different period. The comparison frame includes every TV entry on printed page 311 of the 1988 Miami Dolphins Media Guide. It covers a different area and editorial purpose. Dates are edition years.
+
+Keep original call signs and channels. Remove a terminal -TV only when comparing labels. Require a matching channel and reviewed common entity ID for agreement. Keep disagreements and entries on either side. Reject duplicate normalized labels or incomplete frames. The comparison measures overlap between two publications. Each publication could reuse upstream sources. The data do not establish coverage of all newsrooms, all affiliates or all broadcasts.

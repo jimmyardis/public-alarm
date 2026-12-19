@@ -31,3 +31,5 @@ Open index.html for the local registry. After editing the data, regenerate the s
 3. Verify the Y2K sources and pair readiness measurements with documented disruptions and remedial actions. Record public opinion only where a poll provides question wording, dates and population.
 
 The original directive and evaluation rubric are in the sibling codex-public-alarm-handoff folder. Use RESEARCH_LOG.md and DECISIONS.md for the source trail and assumptions.
+
+December 19 census checkpoint. The first bounded 1988 reconciliation is in data/miami_1988.sql. Run python -m pipelines.census to inspect station_crosswalk. Validate station identities against dated local records, test the two Palm Beach contacts against their own market, and verify the post-switch affiliations. Retain the frozen original lists.
