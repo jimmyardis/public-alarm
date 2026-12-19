@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Youth crime forecasts | Atlas of Public Alarm</title>
+<style>
+body {max-width:52rem;margin:auto;padding:2rem 5vw 5rem;background:#f5f1e8;color:#282c29;font:18px/1.55 Georgia,serif}
+a {color:#175b53}
+h1 {font-size:clamp(2.25rem,6vw,4rem);max-width:22ch;line-height:1.04}
+h2 {line-height:1.16}
+p {max-width:68ch}
+section {margin:2rem 0;padding-top:0.4rem;border-top:1px solid #b4afa1}
+figure {margin:2rem 0;background:#fffdf8;padding:1rem}
+figcaption, label, table, summary {font:1rem/1.5 system-ui}
+select {font:inherit;padding:.4rem;max-width:100%}
+#chart {display:flex;gap:1px;height:13rem;align-items:end;border-bottom:1px solid #676254;margin-top:1rem}
+.bar {flex:1;min-width:0;background:#28746c;padding:0;border:0}
+.bar[aria-pressed=true] {background:#a14121}
+.bar:focus-visible {outline:3px solid #152e48}
+#axis {display:flex;justify-content:space-between;font:0.85rem system-ui}
+output {display:block;font:bold 1.1rem/1.5 system-ui;margin-top:1rem}
+table {width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse}
+td,th {text-align:right;border-bottom:1px solid #d6cebf;padding:.4rem}
+th:first-child {text-align:left}
+summary {cursor:pointer;padding:1rem 0}
+</style>
+</head>
+<body>
+<nav><a href="index.html">Atlas of Public Alarm</a> / Forecasts</nav>
+<main>
+<h1>What became of the predicted rise in youth violence?</h1>
+<p>In 1996, two widely discussed forecasts used different measures of violence. James Alan Fox estimated how many teenagers would commit homicide. John DiIulio described how many young people would face arrest across four offenses. The distinction affects how closely we can test each prediction.</p>
+<section>
+<h2>Homicide offenders ages 14 to 17</h2>
+<p>In March 1996, Fox projected almost 5,000 offenders a year by 2005 if rates within demographic groups held steady as the teenage population grew. He expected the total could climb higher if conditions worsened. He also argued that prevention could change the outcome. <a href="https://bjs.ojp.gov/content/pub/pdf/tjvfox2.pdf">Read the discussion of Figure 15</a>.</p>
+<p>The later Bureau of Justice Statistics series shows why the forecast looked plausible and where it diverged. The estimated count rose from 1,545 in 1985 to 4,384 in 1994. By 2005 it had fallen to <strong>1,612, down 63.2% from 1994</strong>. The rate also fell, from 31.2 to 9.3 per 100,000 people in that age group.</p>
+<figure>
+<figcaption>U.S. homicide offending, ages 14&ndash;17, 1976&ndash;2005. Select a bar to inspect a year.</figcaption>
+<label>Show <select id="measure"><option value="count">Estimated offenders</option><option value="rate">Rate per 100,000</option></select></label>
+<output id="reading" aria-live="polite"></output>
+<div id="chart" role="group" aria-label="Annual estimates"></div>
+<div id="axis"><span>1976</span><span>2005</span></div>
+<details><summary>View all 30 annual estimates</summary>
+<table><thead><tr><th>Year</th><th>Offenders</th><th>Per 100,000</th></tr></thead><tbody></tbody></table>
+</details>
+</figure>
+<p>Both sources estimate the ages of unidentified offenders. Fox described his 1994 baseline as nearly 4,000. We use the later federal series at both endpoints to keep the comparison consistent. The projected level was approximate, and the decline alone cannot tell us what caused it. <a href="https://bjs.ojp.gov/content/pub/pdf/htius.pdf#page=19">BJS offender age tables and imputation methods</a>.</p>
+</section>
+<section>
+<h2>Arrests for four violent offenses</h2>
+<p>In July 1996, DiIulio wrote that most experts expected the number of juveniles arrested for murder, rape, robbery and aggravated assault to more than double by 2010. He gave no precise starting year. The article also used the term &ldquo;superpredator&rdquo;, a label the arrest tables do not measure. <a href="https://www.brookings.edu/articles/stop-crime-where-it-starts/">Read the essay</a>.</p>
+<p>Federal estimates for the Violent Crime Index count arrests of people under 18. A person can be arrested repeatedly. Using either the year before publication or the publication year as a baseline, the number of arrests fell.</p>
+<table>
+<thead><tr><th scope="col">OJJDP bulletin</th><th scope="col">U.S. arrests</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://www.ojp.gov/pdffiles/163813.pdf">1995</a></th><td>147,700</td></tr>
+<tr><th scope="row"><a href="https://www.ojp.gov/pdffiles/arrest96.pdf">1996</a></th><td>135,100</td></tr>
+<tr><th scope="row"><a href="https://ojjdp.ojp.gov/sites/ojjdp/files/pubs/242770.pdf#page=4">2010</a></th><td>75,900</td></tr>
+</tbody>
+</table>
+<p>These figures run counter to the projected direction. A test of the precise claim would require counts of distinct young people and a specified baseline. Neither series identifies gang membership or measures public fear.</p>
+</section>
+</main>
+<script src="data/atlas.js"></script>
+<script>
+const measure = document.querySelector('#measure');
+const chart = document.querySelector('#chart');
+const table = document.querySelector('figure tbody');
+const years = new Map();
+for (const row of annualEstimates) {
+  if (!['bjs-teen-count', 'bjs-teen-rate'].includes(row.series_id)) continue;
+  if (!years.has(row.year)) years.set(row.year, {});
+  years.get(row.year)[row.series_id.slice(9)] = row.value;
+}
+const format = new Intl.NumberFormat('en-US');
+let selected = 2005;
+for (const [year, values] of years) {
+  const tr = table.insertRow();
+  const heading = document.createElement('th');
+  heading.scope = 'row';
+  heading.textContent = year;
+  tr.append(heading);
+  tr.insertCell().textContent = format.format(values.count);
+  tr.insertCell().textContent = values.rate.toFixed(1);
+  const bar = document.createElement('button');
+  bar.className = 'bar';
+  bar.addEventListener('click', () => {
+    selected = year;
+    render();
+  });
+  chart.append(bar);
+}
+function render() {
+  const key = measure.value;
+  const max = Math.max(...Array.from(years.values(), row => row[key]));
+  let index = 0;
+  for (const [year, row] of years) {
+    const bar = chart.children[index++];
+    const value = key === 'count' ? format.format(row.count) + ' estimated offenders'
+      : row.rate.toFixed(1) + ' per 100,000';
+    bar.style.height = (100 * row[key] / max) + '%';
+    bar.title = year + ' \u00b7 ' + value;
+    bar.setAttribute('aria-label', bar.title);
+    bar.setAttribute('aria-pressed', String(year === selected));
+    if (year === selected) document.querySelector('#reading').textContent = bar.title;
+  }
+}
+measure.onchange = render;
+render();
+</script>
+</body>
+</html>

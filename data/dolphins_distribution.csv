@@ -1,0 +1,159 @@
+panel,page,line_no,place_label,call_sign,band,frequency_khz
+net88,308,1,Apopka,WHOO,AM,990
+net88,308,2,Arcadia,WVHG,FM,92100
+net88,308,3,Atlantic Beach,WOKV,AM,600
+net88,308,4,Avon Park,WJCM,AM,960
+net88,308,5,Bartow,WLKF,AM,1430
+net88,308,6,Belle Glade,WSWN,FM,93500
+net88,308,7,Boca Raton,WIOD,AM,610
+net88,308,8,Bonita Springs,WCTQ,FM,92100
+net88,308,9,Bradenton,WBRD,AM,1420
+net88,308,10,Cape Coral,WWAM,AM,770
+net88,308,11,Clearwater,WTKN,AM,570
+net88,308,12,Clermont,WHOO,AM,990
+net88,308,13,Clewiston,WSWN,FM,93500
+net88,308,14,Cocoa,WLRQ,AM,1350
+net88,308,15,Cocoa Beach,WLRQ,AM,1350
+net88,308,16,Crestview,WCNU,AM,1010
+net88,308,17,Daytona Beach,WNDB,AM,1150
+net88,308,18,Deland,WXVQ,AM,1490
+net88,308,19,Disney World,WHOO,AM,990
+net88,308,20,Englewood,WCTQ,FM,92100
+net88,308,21,Eustis,WEUS,AM,1240
+net88,308,22,Ft. Lauderdale,WIOD,AM,610
+net88,308,23,Ft. Myers,WWAM,AM,770
+net88,308,24,Ft. Pierce,WDKC,AM,1330
+net88,308,25,Gainesville,WQHL,FM,98100
+net88,308,26,Haines City,WHOO,AM,990
+net88,308,27,Hollywood,WIOD,AM,610
+net88,308,28,Jacksonville,WOKV,AM,600
+net88,308,29,Key West,WKIZ,AM,1500
+net88,308,30,Kissimmee,WHOO,AM,990
+net88,308,31,La Belle,WVHG,FM,92100
+net88,308,32,Lake Butler,WJXR,FM,92100
+net88,309,1,Lake City,WQHL,FM,98100
+net88,309,2,Lakeland,WLKF,AM,1430
+net88,309,3,Lake Wales,WLKF,AM,1430
+net88,309,4,Leesburg,WEUS,AM,1240
+net88,309,5,Live Oak,WQHL,FM,98100
+net88,309,6,Macclenny,WJXR,FM,92100
+net88,309,7,Madison,WQHL,FM,98100
+net88,309,8,Marathon,WKIZ,AM,1500
+net88,309,9,Marco Island,WWAM,AM,770
+net88,309,10,Melbourne,WLRQ,AM,1350
+net88,309,11,Miami,WIOD,AM,610
+net88,309,12,Moore Haven,WSWN,FM,93500
+net88,309,13,Naples,WWAM,AM,770
+net88,309,14,New Port Richey,WTKN,AM,570
+net88,309,15,New Smyrna Beach,WNDB,AM,1150
+net88,309,16,Ocala,WTMC,AM,1290
+net88,309,17,Okeechobee,WIOD,AM,610
+net88,309,18,Orlando,WHOO,AM,990
+net88,309,19,Ormond Beach,WNDB,AM,1150
+net88,309,20,Palatka,WSUZ,AM,800
+net88,309,21,Palmetto,WBRD,AM,1420
+net88,309,22,Perry,WGKR,AM,1310
+net88,309,23,Plant City,WLKF,AM,1430
+net88,309,24,Ponte Vedra Beach,WOKV,AM,600
+net88,309,25,Port Charlotte,WWAM,AM,770
+net88,309,26,Port Charlotte,WCTQ,FM,92100
+net88,309,27,Punta Gorda,WWAM,AM,770
+net88,309,28,Punta Gorda,WCTQ,FM,92100
+net88,309,29,St. Augustine,WFOY,AM,1240
+net88,309,30,St. Petersburg,WTKN,AM,570
+net88,309,31,Sanford,WHOO,AM,990
+net88,309,32,Sarasota,WBRD,AM,1420
+net88,309,33,Sarasota,WCTQ,FM,92100
+net88,309,34,Sebring,WJCM,AM,960
+net88,309,35,South Bay,WSWN,FM,93500
+net88,309,36,Starke,WJXR,FM,92100
+net88,309,37,Stuart,WSTU,AM,1450
+net88,309,38,Tampa,WTKN,AM,570
+net88,309,39,Titusville,WHOO,AM,990
+net88,309,40,Vero Beach,WTTB,AM,1490
+net88,309,41,Venice,WCTQ,FM,92100
+net88,309,42,Wauchula,WAUC,AM,1310
+net88,309,43,West Palm Beach,WJNO,AM,1230
+net88,309,44,West Palm Beach,WIOD,AM,610
+net88,309,45,Wildwood,WEUS,AM,1240
+net88,309,46,Winter Haven,WLKF,AM,1430
+net88,309,47,Winter Park,WHOO,AM,990
+net89,331,1,Apopka,WHOO,AM,990
+net89,331,2,Arcadia,WVHG,FM,92100
+net89,331,3,Atlantic Beach,WOKV,AM,600
+net89,331,4,Avon Park,WJCM,AM,960
+net89,331,5,Bartow,WLKF,AM,1430
+net89,331,6,Belle Glade,WSWN,FM,93500
+net89,331,7,Boca Raton,WIOD,AM,610
+net89,331,8,Bonita Springs,WWAM,AM,770
+net89,331,9,Bradenton,WBRD,AM,1420
+net89,331,10,Cape Coral,WWAM,AM,770
+net89,331,11,Clearwater,WTKN,AM,570
+net89,331,12,Clermont,WHOO,AM,990
+net89,331,13,Clewiston,WSWN,FM,93500
+net89,331,14,Cocoa,WLRQ,AM,1350
+net89,331,15,Cocoa Beach,WLRQ,AM,1350
+net89,331,16,Crestview,WCNU,AM,1010
+net89,331,17,Daytona Beach,WNDB,AM,1150
+net89,331,18,Deland,WHOO,AM,990
+net89,331,19,Disney World,WHOO,AM,990
+net89,331,20,Englewood,WWAM,AM,770
+net89,331,21,Eustis,WKIQ,AM,1240
+net89,331,22,Ft. Lauderdale,WIOD,AM,610
+net89,331,23,Ft. Myers,WWAM,AM,770
+net89,331,24,Ft. Pierce,WIRA,AM,1400
+net89,331,25,Gainesville,WQHL,FM,98100
+net89,331,26,Haines City,WHOO,AM,990
+net89,331,27,Hollywood,WIOD,AM,610
+net89,331,28,Jacksonville,WOKV,AM,600
+net89,331,29,Key West,WKIZ,AM,1500
+net89,331,30,Kissimmee,WHOO,AM,990
+net89,331,31,La Belle,WKZY,AM,1430
+net89,331,32,Lake Butler,WJXR,FM,92100
+net89,332,1,Lake City,WQHL,FM,98100
+net89,332,2,Lakeland,WLKF,AM,1430
+net89,332,3,Lake Wales,WKZJ,AM,1280
+net89,332,4,Leesburg,WKIQ,AM,1240
+net89,332,5,Live Oak,WQHL,FM,98100
+net89,332,6,Macclenny,WJXR,FM,92100
+net89,332,7,Madison,WQHL,FM,98100
+net89,332,8,Marathon,WKIZ,AM,1500
+net89,332,9,Marco Island,WWAM,AM,770
+net89,332,10,Melbourne,WLRQ,AM,1350
+net89,332,11,Miami,WIOD,AM,610
+net89,332,12,Moore Haven,WSWN,AM,900
+net89,332,13,Naples,WWAM,AM,770
+net89,332,14,New Port Richey,WTKN,AM,570
+net89,332,15,New Smyrna Beach,WNDB,AM,1150
+net89,332,16,Ocala,WTMC,AM,1290
+net89,332,17,Okeechobee,WIOD,AM,610
+net89,332,18,Orlando,WHOO,AM,990
+net89,332,19,Ormond Beach,WNDB,AM,1150
+net89,332,20,Palatka,WSUZ,AM,800
+net89,332,21,Palmetto,WBRD,AM,1420
+net89,332,22,Pensacola,WFXT,AM,980
+net89,332,23,Plant City,WLKF,AM,1430
+net89,332,24,Ponte Vedra Beach,WOKV,AM,600
+net89,332,25,Port Charlotte,WWAM,AM,770
+net89,332,26,Port Charlotte,WCTQ,FM,92100
+net89,332,27,Punta Gorda,WWAM,AM,770
+net89,332,28,Punta Gorda,WCTQ,FM,92100
+net89,332,29,St. Augustine,WFOY,AM,1240
+net89,332,30,St. Petersburg,WTKN,AM,570
+net89,332,31,Sanford,WHOO,AM,990
+net89,332,32,Sarasota,WBRD,AM,1420
+net89,332,33,Sarasota,WCTQ,FM,92100
+net89,332,34,Sebring,WJCM,AM,960
+net89,332,35,South Bay,WSWN,AM,900
+net89,332,36,Starke,WJXR,FM,92100
+net89,332,37,Stuart,WSTU,AM,1450
+net89,332,38,Tampa,WTKN,AM,570
+net89,332,39,Titusville,WHOO,AM,990
+net89,332,40,Vero Beach,WTTB,AM,1490
+net89,332,41,Venice,WBRD,AM,1420
+net89,332,42,Wauchula,WAUC,AM,1310
+net89,332,43,West Palm Beach,WJNO,AM,1230
+net89,332,44,West Palm Beach,WIOD,AM,610
+net89,332,45,Wildwood,WTMC,AM,1290
+net89,332,46,Winter Haven,WLKF,AM,1430
+net89,332,47,Winter Park,WHOO,AM,990

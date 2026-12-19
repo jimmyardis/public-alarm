@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Historical media census | Atlas of Public Alarm</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f3eb;color:#202f2d;font:18px/1.55 Georgia,serif;margin:0 auto;padding:2rem 5vw 5rem;max-width:1180px}
+a{color:#155856;text-underline-offset:3px}
+nav,button,select,input,label,summary,small,output,table{font:15px/1.45 system-ui,sans-serif}
+h1,h2,h3{line-height:1.1;font-weight:normal}
+h1{font-size:clamp(40px,6vw,76px);margin:32px 0 12px;letter-spacing:-.045em}
+h2{font-size:34px;margin:0 0 12px}
+h3{font-size:25px;margin:0 0 8px}
+p{max-width:72ch;margin:10px 0 18px}
+nav,.controls{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav a:first-child{margin-right:auto}
+section{border-top:2px solid #263a37;margin-top:36px;padding-top:22px}
+button,select,input{color:inherit;border:1px solid #909c93;background:#fffdf8;border-radius:3px;padding:9px;max-width:100%}
+button,summary,select{cursor:pointer}
+button:hover,button:focus-visible{background:#dce7df}
+.controls{align-items:flex-end}
+label{display:grid;gap:4px;min-width:0}
+output{display:block;margin:16px 0;color:#634a32}
+article{border-top:1px solid #c4c7b9;padding:18px 0;display:grid;grid-template-columns:minmax(185px,32%) 1fr;gap:20px}
+small{display:block;color:#525b55;margin:4px 0}
+strong{font-weight:600}
+ul{padding-left:1.2em;margin:6px 0}
+li{margin-bottom:10px}
+details{padding:8px 0}
+summary{color:#155856}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:6px;text-align:right;border-bottom:1px solid #d5d6ca}
+th:first-child{text-align:left}
+.scroll{overflow-x:auto}
+em{color:#8b431e}
+@media(max-width:690px){article{grid-template-columns:1fr;gap:6px}label{width:100%}nav a:first-child{width:100%}body{font-size:17px}}
+</style>
+</head>
+<body>
+<nav><a href="index.html">Atlas of Public Alarm</a><a href="#ownership">Ownership</a><a href="#comparison">Compare lists</a><a href="#distribution">Distribution</a><a href="#coverage">Coverage</a><a href="#method">Counting rules</a><button id="download">Export JSON</button></nav>
+<main>
+<h1>Historical media census</h1>
+<p>Who published, owned or carried the news in a given year? Explore a Washington newspaper merger and compare Florida press, TV and radio lists. National totals and local samples have separate scopes.</p>
+<section>
+<h2>Outlet histories</h2>
+<div class="controls">
+<label>Year<input id="year" type="number" min="1800" max="2100" value="1988"></label>
+<label>Geography<select id="place"><option value="">All places</option></select></label>
+<label>Medium<select id="medium"><option value="">All media</option></select></label>
+<label>Direct relationship<select id="connected"><option value="">All organizations</option></select></label>
+<label>Evidence<select id="quality"><option value="all">All evidence</option><option value="documented">Documented only</option></select></label>
+</div>
+<p class="controls"><button data-year="1972">1972 merger</button><button data-year="1988">1988 affiliations</button><button data-year="1989">1989 follow-up</button></p>
+<output id="status" aria-live="polite"></output>
+<div id="directory"></div>
+</section>
+<section id="ownership">
+<h2>Who holds the license?</h2>
+<p>In 1988, WNWS and WFTL listed the Associated Press as a news service. They had different license holders. <button id="show-ap">See both outlets</button> to compare their sources. The relationship filter above follows direct links only.</p>
+<p>Compare the Miami AM list and selected Florida FM stations against the <a href="https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=1">1988 yearbook</a>. Its directory includes information supplied through January 1. A blank group field means the review has no documented group owner. It cannot establish independence.</p>
+<div id="license-panels"></div>
+</section>
+<section id="comparison">
+<h2>Which stations appear across directories?</h2>
+<p>The 1988 <i>Television Factbook</i> lists commercial stations by market. The winter supplements of <i>American Radio</i> list AM stations. The Miami Dolphins listed broadcast contacts for sports coverage. Comparing both lists shows what a sports directory alone would miss.</p>
+<p>Format labels describe directory classifications. They cannot identify a listener, the language of every program or a station's news output. The radio comparisons use indexed text awaiting a visual audit.</p>
+<div id="comparisons"></div>
+<p>WCIX illustrates a second problem. The 1988 guide calls it independent and the trade press reports that it carried Fox. A station could carry network programs while retaining an independent identity. We preserve both descriptions.</p>
+<p>The 1989 guide lists WTVJ with NBC and WCIX with CBS. A <a href="https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1989/BC-1989-01-16.pdf#page=118">January ratings report</a> confirms both. The guide calls WSVN independent. Its Fox agreement still needs a dated program check.</p>
+<p>Places marked &ldquo;listed in&rdquo; identify contacts. &ldquo;Listed in market&rdquo; means a station appears under a market heading. Neither proves signal reach. A change of address alone cannot establish a move of studios, a licensing change or a shift in audience.</p>
+</section>
+<section id="distribution">
+<h2>One broadcast, many places</h2>
+<p>Where did the Miami Dolphins tell fans to tune in? Compare two seasons of the team's radio network. A station can appear under many places, and a place can list two stations. These are advertised options. Actual game carriage and audience size remain unknown.</p>
+<div class="scroll">
+<table><thead><tr><th>Season</th><th>Listings</th><th>Place labels</th><th>Call signs</th><th>Dial labels</th><th>Matched dial labels</th></tr></thead>
+<tbody id="network-counts"></tbody></table>
+</div>
+<p>Both introductions describe more than 35 stations in over 80 markets. The tables alone cannot establish those totals. Place labels include Disney World, and the guides give no market boundaries. The separately described Spanish broadcasts on WQBA fall outside these tables.</p>
+<p>Of 74 place labels shared by the guides, 62 keep the same dial options and 12 change. Perry appears only in 1988 and Pensacola only in 1989.</p>
+<p>Each dial label combines a call sign, band and frequency. Try <button id="try-wswn">WSWN</button> to see why counting call signs can hide changes. Only reviewed matches link to the outlet census.</p>
+<p>Two 1989 listings deserve a closer look. <a href="https://www.worldradiohistory.com/Archive-Radio-Ink/1989/Pulse-1989-08-11.pdf#page=27">Pulse</a> reported that the Belle Glade FM station changed to WBGF. The AM station kept a separate identity. In La Belle, the <a href="https://www.worldradiohistory.com/Archive-FM-Atlas/FM-Atlas-12-1989.pdf#page=33">1989 FM Atlas</a> lists WKZY at 92.1 FM. The guide still associates that frequency with WVHG under Arcadia and prints WKZY at 1430 AM under La Belle. Neither guide label earns a match from the FM entry.</p>
+<div class="controls">
+<label>Group by<select id="group-network"><option value="place">Place</option><option value="signal">Dial label</option></select></label>
+<label>Place or station<input type="search" id="network-query" placeholder="e.g. West Palm Beach"></label>
+<label>Show<select id="network-filter"><option value="changed">Changes only</option><option value="all">All listings</option></select></label>
+<button id="network-reset">Show all</button></div>
+<output id="network-status" aria-live="polite"></output>
+<div class="scroll"><table id="network-table"><thead><tr><th>Place</th><th>1988</th><th>1989</th></tr></thead><tbody></tbody></table></div>
+<small>Page links include a line number counted down the left column, then the right. A second frequency under the same place gets its own line. A dash means absent from the named list.</small>
+<details><summary>Guide pages and matching evidence</summary><div id="network-sources"></div></details>
+</section>
+<section id="coverage">
+<h2>What can we count?</h2>
+<p>These reference lists retain their own dates and units. A match identifies an entry. The archive audit tracks whether material survives, can be accessed, has been acquired and has been reviewed.</p>
+<h3>When a directory outlives a newspaper</h3>
+<p>Both Florida guides list the Evening Times alongside the Palm Beach Post. A <a href="https://www.pbchistoryonline.org/page/communication">county history</a> records their merger and a <a href="https://pure.lib.usf.edu/ws/portalfiles/portal/40722274/Florida%20Newspaper%20History%20Chronology%201783-2001.pdf#page=86">newspaper chronology</a> dates the end of the Times to September 25, 1987. Both later listings remain disputed. Each guide has nine news contacts split into eight newspaper labels, two wires and one specialty weekly. Two lines each name a pair of papers.</p>
+<p>The Miami News disappears from the 1989 list. Its <a href="https://museumofmiami.org/exhibition/from-the-archives/">museum collection</a> independently documents closure on December 31, 1988. The Fort Myers News Press enters this section in 1989 but already appeared among writer affiliations in 1988. A new listing alone says nothing about a launch.</p>
+<div id="frames"></div>
+</section>
+<section id="method">
+<h2>Counting rules</h2>
+<p>One outlet may have several names, owners or suppliers. A title change can preserve continuity. A merger links both predecessors to a successor. A network affiliation alone cannot establish that a station carried a particular story.</p>
+<p>Years include any documented part of the year. Several titles can appear in a transition year. Sources may describe a plan, a disputed claim or a provisional identification. No relationship carries forward past its evidence window.</p>
+<p>A purposive panel describes only its selected members. A national license total cannot measure independent newsrooms. Unknown archive coverage stays unknown. <a href="research/census.md">Read the protocol</a>.</p>
+</section>
+</main>
+<script src="data/census.js"></script>
+<script src="data/carriage.js"></script>
+<script src="census.js"></script>
+</body></html>

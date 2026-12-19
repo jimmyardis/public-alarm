@@ -1,0 +1,1420 @@
+{
+  "pages": [
+    {
+      "page": 0,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords",
+      "retrieved": "2026-12-19T07:55:03.972857+00:00",
+      "sha256": "19e4bfef1b24672b4635eb1831cbd2e491769aca630fae8ca399254322ea65b5",
+      "size": 100,
+      "next": "100"
+    },
+    {
+      "page": 1,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=100",
+      "retrieved": "2026-12-19T07:55:07.354336+00:00",
+      "sha256": "cdbb417e7a760092ab45b2a641e1bcef37c1b84bd6018532c5dec9f4c838ccd4",
+      "size": 100,
+      "next": "200"
+    },
+    {
+      "page": 2,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=200",
+      "retrieved": "2026-12-19T07:55:10.965497+00:00",
+      "sha256": "5e731a7e8fb9f4ec5e80bd97e90615b3767c2960bbbf2ca9406607cf1a7fbe32",
+      "size": 100,
+      "next": "300"
+    },
+    {
+      "page": 3,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=300",
+      "retrieved": "2026-12-19T07:55:18.654921+00:00",
+      "sha256": "2b3bb9d6fd910624328a65e7f478a82d9004fbd003714415034240981e98956b",
+      "size": 100,
+      "next": "400"
+    },
+    {
+      "page": 4,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=400",
+      "retrieved": "2026-12-19T07:55:22.835572+00:00",
+      "sha256": "ea92dccee41a640125f130da73cf87c6b99dac0ec99b02b9952ff0d5e9ad1397",
+      "size": 100,
+      "next": "500"
+    },
+    {
+      "page": 5,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=500",
+      "retrieved": "2026-12-19T07:55:26.904216+00:00",
+      "sha256": "784b5ff740f8b2d5f39adca804785d468f7812548c390ae5a3b77e5492cf2b93",
+      "size": 100,
+      "next": "600"
+    },
+    {
+      "page": 6,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=600",
+      "retrieved": "2026-12-19T07:55:31.011606+00:00",
+      "sha256": "ce1cf36d3dfee0a8eba6bbb39da6dec8b03236fa0db43e4591ab8a4d2b7f68dd",
+      "size": 100,
+      "next": "700"
+    },
+    {
+      "page": 7,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=700",
+      "retrieved": "2026-12-19T07:55:35.136331+00:00",
+      "sha256": "06973371bfcd103b79c09b2dd3f8af7c8797bdabea281578d67175b73f6948da",
+      "size": 100,
+      "next": "800"
+    },
+    {
+      "page": 8,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=800",
+      "retrieved": "2026-12-19T07:55:39.263756+00:00",
+      "sha256": "ecfd53c3987f6e5dae1655455395c97b1753f75b949f1a80d5a8acc0a167a531",
+      "size": 100,
+      "next": "900"
+    },
+    {
+      "page": 9,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=900",
+      "retrieved": "2026-12-19T07:55:43.422890+00:00",
+      "sha256": "4ff65f058d4af020735ef9d3039aacf94a0bc123c40061fb05d0a6705ff325a2",
+      "size": 100,
+      "next": "1000"
+    },
+    {
+      "page": 10,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1000",
+      "retrieved": "2026-12-19T07:55:49.059338+00:00",
+      "sha256": "e6c668ed4ddecc32e428e16442fc64c58b0bca8548434ef5425b3e28f451deeb",
+      "size": 100,
+      "next": "1100"
+    },
+    {
+      "page": 11,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1100",
+      "retrieved": "2026-12-19T07:55:57.251555+00:00",
+      "sha256": "b2cbca6ddd75c39ce7434226859a7b1f51a535d234b81529c3117fcc61462d97",
+      "size": 100,
+      "next": "1200"
+    },
+    {
+      "page": 12,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1200",
+      "retrieved": "2026-12-19T07:56:05.356669+00:00",
+      "sha256": "dd4c7c58fc36d95a2ab9750ade65df6af9a7feb018dde968dd58ff1fae553b76",
+      "size": 100,
+      "next": "1300"
+    },
+    {
+      "page": 13,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1300",
+      "retrieved": "2026-12-19T07:56:13.561693+00:00",
+      "sha256": "702d8b379c0be812b352ab610c8559b5d990e98058b20a3b948e9b7809c6d79c",
+      "size": 100,
+      "next": "1400"
+    },
+    {
+      "page": 14,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1400",
+      "retrieved": "2026-12-19T07:56:21.641115+00:00",
+      "sha256": "94a8f249bca615decd240a9523a45afc10f3d8720a4e3e7e5bcc173fbffa5637",
+      "size": 100,
+      "next": "1500"
+    },
+    {
+      "page": 15,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1500",
+      "retrieved": "2026-12-19T07:56:29.765818+00:00",
+      "sha256": "a77a1a08c75f835ff5d871e8acc0040e2f71391e3a3e91ea6fad9b0f90a8d750",
+      "size": 100,
+      "next": "1600"
+    },
+    {
+      "page": 16,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1600",
+      "retrieved": "2026-12-19T07:56:37.986776+00:00",
+      "sha256": "027b0c9b0e9f40c5d9da9b3040b1e9618834b207fb726657845b360eefa958f3",
+      "size": 100,
+      "next": "1700"
+    },
+    {
+      "page": 17,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1700",
+      "retrieved": "2026-12-19T07:56:45.940579+00:00",
+      "sha256": "4975725ecee4176e9d9920864d50f51062249599202fef7cb6ae9bc788283f25",
+      "size": 100,
+      "next": "1800"
+    },
+    {
+      "page": 18,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1800",
+      "retrieved": "2026-12-19T07:56:53.837200+00:00",
+      "sha256": "2e63bf4a0e7cab2bfd4c83d78aec4315172819abb62cd0aa4328aa9fda752a07",
+      "size": 100,
+      "next": "1900"
+    },
+    {
+      "page": 19,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=1900",
+      "retrieved": "2026-12-19T07:57:00.811092+00:00",
+      "sha256": "09242b1fd535b4f49d83f43167d564d7372f1ab547895542d9758146761b4a10",
+      "size": 100,
+      "next": "2000"
+    },
+    {
+      "page": 20,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2000",
+      "retrieved": "2026-12-19T07:57:07.961637+00:00",
+      "sha256": "c10f0a1c6795e98c849c1b3c7c8068cfb0003cba4d7eb99cd0762493296ee3b0",
+      "size": 100,
+      "next": "2100"
+    },
+    {
+      "page": 21,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2100",
+      "retrieved": "2026-12-19T07:57:15.581268+00:00",
+      "sha256": "546694435d42349162408cc1e551571688ddede53d9c298c6b549c2cea238884",
+      "size": 100,
+      "next": "2200"
+    },
+    {
+      "page": 22,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2200",
+      "retrieved": "2026-12-19T07:57:23.279782+00:00",
+      "sha256": "76f879ea9fe0507e836b452dc042bbcf31833c99aef0609144c1cb33d2123431",
+      "size": 100,
+      "next": "2300"
+    },
+    {
+      "page": 23,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2300",
+      "retrieved": "2026-12-19T07:57:29.799581+00:00",
+      "sha256": "57fd82378326f0684a71ab3ff58ca18a3599bf792b6172a9784f3d4d2f92de9f",
+      "size": 100,
+      "next": "2400"
+    },
+    {
+      "page": 24,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2400",
+      "retrieved": "2026-12-19T07:57:37.647221+00:00",
+      "sha256": "c3f489bc10a9de7b91762dd2407a7730f94257377aa12438bfdfe40c2f622af5",
+      "size": 100,
+      "next": "2500"
+    },
+    {
+      "page": 25,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2500",
+      "retrieved": "2026-12-19T07:57:45.811705+00:00",
+      "sha256": "deb0b983dcb65a27d5d4bfee330169091b95e6c38ddca324bc6c1cf7a5a93753",
+      "size": 100,
+      "next": "2600"
+    },
+    {
+      "page": 26,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2600",
+      "retrieved": "2026-12-19T07:57:53.715399+00:00",
+      "sha256": "f2fa33666988bbc46ec7608324767813b1737eeac5e2fa2aab9c4a16a0e32d60",
+      "size": 100,
+      "next": "2700"
+    },
+    {
+      "page": 27,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2700",
+      "retrieved": "2026-12-19T07:58:01.389217+00:00",
+      "sha256": "27549253e2b7af61da502cd1a9727b523d67c5c3e66298c0d41a3b4521e82d41",
+      "size": 100,
+      "next": "2800"
+    },
+    {
+      "page": 28,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2800",
+      "retrieved": "2026-12-19T07:58:09.516485+00:00",
+      "sha256": "eeb536fe114e5ba677a52ae26683466f413fe125e5a0c2ee953ab326d18c7c8b",
+      "size": 100,
+      "next": "2900"
+    },
+    {
+      "page": 29,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=2900",
+      "retrieved": "2026-12-19T07:58:16.473321+00:00",
+      "sha256": "a0da3d7a0127694395191eb1d80e367c2fa588d402042fac6974e1656df64002",
+      "size": 100,
+      "next": "3000"
+    },
+    {
+      "page": 30,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3000",
+      "retrieved": "2026-12-19T07:58:21.389806+00:00",
+      "sha256": "b5b157232cf3be660ac10a4e55c9941ab905d092900725b1f92d0bab59b9409b",
+      "size": 100,
+      "next": "3100"
+    },
+    {
+      "page": 31,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3100",
+      "retrieved": "2026-12-19T07:58:26.228533+00:00",
+      "sha256": "cfd832e4004555e5ed678b2e6418ce9e54c8927fd29f06859c26c3563cd9afd2",
+      "size": 100,
+      "next": "3200"
+    },
+    {
+      "page": 32,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3200",
+      "retrieved": "2026-12-19T07:58:30.946416+00:00",
+      "sha256": "7e7be0ab67ec0d20257c87f004c6e829821038cb4be8cc62e91940cbcb53b56e",
+      "size": 100,
+      "next": "3300"
+    },
+    {
+      "page": 33,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3300",
+      "retrieved": "2026-12-19T07:58:35.676062+00:00",
+      "sha256": "27c8b6137d7d92c3eb7b9afaf26ad9f7a5cf042a3c0c02f9abd7c64dd2486f5d",
+      "size": 100,
+      "next": "3400"
+    },
+    {
+      "page": 34,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3400",
+      "retrieved": "2026-12-19T07:58:40.082177+00:00",
+      "sha256": "7013b80372a4f63cf61c7ec65bf198c7259a6e2f892dc3221c032119af351757",
+      "size": 100,
+      "next": "3500"
+    },
+    {
+      "page": 35,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3500",
+      "retrieved": "2026-12-19T07:58:44.432427+00:00",
+      "sha256": "fd24f06de14e44d005d6771bdb727f8f5793a0d230c473fc9e9ba49afabb1e56",
+      "size": 100,
+      "next": "3600"
+    },
+    {
+      "page": 36,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3600",
+      "retrieved": "2026-12-19T07:58:48.819506+00:00",
+      "sha256": "800205fd636aefaad44b71b298b6c8dac6af870d263d27dc2d746b7e09dd131c",
+      "size": 100,
+      "next": "3700"
+    },
+    {
+      "page": 37,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3700",
+      "retrieved": "2026-12-19T07:58:53.206245+00:00",
+      "sha256": "46d900bb4108b5b856ee9fecc502770b4782824057aa66a894448390f611d975",
+      "size": 100,
+      "next": "3800"
+    },
+    {
+      "page": 38,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3800",
+      "retrieved": "2026-12-19T07:58:57.968233+00:00",
+      "sha256": "c18b6597e02ebb49b0245302c41a46641d1ef21cca3624dad43995da56157b75",
+      "size": 100,
+      "next": "3900"
+    },
+    {
+      "page": 39,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=3900",
+      "retrieved": "2026-12-19T07:59:02.290893+00:00",
+      "sha256": "7b0f9d3cd347485cce24d74b2860b8c7d84ac38d06379bcd799745d37a003ed6",
+      "size": 100,
+      "next": "4000"
+    },
+    {
+      "page": 40,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4000",
+      "retrieved": "2026-12-19T07:59:06.772673+00:00",
+      "sha256": "605c3cad7d00cdb60f34e9a58944af7f48d60e1b6239fb4f2740a7eaa96d8fea",
+      "size": 100,
+      "next": "4100"
+    },
+    {
+      "page": 41,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4100",
+      "retrieved": "2026-12-19T07:59:11.590508+00:00",
+      "sha256": "a6ed14d6af5f3ebac88cd093b2f3c5d8ea6e192a33a23d70af8e0f0778e716dd",
+      "size": 100,
+      "next": "4200"
+    },
+    {
+      "page": 42,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4200",
+      "retrieved": "2026-12-19T07:59:16.258155+00:00",
+      "sha256": "a526cf7d7ef368cfdd233262e1f7174a42eb01d5944f527fd3c4ffa5e5f9280e",
+      "size": 100,
+      "next": "4300"
+    },
+    {
+      "page": 43,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4300",
+      "retrieved": "2026-12-19T07:59:20.638814+00:00",
+      "sha256": "d0bffb2501af45eabd964e743ceea723e1f71328586bc1f69743b67a87aa70be",
+      "size": 100,
+      "next": "4400"
+    },
+    {
+      "page": 44,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4400",
+      "retrieved": "2026-12-19T07:59:25.122307+00:00",
+      "sha256": "0cbe7323c3d54730515d9b63d500f8dd4b5a6a477efff5d547f8de9bd526f48c",
+      "size": 100,
+      "next": "4500"
+    },
+    {
+      "page": 45,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4500",
+      "retrieved": "2026-12-19T07:59:29.839602+00:00",
+      "sha256": "208ba317efe2baf49cb8bdfa5fb1fec5a9b89f18a9705361e245c4582441fd2c",
+      "size": 100,
+      "next": "4600"
+    },
+    {
+      "page": 46,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4600",
+      "retrieved": "2026-12-19T07:59:34.249724+00:00",
+      "sha256": "c81a2f881969d8b61849ddc931d8b839e79138a78f4106592e9a8a4b06e43d46",
+      "size": 100,
+      "next": "4700"
+    },
+    {
+      "page": 47,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4700",
+      "retrieved": "2026-12-19T07:59:38.748669+00:00",
+      "sha256": "601128f96086d4de13b6783a7429a55db276e1169c082b20e5eb964b6b731e53",
+      "size": 100,
+      "next": "4800"
+    },
+    {
+      "page": 48,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4800",
+      "retrieved": "2026-12-19T07:59:43.073913+00:00",
+      "sha256": "5159a75737afaf5c129758000c0b507202775f94dd044b365b3a4ac4784d3f47",
+      "size": 100,
+      "next": "4900"
+    },
+    {
+      "page": 49,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=4900",
+      "retrieved": "2026-12-19T07:59:47.437586+00:00",
+      "sha256": "772bbc61e46053d2a2e5ecafeb5fbbd5a8dbe82b2240d3a42efc392615a397e4",
+      "size": 100,
+      "next": "5000"
+    },
+    {
+      "page": 50,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5000",
+      "retrieved": "2026-12-19T07:59:51.779858+00:00",
+      "sha256": "b6919ee7bada9de95f0b38bba6c4925b3e21244bf021cafe3bb864550c170277",
+      "size": 100,
+      "next": "5100"
+    },
+    {
+      "page": 51,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5100",
+      "retrieved": "2026-12-19T07:59:56.664624+00:00",
+      "sha256": "f2ea2d84e34f7ba2d9130b45f4373ba0eff8498450409f94d4245f930ac20caa",
+      "size": 100,
+      "next": "5200"
+    },
+    {
+      "page": 52,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5200",
+      "retrieved": "2026-12-19T08:00:01.027442+00:00",
+      "sha256": "6e2cc9cc65b5cbaa333ae2c00c17d5fbd1627f34d130b032d2fd9beab45034b6",
+      "size": 100,
+      "next": "5300"
+    },
+    {
+      "page": 53,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5300",
+      "retrieved": "2026-12-19T08:00:05.463786+00:00",
+      "sha256": "fe06b3dd66b6a35a2ab453238e35708cddb83165c147a1129303229a6115a5d5",
+      "size": 100,
+      "next": "5400"
+    },
+    {
+      "page": 54,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5400",
+      "retrieved": "2026-12-19T08:00:10.137242+00:00",
+      "sha256": "0d9f7819cb3843dbd989de21bfaf97ed7d614b506e7547ddf71ae6910e436fc8",
+      "size": 100,
+      "next": "5500"
+    },
+    {
+      "page": 55,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5500",
+      "retrieved": "2026-12-19T08:00:14.416799+00:00",
+      "sha256": "a071e6f3c8c261044e059b664e6159352372d4c7fb239bda6340aa65e31b6b16",
+      "size": 100,
+      "next": "5600"
+    },
+    {
+      "page": 56,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5600",
+      "retrieved": "2026-12-19T08:00:18.835171+00:00",
+      "sha256": "5b43232ba4ebb5fe939b914831470cdfad52d7b54c6ff4dcf98e01bf10857494",
+      "size": 100,
+      "next": "5700"
+    },
+    {
+      "page": 57,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5700",
+      "retrieved": "2026-12-19T08:00:23.252928+00:00",
+      "sha256": "8fafd60ba794cdad96e9ba6fc479458d2d200b63a8c46b198c54d2ed90c5f50a",
+      "size": 100,
+      "next": "5800"
+    },
+    {
+      "page": 58,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5800",
+      "retrieved": "2026-12-19T08:00:27.721532+00:00",
+      "sha256": "0638bec9293cdca6a02f7a1a0d1a8933985657e367f1e55fb6dda341bb225f62",
+      "size": 100,
+      "next": "5900"
+    },
+    {
+      "page": 59,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=5900",
+      "retrieved": "2026-12-19T08:00:32.041638+00:00",
+      "sha256": "31071add83a176cf0e4c732f4f00922cc2b68d564e802d78ee5aacc78d564452",
+      "size": 100,
+      "next": "6000"
+    },
+    {
+      "page": 60,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6000",
+      "retrieved": "2026-12-19T08:00:36.629412+00:00",
+      "sha256": "b445ad3c50c49af162f1a5dfe2ddfa800090ccb71bced147b0798d1d4b67fbe7",
+      "size": 100,
+      "next": "6100"
+    },
+    {
+      "page": 61,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6100",
+      "retrieved": "2026-12-19T08:00:41.003443+00:00",
+      "sha256": "d1d14a7791856490c9031ac92c8ad132285f8c542c0d3257e7f7c3bcc4b2b94b",
+      "size": 100,
+      "next": "6200"
+    },
+    {
+      "page": 62,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6200",
+      "retrieved": "2026-12-19T08:00:45.388578+00:00",
+      "sha256": "791ea31775c5e1072726aa0cb998f488a3eb32b238ba9830c1030f85c3164f8f",
+      "size": 100,
+      "next": "6300"
+    },
+    {
+      "page": 63,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6300",
+      "retrieved": "2026-12-19T08:00:49.953136+00:00",
+      "sha256": "33cc83b70fe2e81ff5b9bc0e9e66fe7890bc431124da107b50968730b3fefda4",
+      "size": 100,
+      "next": "6400"
+    },
+    {
+      "page": 64,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6400",
+      "retrieved": "2026-12-19T08:00:55.413494+00:00",
+      "sha256": "068684bd0832c8e4cc05aedbe711185f617f3ba8d031ddd88b24c954168b0fb3",
+      "size": 100,
+      "next": "6500"
+    },
+    {
+      "page": 65,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6500",
+      "retrieved": "2026-12-19T08:01:03.009772+00:00",
+      "sha256": "99e21c6ed2d0f85811127dacc3e6965b4f6fe57ff1c3faaf5293def8797b49a5",
+      "size": 100,
+      "next": "6600"
+    },
+    {
+      "page": 66,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6600",
+      "retrieved": "2026-12-19T08:01:10.748521+00:00",
+      "sha256": "9e3b62999bb551346711d9421babd13e099767e318db25c00976c4db2c4dd579",
+      "size": 100,
+      "next": "6700"
+    },
+    {
+      "page": 67,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6700",
+      "retrieved": "2026-12-19T08:01:18.238301+00:00",
+      "sha256": "a271249c69e0d40ef31a9a243960409899bbcba67b6c4a74994c594dabe9c8a9",
+      "size": 100,
+      "next": "6800"
+    },
+    {
+      "page": 68,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6800",
+      "retrieved": "2026-12-19T08:01:25.849934+00:00",
+      "sha256": "16a9ff7396b656e02d5bbf58c968019efa7f543bd7453fc3516cb50cded4bd2a",
+      "size": 100,
+      "next": "6900"
+    },
+    {
+      "page": 69,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=6900",
+      "retrieved": "2026-12-19T08:01:33.243917+00:00",
+      "sha256": "ea0312260e2bc88c8159affb27f56e4517fc5cfa088f443a48d56aae43ba96fd",
+      "size": 100,
+      "next": "7000"
+    },
+    {
+      "page": 70,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7000",
+      "retrieved": "2026-12-19T08:01:41.405584+00:00",
+      "sha256": "d43a9f111d5195c82c7ceb1f866187de4b09c4969f10dfae8022eda05a57bca2",
+      "size": 100,
+      "next": "7100"
+    },
+    {
+      "page": 71,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7100",
+      "retrieved": "2026-12-19T08:01:48.822007+00:00",
+      "sha256": "631da4a1e6a7856bcd40ba9472e1ef7d3a1587b8d28f553066e3931501ba21ac",
+      "size": 100,
+      "next": "7200"
+    },
+    {
+      "page": 72,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7200",
+      "retrieved": "2026-12-19T08:01:55.346679+00:00",
+      "sha256": "3cf4f9cbd5de5e5f21e35c87fcc28eb45525b663151c730270d84f1625acf202",
+      "size": 100,
+      "next": "7300"
+    },
+    {
+      "page": 73,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7300",
+      "retrieved": "2026-12-19T08:02:02.981893+00:00",
+      "sha256": "0e6920a05243c9ec94900c08693c702164921e9d36960353de457b12f5fb181f",
+      "size": 100,
+      "next": "7400"
+    },
+    {
+      "page": 74,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7400",
+      "retrieved": "2026-12-19T08:02:10.732954+00:00",
+      "sha256": "c6f67245d9e99829160a738eb35744b6695233678e23a5bc9fbc30063fce81a8",
+      "size": 100,
+      "next": "7500"
+    },
+    {
+      "page": 75,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7500",
+      "retrieved": "2026-12-19T08:02:18.411758+00:00",
+      "sha256": "86249ddb8061e856c004ea6f7707765e8ceb55df9ddd9ad08f22f4b944a56552",
+      "size": 100,
+      "next": "7600"
+    },
+    {
+      "page": 76,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7600",
+      "retrieved": "2026-12-19T08:02:25.952054+00:00",
+      "sha256": "14af88ec3644c0e9b2331bd39b218d329b59d4cf5e786e96193fb1f8ade8b9c8",
+      "size": 100,
+      "next": "7700"
+    },
+    {
+      "page": 77,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7700",
+      "retrieved": "2026-12-19T08:02:33.651704+00:00",
+      "sha256": "df877fe898ae6def7f799ccc1b9dae68c9a3842669477a02ae463056c33cea08",
+      "size": 100,
+      "next": "7800"
+    },
+    {
+      "page": 78,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7800",
+      "retrieved": "2026-12-19T08:02:41.330586+00:00",
+      "sha256": "f24829400288269f20d97f871fa28576817b99aaef8d5d6afb119d4c9d9f7011",
+      "size": 100,
+      "next": "7900"
+    },
+    {
+      "page": 79,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=7900",
+      "retrieved": "2026-12-19T08:02:49.079179+00:00",
+      "sha256": "c33e66e767fb8e744df745ce2a747bbba11a6b4a7beb95b5ca9608909282dce7",
+      "size": 100,
+      "next": "8000"
+    },
+    {
+      "page": 80,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8000",
+      "retrieved": "2026-12-19T08:02:56.838770+00:00",
+      "sha256": "1c39ce82e96340e293a0af27a1f0b9199ed0a52e84d826270aaa43276371fc55",
+      "size": 100,
+      "next": "8100"
+    },
+    {
+      "page": 81,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8100",
+      "retrieved": "2026-12-19T08:03:04.894635+00:00",
+      "sha256": "bc6799f85ccdee52f1bf945e10b54b25f3fe79ace001daccebcd0ae98abee275",
+      "size": 100,
+      "next": "8200"
+    },
+    {
+      "page": 82,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8200",
+      "retrieved": "2026-12-19T08:03:12.947165+00:00",
+      "sha256": "7d123a54982d691bb4740d60c8752b3e6d25ec883a4c800b13f303cf85e5cfc7",
+      "size": 100,
+      "next": "8300"
+    },
+    {
+      "page": 83,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8300",
+      "retrieved": "2026-12-19T08:03:21.170120+00:00",
+      "sha256": "e813a938413244badfd873594d5df7fd1d3ef000c8579d036ecade77d8e82366",
+      "size": 100,
+      "next": "8400"
+    },
+    {
+      "page": 84,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8400",
+      "retrieved": "2026-12-19T08:03:28.993462+00:00",
+      "sha256": "5cabf1613cc7558b280e447ae2eec9237248f780ecc60cea32154d582c7a027c",
+      "size": 100,
+      "next": "8500"
+    },
+    {
+      "page": 85,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8500",
+      "retrieved": "2026-12-19T08:03:36.525551+00:00",
+      "sha256": "16554a2033d10e6d8bf18b0885669105dd36654cfb2b98998ed33fb6425c10f0",
+      "size": 100,
+      "next": "8600"
+    },
+    {
+      "page": 86,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8600",
+      "retrieved": "2026-12-19T08:03:44.251173+00:00",
+      "sha256": "c6729a5fa6219b419d35012c205adb045d051c84d58e049f8d746c0ce773aff3",
+      "size": 100,
+      "next": "8700"
+    },
+    {
+      "page": 87,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8700",
+      "retrieved": "2026-12-19T08:03:52.094252+00:00",
+      "sha256": "d1517e471c8018fe855143428a1d33f460f818a85b84c09cfd35c2f0d9f813c4",
+      "size": 100,
+      "next": "8800"
+    },
+    {
+      "page": 88,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8800",
+      "retrieved": "2026-12-19T08:03:59.516712+00:00",
+      "sha256": "7ef929095a7efe2d5fff124f96ec733a8e6b46b5769ea3de3bd8931d0245dd15",
+      "size": 100,
+      "next": "8900"
+    },
+    {
+      "page": 89,
+      "url": "https://americanarchive.org/oai.xml?verb=ListRecords&resumptionToken=8900",
+      "retrieved": "2026-12-19T08:04:07.345538+00:00",
+      "sha256": "e9acfe7880b5d5981e55167f0e42faab8215b69552c772eaeec0d4e6703f9b57",
+      "size": 100,
+      "next": "9000"
+    }
+  ],
+  "records": [
+    {
+      "archive_id": "cpb-aacip/507-639k35mz2x",
+      "created": "1997-06-20",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 29
+    },
+    {
+      "archive_id": "cpb-aacip/507-5h7br8n272",
+      "created": "1997-02-19",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 29
+    },
+    {
+      "archive_id": "cpb-aacip/507-736m03zf52",
+      "created": "1991-03-20",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 29
+    },
+    {
+      "archive_id": "cpb-aacip/507-736m03zg3q",
+      "created": "1999-12-07",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 29
+    },
+    {
+      "archive_id": "cpb-aacip/507-6688g8g41d",
+      "created": "1998-11-30",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 29
+    },
+    {
+      "archive_id": "cpb-aacip/507-6688g8g389",
+      "created": "1999-03-17",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 29
+    },
+    {
+      "archive_id": "cpb-aacip/507-6t0gt5g216",
+      "created": "1997-07-11",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-4x54f1n490",
+      "created": "1996-05-20",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-6m3319sp8r",
+      "created": "1999-04-15",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-5t3fx74h04",
+      "created": "1999-11-25",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-5t3fx74k85",
+      "created": "1993-05-14",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-5717m04j90",
+      "created": "1996-11-12",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-599z02zs1d",
+      "created": "1999-08-05",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-610vq2st2j",
+      "created": "1999-01-29",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-6w96689664",
+      "created": "1998-12-15",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-513tt4g93m",
+      "created": "1996-08-20",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-5d8nc5sx0c",
+      "created": "1999-05-21",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-5m6251g696",
+      "created": "1998-03-24",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-mw28912h2q",
+      "created": "1998-01-19",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-ng4gm82d52",
+      "created": "1988-08-17",
+      "title": "Republican Convention",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-kk94747p0g",
+      "created": "1995-09-13",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-n58cf9k34m",
+      "created": "1993-01-29",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-kd1qf8kb7b",
+      "created": "1995-01-16",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-nk3610wp9q",
+      "created": "1994-10-11",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-m61bk17f6s",
+      "created": "1991-07-12",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 30
+    },
+    {
+      "archive_id": "cpb-aacip/507-7h1dj5933r",
+      "created": "1998-05-04",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-9c6rx94259",
+      "created": "1995-02-27",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-8s4jm2452z",
+      "created": "1992-10-19",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-959c53fm7v",
+      "created": "1988-08-18",
+      "title": "Republican Convention",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-7940r9mr5w",
+      "created": "1996-01-26",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-8k74t6fq3z",
+      "created": "1985-12-24",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-862b85477r",
+      "created": "1995-09-06",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-862b85476f",
+      "created": "1994-09-02",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-7659c6sn4k",
+      "created": "1997-09-15",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-862b85453z",
+      "created": "1998-12-17",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-8p5v698w4v",
+      "created": "1999-02-19",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-804xg9fz0j",
+      "created": "1994-06-06",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-833mw28z42",
+      "created": "1985-11-21",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-qj77s7jm87",
+      "created": "1999-09-06",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-p55db7wm3j",
+      "created": "1995-08-11",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-p843r0qm72",
+      "created": "1997-11-07",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-p843r0qm44",
+      "created": "1987-08-12",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 31
+    },
+    {
+      "archive_id": "cpb-aacip/507-q23qv3cw14",
+      "created": "1999-09-15",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-qb9v11wc1s",
+      "created": "1999-11-09",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-nv9959d13c",
+      "created": "1998-07-23",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-pc2t43js98",
+      "created": "1997-01-01",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-q23qv3ct8r",
+      "created": "1985-10-14",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-qf8jd4qg7n",
+      "created": "1998-12-01",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-r20rr1qg6q",
+      "created": "1992-10-26",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-pv6b27qk74",
+      "created": "1998-01-15",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-qr4nk37141",
+      "created": "1994-12-27",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-cj87h1f87k",
+      "created": "1997-08-21",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-cv4bn9xr6g",
+      "created": "1998-11-23",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-db7vm43h8j",
+      "created": "1999-08-04",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-cj87h1fd24",
+      "created": "1993-03-02",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-d50ft8f56q",
+      "created": "1988-08-15",
+      "title": "Republican Convention",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-cz3222rv9n",
+      "created": "1992-07-30",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-cv4bn9xv3c",
+      "created": "1995-03-09",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-dj58c9rs53",
+      "created": "1998-07-08",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-9k45q4s74r",
+      "created": "1985-07-16",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-9z90863v0d",
+      "created": "1988-07-19",
+      "title": "Democratic Convention",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-cc0tq5s37n",
+      "created": "1993-09-29",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-td9n29q051",
+      "created": "1988-08-17",
+      "title": "Republican Convention",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-tq5r786g9s",
+      "created": "1999-05-18",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-v97zk56d7z",
+      "created": "1998-11-02",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-vh5cc0vp20",
+      "created": "1999-11-26",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-th8bg2j471",
+      "created": "1986-11-07",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 32
+    },
+    {
+      "archive_id": "cpb-aacip/507-vh5cc0vq0n",
+      "created": "1996-08-28",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-vh5cc0vq3k",
+      "created": "1997-08-08",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-r785h7cn6j",
+      "created": "1985-12-19",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-tb0xp6vt9c",
+      "created": "1987-02-04",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-v40js9j343",
+      "created": "1997-03-25",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-vt1gh9c398",
+      "created": "1986-08-07",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-x639z91876",
+      "created": "1998-04-22",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-vq2s46j34j",
+      "created": "1992-08-04",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-vx05x26b3m",
+      "created": "1999-12-23",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-w950g3hx79",
+      "created": "1999-01-22",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-vx05x2684c",
+      "created": "1985-12-27",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-w66930pq8s",
+      "created": "1998-04-15",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-w66930pr1w",
+      "created": "1997-01-20",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-wd3pv6c281",
+      "created": "1997-12-08",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-rb6vx06s9r",
+      "created": "1988-08-16",
+      "title": "Republican Convention",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-t727941q3t",
+      "created": "1988-12-15",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-sq8qb9vz8s",
+      "created": "1997-05-26",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-sq8qb9vz7g",
+      "created": "1999-03-09",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-t43hx16p5v",
+      "created": "1992-04-28",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-rn3028q87t",
+      "created": "1998-06-22",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-rx93776s21",
+      "created": "1998-05-29",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-t43hx16m3p",
+      "created": "1997-04-14",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-r49g44jn24",
+      "created": "1992-07-22",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-sx6445j766",
+      "created": "1999-12-10",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-rn3028q828",
+      "created": "1987-08-25",
+      "title": "Turnaround Show",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 33
+    },
+    {
+      "archive_id": "cpb-aacip/507-348gf0nf6d",
+      "created": "1997-04-07",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 64
+    },
+    {
+      "archive_id": "cpb-aacip/507-3t9d50gf61",
+      "created": "1997-08-05",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 64
+    },
+    {
+      "archive_id": "cpb-aacip/507-3x83j39m7w",
+      "created": "1999-12-02",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 64
+    },
+    {
+      "archive_id": "cpb-aacip/507-4746q1t29t",
+      "created": "1999-07-07",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 72
+    },
+    {
+      "archive_id": "cpb-aacip/507-3f4kk94z7d",
+      "created": "1995-10-13",
+      "title": "The MacNeil/Lehrer NewsHour",
+      "series": "The MacNeil/Lehrer NewsHour",
+      "page": 72
+    },
+    {
+      "archive_id": "cpb-aacip/507-1v5bc3td7f",
+      "created": "1997-04-17",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 72
+    },
+    {
+      "archive_id": "cpb-aacip/507-2r3nv99t7n",
+      "created": "1997-05-06",
+      "title": "The NewsHour with Jim Lehrer",
+      "series": "The NewsHour with Jim Lehrer",
+      "page": 72
+    }
+  ],
+  "repeated": 0
+}
