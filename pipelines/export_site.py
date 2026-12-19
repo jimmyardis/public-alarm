@@ -32,8 +32,12 @@ def exports(db):
             SELECT * FROM syndication_sources ORDER BY program_id,reference_year,source_id
         """)],
     }
+    retrospective = [dict(r) for r in db.execute("""
+        SELECT * FROM retrospective_catalog WHERE program_id='oprah' ORDER BY reference_date,guid
+    """)]
     episodes = json.dumps(registry, indent=2, ensure_ascii=False)
     return {
+        "data/oprah.js": "const oprahCatalog = " + json.dumps(retrospective, indent=2) + ";\n",
         "data/guides.js": "const guides = " + json.dumps(guide, indent=2) + ";\n",
         "data/carriage.js": "const reportedSlots = " + json.dumps(slots, indent=2) + ";\n",
         "data/census.js": census.javascript(db),

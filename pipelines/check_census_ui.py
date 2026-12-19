@@ -91,8 +91,19 @@ def check(browser, db, width):
     sally.locator("summary").click()
     assert sally.locator("a").count() == 2
     assert page.evaluate("document.documentElement.scrollWidth") <= width
+    page.get_by_text("Oprah selections").click()
+    page.wait_for_url("**/oprah.html")
+    page.locator("#items tr").first.wait_for()
+    assert page.locator("#items tr").count() == 38
+    page.locator("#focus").click()
+    assert page.locator("#items tr").count() == 4
+    page.locator("#reset").click()
+    assert page.locator("#items tr").count() == 87
+    page.fill("#query", "handgun")
+    assert page.locator("#items time").all_text_contents() == ["1989-06-27","2020-05-05"]
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
     assert not errors, errors
-    print(f"{width}px verified directory, {total} comparison rows, complete export and five guide issues")
+    print(f"{width}px verified directory, {total} comparison rows, complete export five guide issues and podcast catalog")
     page.close()
 
 

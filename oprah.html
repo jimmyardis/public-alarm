@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Oprah Winfrey Show | Archive selections</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1040px;padding:2rem 5vw 5rem;background:#f5f1e8;color:#282c29;font:18px/1.55 Georgia,serif}
+nav,label,input,select,button,small,output,summary,th,time{font:15px/1.5 system-ui,sans-serif}
+a,summary{color:#1d5554;text-underline-offset:3px}
+h1,h2{font-weight:normal;line-height:1.06;margin:1rem 0}
+h1{font-size:clamp(36px,6vw,70px);letter-spacing:-.04em}
+p{max-width:70ch}
+small{display:block;color:#66513a}
+section{margin-top:2rem;padding-top:1rem;border-top:2px solid #2b433e}
+.controls{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+label{display:grid;gap:4px}
+select,input,button{padding:9px 12px;background:#fffdf7;border:1px solid #878e82;border-radius:3px;color:inherit;max-width:100%}
+button,summary,select{cursor:pointer}
+button:hover,button:focus-visible{background:#dae7e0}
+output{display:block;padding:1rem 0}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:12px 6px;border-bottom:1px solid #c6c7bc}
+time{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:600px){body{font-size:16px}label{width:100%}time,th,small{font-size:12px}th,td{padding:10px 3px}}
+</style>
+</head>
+<body>
+<nav><a href="index.html">Atlas of Public Alarm</a> / <a href="broadcasts.html">Broadcast archive</a></nav>
+<main>
+<section>
+<small>ARCHIVE SELECTIONS &nbsp; / &nbsp; 1987&ndash;2011</small>
+<h1>The Oprah Winfrey Show</h1>
+<p>Which conversations did the producers revisit decades later? This <a href="https://shows.acast.com/the-oprah-winfrey-show-the-podcast">podcast collection</a> pairs 87 retrospective selections with dates from the original series era. Four point to 1988.</p>
+<p>Each <strong>reference date</strong> comes from the opening line of a podcast description. The feed does not distinguish recording dates from transmission dates. The release date tells you when the podcast appeared.</p>
+<details><summary>How we built this catalog</summary>
+<p>The <a href="https://feeds.acast.com/public/shows/the-oprah-winfrey-show-the-podcast">Acast feed</a> retrieved on December 19, 2026 contained 88 entries. We excluded one trailer. Each source link opens a podcast entry. Topic labels are editorial summaries of the metadata. We have not reviewed the recordings.</p>
+<p>The producers selected material to revisit in 2020 and 2021. A missing year tells us nothing about how much television aired that year. Multiple sites carrying this feed share a source. Even a second <a href="https://www.oprah.com/own-where-are-they-now/the-oprah-shows-most-shocking-moments_1/3">publisher account of the May 21, 1990 interview</a> belongs to that same source family.</p>
+<p><a href="data/oprah_snapshot.json">Inspect feed identifiers and dates</a> / <a href="data/oprah_labels.csv">Download topic labels</a></p>
+</details>
+</section>
+<section>
+<h2>Browse the selections</h2>
+<div class="controls">
+<label>Reference year<select id="year"><option value="early">1985&ndash;1999 study period</option><option value="">All years</option></select></label>
+<label>Subject<select id="section"><option value="">All subjects</option></select></label>
+<label>Search labels<input id="query" type="search" placeholder="Try handgun or grief"></label>
+<button id="focus">Show 1988</button><button id="reset">Show all</button>
+</div>
+<output id="count" aria-live="polite"></output>
+<table>
+<thead><tr><th>Reference date</th><th>Topic and source</th><th>Podcast release</th></tr></thead>
+<tbody id="items"></tbody>
+</table>
+</section>
+</main>
+<script src="data/oprah.js"></script>
+<script>
+const year = document.querySelector('#year');
+const subject = document.querySelector('#section');
+const query = document.querySelector('#query');
+const items = document.querySelector('#items');
+for (const value of [...new Set(oprahCatalog.map(row => row.reference_date.slice(0,4)))].sort()) year.add(new Option(value,value));
+for (const value of [...new Set(oprahCatalog.map(row => row.section))].sort()) subject.add(new Option(value,value));
+function showDate(cell, date) {
+  const time = document.createElement('time');
+  time.dateTime = time.textContent = date;
+  cell.append(time);
+}
+function render() {
+  items.replaceChildren();
+  for (const row of oprahCatalog) {
+    const y = row.reference_date.slice(0,4);
+    if (year.value === 'early' ? y < '1985' || y > '1999' : year.value && year.value !== y) continue;
+    if (subject.value && row.section !== subject.value) continue;
+    if (!row.label.toLowerCase().includes(query.value.trim().toLowerCase())) continue;
+    const tr = items.insertRow();
+    showDate(tr.insertCell(), row.reference_date);
+    const cell = tr.insertCell();
+    const link = document.createElement('a');
+    link.textContent = row.label;
+    link.href = row.url;
+    const category = document.createElement('small');
+    category.textContent = row.section;
+    cell.append(link, category);
+    showDate(tr.insertCell(), row.released);
+  }
+  document.querySelector('#count').textContent = items.rows.length + ' of ' + oprahCatalog.length + ' podcast selections';
+}
+for (const input of [year,subject,query]) input.oninput = render;
+function reset(selection) {
+  year.value = selection;
+  subject.value = query.value = '';
+  render();
+}
+document.querySelector('#focus').onclick = () => reset('1988');
+document.querySelector('#reset').onclick = () => reset('');
+render();
+</script>
+</body>
+</html>

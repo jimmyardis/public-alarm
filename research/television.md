@@ -23,3 +23,7 @@ Topic share by sampled airtime; claim repetition and independently documented or
 
 ## First case
 Satanic ritual abuse allegations: compare talk-show framing, network coverage, contemporaneous investigations and later findings. Separate specific documented abuse from unsupported claims of organized networks. Do not republish identifying allegations against private persons.
+
+## Retrospective archive collection
+
+The Oprah Winfrey Show podcast selection has two dates per item. Use the date prefixed by From for discovery only and the RSS pubDate for release chronology. Verify any proposed air date against an explicit broadcast record. A clip, audio adaptation or retrospective cannot establish original duration, scene order or a complete transcript. Search the publisher collection at https://shows.acast.com/the-oprah-winfrey-show-the-podcast and inspect source-level identifiers in data/oprah_snapshot.json. Use guid to join editorial labels. A mirrored description is the same evidence family. Avoid topic rates from this curated set.
