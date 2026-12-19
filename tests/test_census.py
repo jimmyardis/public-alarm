@@ -1,0 +1,61 @@
+import sqlite3
+import unittest
+
+from pipelines import census
+
+
+class CensusTest(unittest.TestCase):
+    def setUp(self):
+        self.db = sqlite3.connect(":memory:")
+        self.addCleanup(self.db.close)
+        census.load(self.db)
+
+    def test_license_totals_have_no_resolution_rate(self):
+        self.assertEqual(self.db.execute("""
+            SELECT expected, resolution_share FROM census_coverage
+            WHERE design='aggregate' ORDER BY expected
+        """).fetchall(), [(564+553+229+124, None), (4987+4392+1440, None)])
+
+    def test_unknowns_survive_unresolved_roster(self):
+        self.assertEqual(self.db.execute("""
+            SELECT listed, matched, distinct_entities FROM census_coverage WHERE id='san93'
+        """).fetchone(), (4, 0, 0))
+        self.assertEqual(self.db.execute("""
+            SELECT complete, partial, negative, unknown FROM census_stages
+            WHERE frame_id='san93' AND stage='review'
+        """).fetchone(), (0, 0, 0, 4))
+        self.assertEqual(self.db.execute("""
+            SELECT partial, unknown FROM census_stages
+            WHERE frame_id='dc72' AND stage='access'
+        """).fetchone(), (1, 1))
+
+    def test_duplicate_outlet_cannot_inflate_panel(self):
+        self.db.execute("UPDATE census_member SET entity_id='wtvj' WHERE entry_key='WCIX'")
+        with self.assertRaisesRegex(ValueError, 'duplicate outlet'):
+            census.validate(self.db)
+
+    def test_undated_identity_cannot_fill_historical_gap(self):
+        self.db.execute("UPDATE census_frame SET snapshot='1987-08-15' WHERE id='mia88'")
+        with self.assertRaisesRegex(ValueError, 'no dated identity'):
+            census.validate(self.db)
+
+    def test_geography_loops_rejected(self):
+        self.db.execute("UPDATE census_place SET parent_id='san' WHERE id='us'")
+        with self.assertRaisesRegex(ValueError, 'cycle'):
+            census.validate(self.db)
+
+    def test_excess_entries_rejected(self):
+        self.db.execute("UPDATE census_frame SET expected=3 WHERE id='san93'")
+        with self.assertRaisesRegex(ValueError, 'invalid roster size'):
+            census.validate(self.db)
+
+    def test_owner_and_affiliate_are_distinct(self):
+        links = self.db.execute("""
+            SELECT relation, object_id FROM media_link
+            WHERE subject_id='wtvj' AND first_year=1988 ORDER BY relation
+        """).fetchall()
+        self.assertEqual(links, [('affiliated_with','cbs'),('owned_by','nbc')])
+        self.assertEqual(self.db.execute("""
+            SELECT count(*) FROM media_link
+            WHERE first_year=1989 AND status='documented'
+        """).fetchone()[0], 0)

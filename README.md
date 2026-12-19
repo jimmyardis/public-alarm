@@ -18,3 +18,7 @@ Run `python -m pipelines.build_database` from the repository root to create runs
 Edit data/episodes.csv and the applicable source records. Run `python -m pipelines.export_site` to rebuild data/episodes.json and data/atlas.js from a temporary SQLite build. Keep data/atlas.js beside the HTML files in its data directory when copying the offline site. Run `python -m unittest discover -s tests` to check the committed exports against those inputs.
 
 Open missing-children.html for the NISMART-2 estimates. In the benchmark table a lower_qualifier of below means the displayed lower bound is less than lower_95. Avoid aggregating overlapping categories.
+
+## Historical media census
+
+Open [the census](census.html) and [counting protocol](research/census.md). Run `python -m pipelines.census` to emit standalone JSON on stdout. The census also builds into runs/atlas.sqlite and the offline site. Use `python -m pipelines.export_site` after edits. The initial frames are a pilot. National roster completeness is unknown.

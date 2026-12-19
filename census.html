@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Historical media census | Atlas of Public Alarm</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f3eb;color:#202f2d;font:18px/1.55 Georgia,serif;margin:0 auto;padding:2rem 5vw 5rem;max-width:1180px}
+a{color:#155856;text-underline-offset:3px}
+nav,button,select,input,label,summary,small,output,table{font:15px/1.45 system-ui,sans-serif}
+h1,h2,h3{line-height:1.1;font-weight:normal}
+h1{font-size:clamp(40px,6vw,76px);margin:32px 0 12px;letter-spacing:-.045em}
+h2{font-size:34px;margin:0 0 12px}
+h3{font-size:25px;margin:0 0 8px}
+p{max-width:72ch;margin:10px 0 18px}
+nav,.controls{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav a:first-child{margin-right:auto}
+section{border-top:2px solid #263a37;margin-top:36px;padding-top:22px}
+button,select,input{color:inherit;border:1px solid #909c93;background:#fffdf8;border-radius:3px;padding:9px;max-width:100%}
+button,summary,select{cursor:pointer}
+button:hover,button:focus-visible{background:#dce7df}
+.controls{align-items:flex-end}
+label{display:grid;gap:4px;min-width:0}
+output{display:block;margin:16px 0;color:#634a32}
+article{border-top:1px solid #c4c7b9;padding:18px 0;display:grid;grid-template-columns:minmax(185px,32%) 1fr;gap:20px}
+small{display:block;color:#525b55;margin:4px 0}
+strong{font-weight:600}
+ul{padding-left:1.2em;margin:6px 0}
+li{margin-bottom:10px}
+details{padding:8px 0}
+summary{color:#155856}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:6px;text-align:right;border-bottom:1px solid #d5d6ca}
+th:first-child{text-align:left}
+.scroll{overflow-x:auto}
+em{color:#8b431e}
+@media(max-width:690px){article{grid-template-columns:1fr;gap:6px}label{width:100%}nav a:first-child{width:100%}body{font-size:17px}}
+</style>
+</head>
+<body>
+<nav><a href="index.html">Atlas of Public Alarm</a><a href="#coverage">Coverage</a><a href="#method">Counting rules</a><button id="download">Export JSON</button></nav>
+<main>
+<h1>Historical media census</h1>
+<p>Who published, owned or carried the news in a given year? This pilot follows a Washington newspaper merger and a Miami television realignment. National totals and local samples have separate scopes.</p>
+<section>
+<h2>Outlet histories</h2>
+<div class="controls">
+<label>Year<input id="year" type="number" min="1800" max="2100" value="1988"></label>
+<label>Geography<select id="place"><option value="">All places</option></select></label>
+<label>Medium<select id="medium"><option value="">All media</option></select></label>
+<label>Evidence<select id="quality"><option value="all">All evidence</option><option value="documented">Documented only</option></select></label>
+</div>
+<p class="controls"><button data-year="1972">1972 merger</button><button data-year="1988">1988 affiliations</button><button data-year="1989">1989 follow-up</button></p>
+<output id="status" aria-live="polite"></output>
+<div id="directory"></div>
+</section>
+<section id="coverage">
+<h2>What can we count?</h2>
+<p>These independent reference lists retain their own dates and units. A match identifies an entry. The archive audit tracks whether material survives, can be accessed, has been acquired and has been reviewed.</p>
+<div id="frames"></div>
+</section>
+<section id="method">
+<h2>Counting rules</h2>
+<p>One outlet may have several names, owners or suppliers. A title change can preserve continuity. A merger links both predecessors to a successor. A network affiliation alone cannot establish that a station carried a particular story.</p>
+<p>Years include any documented part of the year. Several titles can appear in a transition year. Sources may describe a plan, a disputed claim or a provisional identification. No relationship carries forward past its evidence window.</p>
+<p>A purposive panel describes only its selected members. A national license total cannot measure independent newsrooms. Unknown archive coverage stays unknown. <a href="research/census.md">Read the protocol</a>.</p>
+</section>
+</main>
+<script src="data/census.js"></script>
+<script src="census.js"></script>
+</body></html>

@@ -5,6 +5,8 @@ from pathlib import Path
 import sqlite3
 import tempfile
 
+from pipelines import census
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -33,6 +35,7 @@ def build(destination):
                 "newshour.sql", "missing_children.sql", "youth_crime.sql",
             ):
                 conn.executescript((ROOT / "data" / name).read_text(encoding="utf-8"))
+            census.load(conn)
             if conn.execute("PRAGMA integrity_check").fetchone() != ("ok",):
                 raise ValueError("Database failed integrity check")
         finally:

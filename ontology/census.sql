@@ -1,0 +1,148 @@
+-- Standalone census v1. All dates are historical observations, never carry-forward.
+PRAGMA foreign_keys = ON;
+CREATE TABLE census_source (
+    id TEXT PRIMARY KEY NOT NULL,
+    title TEXT NOT NULL,
+    url TEXT NOT NULL CHECK(url LIKE 'https://%'),
+    published TEXT,
+    retrieved TEXT NOT NULL CHECK(date(retrieved) IS retrieved),
+    locator TEXT NOT NULL CHECK(length(trim(locator)) > 0),
+    source_type TEXT NOT NULL CHECK(source_type IN ('catalog','regulator','trade','retrospective','inventory','listing')),
+    rights TEXT NOT NULL DEFAULT 'Metadata and links only'
+);
+CREATE TABLE census_place (
+    id TEXT PRIMARY KEY NOT NULL,
+    name TEXT NOT NULL,
+    scale TEXT NOT NULL CHECK(scale IN ('international','national','region','state','metro','county','local')),
+    parent_id TEXT REFERENCES census_place(id),
+    CHECK(id <> parent_id)
+);
+CREATE TABLE media_entity (
+    id TEXT PRIMARY KEY NOT NULL,
+    label TEXT NOT NULL,
+    kind TEXT NOT NULL CHECK(kind IN ('outlet','organization','network','syndicator','wire','facility','service')),
+    medium TEXT CHECK(medium IN ('newspaper','magazine','television','radio','digital','wire','podcast','other')),
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    CHECK(kind <> 'outlet' OR medium IS NOT NULL)
+);
+-- A public identity can change without the underlying outlet changing.
+CREATE TABLE media_identity (
+    id TEXT PRIMARY KEY NOT NULL,
+    entity_id TEXT NOT NULL REFERENCES media_entity(id),
+    scheme TEXT NOT NULL,
+    identifier TEXT NOT NULL,
+    first_year INTEGER NOT NULL,
+    last_year INTEGER NOT NULL CHECK(last_year >= first_year),
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    UNIQUE(entity_id, scheme, identifier, first_year, source_id)
+);
+CREATE TABLE media_link (
+    id TEXT PRIMARY KEY NOT NULL,
+    subject_id TEXT NOT NULL REFERENCES media_entity(id),
+    relation TEXT NOT NULL CHECK(relation IN
+        ('affiliated_with','owned_by','operated_by','supplied_by','distributed_by',
+         'merged_into','succeeded_by','uses_facility','simulcasts','reprints_from')),
+    object_id TEXT NOT NULL REFERENCES media_entity(id),
+    first_year INTEGER NOT NULL,
+    last_year INTEGER NOT NULL CHECK(last_year >= first_year),
+    status TEXT NOT NULL CHECK(status IN ('documented','announced','provisional','disputed')),
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    note TEXT NOT NULL,
+    CHECK(subject_id <> object_id),
+    UNIQUE(subject_id, relation, object_id, first_year, source_id)
+);
+CREATE TABLE media_presence (
+    outlet_id TEXT NOT NULL REFERENCES media_entity(id),
+    place_id TEXT NOT NULL REFERENCES census_place(id),
+    role TEXT NOT NULL CHECK(role IN ('published_in','licensed_to','serves','carried_in','headquartered_in')),
+    first_year INTEGER NOT NULL,
+    last_year INTEGER NOT NULL CHECK(last_year >= first_year),
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    status TEXT NOT NULL CHECK(status IN ('documented','provisional','disputed')),
+    PRIMARY KEY(outlet_id, place_id, role, first_year, source_id)
+);
+
+-- Denominators belong to a dated, scoped list and a specific counting unit.
+CREATE TABLE census_frame (
+    id TEXT PRIMARY KEY NOT NULL,
+    label TEXT NOT NULL,
+    place_id TEXT NOT NULL REFERENCES census_place(id),
+    snapshot TEXT NOT NULL CHECK(date(snapshot) IS snapshot),
+    medium TEXT NOT NULL,
+    unit TEXT NOT NULL CHECK(unit IN ('license','outlet','channel_label','issue_page','title','service')),
+    design TEXT NOT NULL CHECK(design IN ('aggregate','roster','purposive','open')),
+    expected INTEGER CHECK(expected >= 0),
+    scope TEXT NOT NULL,
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    CHECK((design='open') = (expected IS NULL))
+);
+CREATE TABLE census_member (
+    frame_id TEXT NOT NULL REFERENCES census_frame(id),
+    entry_key TEXT NOT NULL,
+    entity_id TEXT REFERENCES media_entity(id),
+    resolution TEXT NOT NULL CHECK(resolution IN ('matched','unresolved','disputed')),
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    PRIMARY KEY(frame_id, entry_key),
+    CHECK((resolution='matched') = (entity_id IS NOT NULL))
+);
+-- Separate evidence for each stage. A reviewed fragment does not imply full coverage.
+CREATE TABLE census_audit (
+    frame_id TEXT NOT NULL,
+    entry_key TEXT NOT NULL,
+    stage TEXT NOT NULL CHECK(stage IN ('survival','access','acquisition','review')),
+    finding TEXT NOT NULL CHECK(finding IN ('yes','no','partial','unknown')),
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    note TEXT NOT NULL CHECK(length(trim(note)) > 0),
+    PRIMARY KEY(frame_id,entry_key,stage),
+    FOREIGN KEY(frame_id,entry_key) REFERENCES census_member(frame_id,entry_key)
+);
+CREATE VIEW census_coverage AS
+WITH summary AS (
+    SELECT frame_id, count(*) AS listed,
+           sum(resolution='matched') AS matched,
+           count(DISTINCT entity_id) AS distinct_entities
+    FROM census_member GROUP BY frame_id
+)
+SELECT f.*, coalesce(s.listed,0) AS listed, coalesce(s.matched,0) AS matched,
+       coalesce(s.distinct_entities,0) AS distinct_entities,
+       CASE WHEN f.design IN ('roster','purposive') AND f.expected > 0
+            THEN 1.0 * coalesce(s.matched,0) / f.expected END AS resolution_share
+FROM census_frame f LEFT JOIN summary s ON f.id=s.frame_id;
+CREATE VIEW census_stages AS
+WITH stages(stage) AS (VALUES ('survival'),('access'),('acquisition'),('review'))
+SELECT f.id AS frame_id, stages.stage,
+       sum(CASE WHEN a.finding='yes' THEN 1 ELSE 0 END) AS complete,
+       sum(CASE WHEN a.finding='partial' THEN 1 ELSE 0 END) AS partial,
+       sum(CASE WHEN a.finding='no' THEN 1 ELSE 0 END) AS negative,
+       f.expected-count(CASE WHEN a.finding IN ('yes','partial','no') THEN 1 END) AS unknown
+FROM census_frame f CROSS JOIN stages
+LEFT JOIN census_audit a ON a.frame_id=f.id AND a.stage=stages.stage
+WHERE f.design IN ('roster','purposive')
+GROUP BY f.id, stages.stage;
+
+CREATE VIEW census_violations AS
+SELECT id AS record_id,'invalid roster size' AS problem FROM census_coverage
+WHERE listed > expected OR (design='aggregate' AND listed<>0)
+UNION ALL
+SELECT m.frame_id,'duplicate outlet' FROM census_member m JOIN census_frame f ON f.id=m.frame_id
+WHERE f.unit='outlet' AND m.entity_id IS NOT NULL
+GROUP BY m.frame_id,m.entity_id HAVING count(*)>1
+UNION ALL
+SELECT m.frame_id,'incompatible identity' FROM census_member m
+JOIN census_frame f ON f.id=m.frame_id JOIN media_entity e ON e.id=m.entity_id
+WHERE e.medium IS NOT f.medium OR (f.unit IN ('title','outlet','channel_label') AND e.kind<>'outlet')
+UNION ALL
+SELECT p.outlet_id,'place attached to non-outlet' FROM media_presence p
+JOIN media_entity e ON p.outlet_id=e.id WHERE e.kind<>'outlet'
+UNION ALL
+SELECT l.id,'affiliation requires outlet and network' FROM media_link l
+JOIN media_entity a ON a.id=l.subject_id JOIN media_entity b ON b.id=l.object_id
+WHERE l.relation='affiliated_with' AND (a.kind<>'outlet' OR b.kind<>'network')
+UNION ALL
+SELECT m.frame_id,'no dated identity in this place' FROM census_member m
+JOIN census_frame f ON f.id=m.frame_id
+WHERE m.resolution='matched' AND f.unit IN ('title','outlet') AND NOT EXISTS (
+    SELECT 1 FROM media_presence p WHERE p.outlet_id=m.entity_id
+    AND p.place_id=f.place_id AND p.status='documented'
+    AND CAST(substr(f.snapshot,1,4) AS INTEGER) BETWEEN p.first_year AND p.last_year
+);

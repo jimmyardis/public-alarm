@@ -1,4 +1,10 @@
-# Research phase 1
+# Start with the historical media census
+
+The census is the first priority. Read research/census.md before bulk collection. Run python -m unittest discover -s tests, python -m pipelines.build_database and python -m pipelines.export_site. Open census.html. The source and schema are data/census.sql and ontology/census.sql. Use python -m pipelines.census for portable JSON.
+
+Next reconcile a bounded 1988 station roster with independent contemporary listings, verify the Miami switch after January 1, and resolve Sanibel labels using cable-system evidence. Establish outlet-to-content links and audit identity errors before expanding collection. Campaign rhetoric remains deferred.
+
+## Earlier research phase
 
 ## Reproduce the current build
 

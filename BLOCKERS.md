@@ -4,3 +4,5 @@ The live Library of Congress January 1918 denominator request returned 1,227,623
 Located dlc_gonzo_ver01 from the January 29 scan. The public S3 batch manifest returned 403. American Stories supplies partial page coverage, including only one represented January 1 scan. No whole-month coverage rate is available.
 
 October 1918 acquisition succeeded on retry. October 1, 7, 11, 12 and 19 are absent from the selected title query. Resolve title variants and scan coverage with the original issues. No inferred zeroes.
+
+Census v1. Verify the January 1989 transition with contemporary post-switch records. The Sanibel channel labels need local cable crosswalks. The two FCC controls lack matched national rosters.
