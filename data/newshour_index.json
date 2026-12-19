@@ -1,0 +1,3634 @@
+{
+  "retrieved": "2026-12-19",
+  "queries": [
+    {
+      "id": "1985-01",
+      "query": "site:americanarchive.org/catalog 1985 January \"NH Air Date\" NewsHour NewsHour Productions 1985 January transcript 1985-01-",
+      "blocks": 12
+    },
+    {
+      "id": "1985-04",
+      "query": "site:americanarchive.org/catalog 1985 April \"NH Air Date\" NewsHour NewsHour Productions 1985 April transcript 1985-04-",
+      "blocks": 12
+    },
+    {
+      "id": "1985-07",
+      "query": "site:americanarchive.org/catalog 1985 July \"NH Air Date\" NewsHour NewsHour Productions 1985 July transcript 1985-07-",
+      "blocks": 12
+    },
+    {
+      "id": "1985-10",
+      "query": "site:americanarchive.org/catalog 1985 October \"NH Air Date\" NewsHour NewsHour Productions 1985 October transcript 1985-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1986-01",
+      "query": "site:americanarchive.org/catalog 1986 January \"NH Air Date\" NewsHour NewsHour Productions 1986 January transcript 1986-01-",
+      "blocks": 12
+    },
+    {
+      "id": "1986-04",
+      "query": "site:americanarchive.org/catalog 1986 April \"NH Air Date\" NewsHour NewsHour Productions 1986 April transcript 1986-04-",
+      "blocks": 12
+    },
+    {
+      "id": "1986-07",
+      "query": "site:americanarchive.org/catalog 1986 July \"NH Air Date\" NewsHour NewsHour Productions 1986 July transcript 1986-07-",
+      "blocks": 12
+    },
+    {
+      "id": "1986-10",
+      "query": "site:americanarchive.org/catalog 1986 October \"NH Air Date\" NewsHour NewsHour Productions 1986 October transcript 1986-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1987-01",
+      "query": "site:americanarchive.org/catalog 1987 January \"NH Air Date\" NewsHour NewsHour Productions 1987 January transcript 1987-01-",
+      "blocks": 12
+    },
+    {
+      "id": "1987-04",
+      "query": "site:americanarchive.org/catalog 1987 April \"NH Air Date\" NewsHour NewsHour Productions 1987 April transcript 1987-04-",
+      "blocks": 12
+    },
+    {
+      "id": "1987-07",
+      "query": "site:americanarchive.org/catalog 1987 July \"NH Air Date\" NewsHour NewsHour Productions 1987 July transcript 1987-07-",
+      "blocks": 12
+    },
+    {
+      "id": "1987-10",
+      "query": "site:americanarchive.org/catalog 1987 October \"NH Air Date\" NewsHour NewsHour Productions 1987 October transcript 1987-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-01",
+      "query": "site:americanarchive.org/catalog 1988 January \"NH Air Date\" NewsHour NewsHour Productions 1988 January transcript 1988-01-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-02",
+      "query": "site:americanarchive.org/catalog 1988 February \"NH Air Date\" NewsHour NewsHour Productions 1988 February transcript 1988-02-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-03",
+      "query": "site:americanarchive.org/catalog 1988 March \"NH Air Date\" NewsHour NewsHour Productions 1988 March transcript 1988-03-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-04",
+      "query": "site:americanarchive.org/catalog 1988 April \"NH Air Date\" NewsHour NewsHour Productions 1988 April transcript 1988-04-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-05",
+      "query": "site:americanarchive.org/catalog 1988 May \"NH Air Date\" NewsHour NewsHour Productions 1988 May transcript 1988-05-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-06",
+      "query": "site:americanarchive.org/catalog 1988 June \"NH Air Date\" NewsHour NewsHour Productions 1988 June transcript 1988-06-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-07",
+      "query": "site:americanarchive.org/catalog 1988 July \"NH Air Date\" NewsHour NewsHour Productions 1988 July transcript 1988-07-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-08",
+      "query": "site:americanarchive.org/catalog 1988 August \"NH Air Date\" NewsHour NewsHour Productions 1988 August transcript 1988-08-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-09",
+      "query": "site:americanarchive.org/catalog 1988 September \"NH Air Date\" NewsHour NewsHour Productions 1988 September transcript 1988-09-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-10",
+      "query": "site:americanarchive.org/catalog 1988 October \"NH Air Date\" NewsHour NewsHour Productions 1988 October transcript 1988-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-11",
+      "query": "site:americanarchive.org/catalog 1988 November \"NH Air Date\" NewsHour NewsHour Productions 1988 November transcript 1988-11-",
+      "blocks": 12
+    },
+    {
+      "id": "1988-12",
+      "query": "site:americanarchive.org/catalog 1988 December \"NH Air Date\" NewsHour NewsHour Productions 1988 December transcript 1988-12-",
+      "blocks": 12
+    },
+    {
+      "id": "1989-01",
+      "query": "site:americanarchive.org/catalog 1989 January \"NH Air Date\" NewsHour NewsHour Productions 1989 January transcript 1989-01-",
+      "blocks": 12
+    },
+    {
+      "id": "1989-04",
+      "query": "site:americanarchive.org/catalog 1989 April \"NH Air Date\" NewsHour NewsHour Productions 1989 April transcript 1989-04-",
+      "blocks": 12
+    },
+    {
+      "id": "1989-07",
+      "query": "site:americanarchive.org/catalog 1989 July \"NH Air Date\" NewsHour NewsHour Productions 1989 July transcript 1989-07-",
+      "blocks": 12
+    },
+    {
+      "id": "1989-10",
+      "query": "site:americanarchive.org/catalog 1989 October \"NH Air Date\" NewsHour NewsHour Productions 1989 October transcript 1989-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1990-01",
+      "query": "site:americanarchive.org/catalog 1990 January \"NH Air Date\" NewsHour NewsHour Productions 1990 January transcript 1990-01-",
+      "blocks": 12
+    },
+    {
+      "id": "1990-04",
+      "query": "site:americanarchive.org/catalog 1990 April \"NH Air Date\" NewsHour NewsHour Productions 1990 April transcript 1990-04-",
+      "blocks": 12
+    },
+    {
+      "id": "1990-07",
+      "query": "site:americanarchive.org/catalog 1990 July \"NH Air Date\" NewsHour NewsHour Productions 1990 July transcript 1990-07-",
+      "blocks": 12
+    },
+    {
+      "id": "1990-10",
+      "query": "site:americanarchive.org/catalog 1990 October \"NH Air Date\" NewsHour NewsHour Productions 1990 October transcript 1990-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1991-01",
+      "query": "site:americanarchive.org/catalog 1991 January \"NH Air Date\" NewsHour NewsHour Productions 1991 January transcript 1991-01-",
+      "blocks": 12
+    },
+    {
+      "id": "1991-04",
+      "query": "site:americanarchive.org/catalog 1991 April \"NH Air Date\" NewsHour NewsHour Productions 1991 April transcript 1991-04-",
+      "blocks": 12
+    },
+    {
+      "id": "1991-07",
+      "query": "site:americanarchive.org/catalog 1991 July \"NH Air Date\" NewsHour NewsHour Productions 1991 July transcript 1991-07-",
+      "blocks": 12
+    },
+    {
+      "id": "1991-10",
+      "query": "site:americanarchive.org/catalog 1991 October \"NH Air Date\" NewsHour NewsHour Productions 1991 October transcript 1991-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1992-10",
+      "query": "site:americanarchive.org/catalog 1992 October \"NH Air Date\" NewsHour NewsHour Productions 1992 October transcript 1992-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1993-10",
+      "query": "site:americanarchive.org/catalog 1993 October \"NH Air Date\" NewsHour NewsHour Productions 1993 October transcript 1993-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1994-10",
+      "query": "site:americanarchive.org/catalog 1994 October \"NH Air Date\" NewsHour NewsHour Productions 1994 October transcript 1994-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1995-10",
+      "query": "site:americanarchive.org/catalog 1995 October \"NH Air Date\" NewsHour NewsHour Productions 1995 October transcript 1995-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1996-10",
+      "query": "site:americanarchive.org/catalog 1996 October \"NH Air Date\" NewsHour NewsHour Productions 1996 October transcript 1996-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1997-10",
+      "query": "site:americanarchive.org/catalog 1997 October \"NH Air Date\" NewsHour NewsHour Productions 1997 October transcript 1997-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1998-10",
+      "query": "site:americanarchive.org/catalog 1998 October \"NH Air Date\" NewsHour NewsHour Productions 1998 October transcript 1998-10-",
+      "blocks": 12
+    },
+    {
+      "id": "1999-10",
+      "query": "site:americanarchive.org/catalog 1999 October \"NH Air Date\" NewsHour NewsHour Productions 1999 October transcript 1999-10-",
+      "blocks": 12
+    }
+  ],
+  "records": [
+    {
+      "id": "cpb-aacip/507-2b8v98068c",
+      "air_ids": [
+        "19831207"
+      ],
+      "catalog": [
+        "1983-12-07"
+      ],
+      "codes": [
+        "0068"
+      ],
+      "hits": [
+        [
+          "1991-01",
+          5
+        ],
+        [
+          "1991-04",
+          10
+        ],
+        [
+          "1991-10",
+          6
+        ],
+        [
+          "1992-10",
+          2
+        ],
+        [
+          "1993-10",
+          3
+        ],
+        [
+          "1994-10",
+          3
+        ],
+        [
+          "1995-10",
+          8
+        ],
+        [
+          "1996-10",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-x921c1vd2z",
+      "air_ids": [
+        "19831215"
+      ],
+      "catalog": [
+        "1983-12-15"
+      ],
+      "codes": [
+        "0074"
+      ],
+      "hits": [
+        [
+          "1993-10",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-kk94747k7t",
+      "air_ids": [
+        "19840626"
+      ],
+      "catalog": [
+        "1984-06-26"
+      ],
+      "codes": [
+        "0212"
+      ],
+      "hits": [
+        [
+          "1986-04",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-gb1xd0rj13",
+      "air_ids": [
+        "19841008",
+        "19841008-A"
+      ],
+      "catalog": [
+        "1984-10-08"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1994-10",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-jw86h4dg5q",
+      "air_ids": [
+        "19841210"
+      ],
+      "catalog": [
+        "1984-12-10"
+      ],
+      "codes": [
+        "0321"
+      ],
+      "hits": [
+        [
+          "1985-01",
+          9
+        ],
+        [
+          "1993-10",
+          8
+        ],
+        [
+          "1994-10",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-br8mc8s289",
+      "air_ids": [
+        "19841226"
+      ],
+      "catalog": [
+        "1984-12-26"
+      ],
+      "codes": [
+        "0333"
+      ],
+      "hits": [
+        [
+          "1985-01",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-8w3804z569",
+      "air_ids": [
+        "19850110"
+      ],
+      "catalog": [
+        "1985-01-10"
+      ],
+      "codes": [
+        "0344"
+      ],
+      "hits": [
+        [
+          "1985-01",
+          2
+        ],
+        [
+          "1985-01",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-wm13n21c1x",
+      "air_ids": [
+        "19850117",
+        "19850117-A"
+      ],
+      "catalog": [
+        "1985-01-17"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1985-01",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-kh0dv1dd19",
+      "air_ids": [
+        "19850311"
+      ],
+      "catalog": [
+        "1985-03-11"
+      ],
+      "codes": [
+        "0385"
+      ],
+      "hits": [
+        [
+          "1985-04",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-445h98zw8m",
+      "air_ids": [
+        "19850329"
+      ],
+      "catalog": [
+        "1985-03-29"
+      ],
+      "codes": [
+        "0399"
+      ],
+      "hits": [
+        [
+          "1985-04",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-bv79s1m71s",
+      "air_ids": [
+        "19850404"
+      ],
+      "catalog": [
+        "1985-04-04"
+      ],
+      "codes": [
+        "0403"
+      ],
+      "hits": [
+        [
+          "1985-01",
+          6
+        ],
+        [
+          "1985-04",
+          3
+        ],
+        [
+          "1985-10",
+          11
+        ],
+        [
+          "1986-04",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-4j09w09j1v",
+      "air_ids": [
+        "19850426"
+      ],
+      "catalog": [
+        "1985-04-26"
+      ],
+      "codes": [
+        "0419"
+      ],
+      "hits": [
+        [
+          "1985-04",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-3f4kk94v96",
+      "air_ids": [
+        "19850429"
+      ],
+      "catalog": [
+        "1985-04-29"
+      ],
+      "codes": [
+        "2216"
+      ],
+      "hits": [
+        [
+          "1985-04",
+          1
+        ],
+        [
+          "1985-10",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-sf2m61ch21",
+      "air_ids": [
+        "19850507"
+      ],
+      "catalog": [
+        "1985-05-07"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1985-04",
+          7
+        ],
+        [
+          "1985-07",
+          2
+        ],
+        [
+          "1985-07",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-fn10p0xg4x",
+      "air_ids": [
+        "19850522"
+      ],
+      "catalog": [
+        "1985-05-22"
+      ],
+      "codes": [
+        "0437"
+      ],
+      "hits": [
+        [
+          "1985-04",
+          5
+        ],
+        [
+          "1985-07",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-ks6j09ww1m",
+      "air_ids": [
+        "19850528"
+      ],
+      "catalog": [
+        "1985-05-28"
+      ],
+      "codes": [
+        "0441"
+      ],
+      "hits": [
+        [
+          "1985-07",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-gt5fb4xb36",
+      "air_ids": [
+        "19850530"
+      ],
+      "catalog": [
+        "1985-05-30"
+      ],
+      "codes": [
+        "0443"
+      ],
+      "hits": [
+        [
+          "1985-04",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-qb9v11wb90",
+      "air_ids": [
+        "19850618",
+        "19850618-A"
+      ],
+      "catalog": [
+        "1985-06-18"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1985-07",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-g73707xf41",
+      "air_ids": [
+        "19850628"
+      ],
+      "catalog": [
+        "1985-06-28"
+      ],
+      "codes": [
+        "0464"
+      ],
+      "hits": [
+        [
+          "1985-07",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-rx93776q9n",
+      "air_ids": [
+        "19850715"
+      ],
+      "catalog": [
+        "1985-07-15"
+      ],
+      "codes": [
+        "0475"
+      ],
+      "hits": [
+        [
+          "1985-07",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-vx05x2694n",
+      "air_ids": [
+        "19850805"
+      ],
+      "catalog": [
+        "1985-08-05"
+      ],
+      "codes": [
+        "0490"
+      ],
+      "hits": [
+        [
+          "1985-01",
+          4
+        ],
+        [
+          "1985-04",
+          4
+        ],
+        [
+          "1985-07",
+          3
+        ],
+        [
+          "1985-10",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-t43hx16j4f",
+      "air_ids": [
+        "19850815"
+      ],
+      "catalog": [
+        "1985-08-15"
+      ],
+      "codes": [
+        "0498"
+      ],
+      "hits": [
+        [
+          "1985-10",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-gt5fb4x96v",
+      "air_ids": [
+        "19850819"
+      ],
+      "catalog": [
+        "1985-08-19"
+      ],
+      "codes": [
+        "0500"
+      ],
+      "hits": [
+        [
+          "1985-10",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-4b2x34n68t",
+      "air_ids": [
+        "19850909"
+      ],
+      "catalog": [
+        "1985-09-09"
+      ],
+      "codes": [
+        "0515"
+      ],
+      "hits": [
+        [
+          "1985-01",
+          11
+        ],
+        [
+          "1985-07",
+          12
+        ],
+        [
+          "1985-10",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-vd6nz81k1n",
+      "air_ids": [
+        "19850911"
+      ],
+      "catalog": [
+        "1985-09-11"
+      ],
+      "codes": [
+        "0517"
+      ],
+      "hits": [
+        [
+          "1985-01",
+          8
+        ],
+        [
+          "1985-04",
+          11
+        ],
+        [
+          "1985-07",
+          4
+        ],
+        [
+          "1985-10",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-tx3513vs15",
+      "air_ids": [
+        "19851011"
+      ],
+      "catalog": [
+        "1985-10-11"
+      ],
+      "codes": [
+        "0539"
+      ],
+      "hits": [
+        [
+          "1985-07",
+          11
+        ],
+        [
+          "1985-10",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-rn3028q98d",
+      "air_ids": [
+        "19851016"
+      ],
+      "catalog": [
+        "1985-10-16"
+      ],
+      "codes": [
+        "0542"
+      ],
+      "hits": [
+        [
+          "1985-10",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-zp3vt1hh8p",
+      "air_ids": [
+        "19851021"
+      ],
+      "catalog": [
+        "1985-10-21"
+      ],
+      "codes": [
+        "0545"
+      ],
+      "hits": [
+        [
+          "1985-10",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-7659c6sm02",
+      "air_ids": [
+        "19851029"
+      ],
+      "catalog": [
+        "1985-10-29"
+      ],
+      "codes": [
+        "0551"
+      ],
+      "hits": [
+        [
+          "1985-10",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-jd4pk07r35",
+      "air_ids": [
+        "19851114"
+      ],
+      "catalog": [
+        "1985-11-14"
+      ],
+      "codes": [
+        "0563"
+      ],
+      "hits": [
+        [
+          "1985-10",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-qf8jd4qf4f",
+      "air_ids": [
+        "19851231"
+      ],
+      "catalog": [
+        "1985-12-31"
+      ],
+      "codes": [
+        "0596"
+      ],
+      "hits": [
+        [
+          "1985-01",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-vx05x2685p",
+      "air_ids": [
+        "19860108",
+        "19860108-A"
+      ],
+      "catalog": [
+        "1986-01-08"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1986-01",
+          4
+        ],
+        [
+          "1986-04",
+          10
+        ],
+        [
+          "1986-07",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-s17sn01x3n",
+      "air_ids": [
+        "19860110",
+        "19860110-A"
+      ],
+      "catalog": [
+        "1986-01-10"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1986-01",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-tm71v5cb57",
+      "air_ids": [
+        "19860124"
+      ],
+      "catalog": [
+        "1986-01-24"
+      ],
+      "codes": [
+        "0609"
+      ],
+      "hits": [
+        [
+          "1986-01",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-wd3pv6c30t",
+      "air_ids": [
+        "19860130"
+      ],
+      "catalog": [
+        "1986-01-30"
+      ],
+      "codes": [
+        "0613"
+      ],
+      "hits": [
+        [
+          "1986-01",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-hd7np1x66c",
+      "air_ids": [
+        "19860226-9P"
+      ],
+      "catalog": [
+        "1986-02-26"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1986-01",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-319s17t844",
+      "air_ids": [
+        "19860304"
+      ],
+      "catalog": [
+        "1986-03-04"
+      ],
+      "codes": [
+        "2337"
+      ],
+      "hits": [
+        [
+          "1986-04",
+          2
+        ],
+        [
+          "1986-04",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-8s4jm2430s",
+      "air_ids": [
+        "19860429"
+      ],
+      "catalog": [
+        "1986-04-29"
+      ],
+      "codes": [
+        "0671"
+      ],
+      "hits": [
+        [
+          "1986-01",
+          8
+        ],
+        [
+          "1986-04",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-s756d5q76k",
+      "air_ids": [
+        "19860603",
+        "19860603-A"
+      ],
+      "catalog": [
+        "1986-06-03"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1986-04",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-4x54f1n51s",
+      "air_ids": [
+        "19860604"
+      ],
+      "catalog": [
+        "1986-06-04"
+      ],
+      "codes": [
+        "0692"
+      ],
+      "hits": [
+        [
+          "1986-01",
+          7
+        ],
+        [
+          "1986-04",
+          3
+        ],
+        [
+          "1986-07",
+          9
+        ],
+        [
+          "1986-10",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-p55db7wj02",
+      "air_ids": [
+        "19860625"
+      ],
+      "catalog": [
+        "1986-06-25"
+      ],
+      "codes": [
+        "0707"
+      ],
+      "hits": [
+        [
+          "1986-01",
+          9
+        ],
+        [
+          "1986-04",
+          8
+        ],
+        [
+          "1986-07",
+          8
+        ],
+        [
+          "1986-10",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-mg7fq9qx31",
+      "air_ids": [
+        "19860708"
+      ],
+      "catalog": [
+        "1986-07-08"
+      ],
+      "codes": [
+        "0716"
+      ],
+      "hits": [
+        [
+          "1986-07",
+          1
+        ],
+        [
+          "1986-07",
+          4
+        ],
+        [
+          "1987-07",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-w950g3hw2g",
+      "air_ids": [
+        "19860724"
+      ],
+      "catalog": [
+        "1986-07-24"
+      ],
+      "codes": [
+        "0728"
+      ],
+      "hits": [
+        [
+          "1986-07",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-d21rf5m23s",
+      "air_ids": [
+        "19860728"
+      ],
+      "catalog": [
+        "1986-07-28"
+      ],
+      "codes": [
+        "0730"
+      ],
+      "hits": [
+        [
+          "1986-07",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-hx15m6305s",
+      "air_ids": [
+        "19860808"
+      ],
+      "catalog": [
+        "1986-08-08"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1986-07",
+          10
+        ],
+        [
+          "1986-10",
+          11
+        ],
+        [
+          "1988-08",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-1c1td9nq1t",
+      "air_ids": [
+        "19860811"
+      ],
+      "catalog": [
+        "1986-08-11"
+      ],
+      "codes": [
+        "0740"
+      ],
+      "hits": [
+        [
+          "1986-10",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-3775t3gk6p",
+      "air_ids": [
+        "19860901"
+      ],
+      "catalog": [
+        "1986-09-01"
+      ],
+      "codes": [
+        "0755"
+      ],
+      "hits": [
+        [
+          "1986-10",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-xp6tx36107",
+      "air_ids": [
+        "19860902"
+      ],
+      "catalog": [
+        "1986-09-02"
+      ],
+      "codes": [
+        "0756"
+      ],
+      "hits": [
+        [
+          "1986-01",
+          6
+        ],
+        [
+          "1986-04",
+          6
+        ],
+        [
+          "1986-07",
+          5
+        ],
+        [
+          "1986-10",
+          4
+        ],
+        [
+          "1987-01",
+          5
+        ],
+        [
+          "1987-04",
+          5
+        ],
+        [
+          "1987-07",
+          10
+        ],
+        [
+          "1988-02",
+          2
+        ],
+        [
+          "1988-04",
+          8
+        ],
+        [
+          "1988-06",
+          9
+        ],
+        [
+          "1988-09",
+          6
+        ],
+        [
+          "1989-01",
+          7
+        ],
+        [
+          "1989-04",
+          8
+        ],
+        [
+          "1989-07",
+          2
+        ],
+        [
+          "1992-10",
+          6
+        ],
+        [
+          "1993-10",
+          12
+        ],
+        [
+          "1995-10",
+          11
+        ],
+        [
+          "1996-10",
+          12
+        ],
+        [
+          "1997-10",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-w66930pq93",
+      "air_ids": [
+        "19860904"
+      ],
+      "catalog": [
+        "1986-09-04"
+      ],
+      "codes": [
+        "0758"
+      ],
+      "hits": [
+        [
+          "1986-04",
+          5
+        ],
+        [
+          "1986-07",
+          11
+        ],
+        [
+          "1986-10",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-tx3513vs9n",
+      "air_ids": [
+        "19860905"
+      ],
+      "catalog": [
+        "1986-09-05"
+      ],
+      "codes": [
+        "0759"
+      ],
+      "hits": [
+        [
+          "1986-07",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-x05x63c07n",
+      "air_ids": [
+        "19860908"
+      ],
+      "catalog": [
+        "1986-09-08"
+      ],
+      "codes": [
+        "0760"
+      ],
+      "hits": [
+        [
+          "1986-01",
+          10
+        ],
+        [
+          "1986-04",
+          11
+        ],
+        [
+          "1986-07",
+          6
+        ],
+        [
+          "1986-10",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-jh3cz32v8q",
+      "air_ids": [
+        "19861020"
+      ],
+      "catalog": [
+        "1986-10-20"
+      ],
+      "codes": [
+        "0810"
+      ],
+      "hits": [
+        [
+          "1986-10",
+          3
+        ],
+        [
+          "1987-10",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-zw18k75v0f",
+      "air_ids": [
+        "19861023",
+        "19861023-A"
+      ],
+      "catalog": [
+        "1986-10-23"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1986-10",
+          1
+        ],
+        [
+          "1986-10",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-2j6833nj1b",
+      "air_ids": [
+        "19861219",
+        "19861219-A"
+      ],
+      "catalog": [
+        "1986-12-19"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1986-10",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-vm42r3pv6s",
+      "air_ids": [
+        "19870319-A"
+      ],
+      "catalog": [
+        "1987-03-19"
+      ],
+      "codes": [
+        "0908"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          4
+        ],
+        [
+          "1987-04",
+          7
+        ],
+        [
+          "1987-07",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-6t0gt5g07h",
+      "air_ids": [
+        "19870330"
+      ],
+      "catalog": [
+        "1987-03-30"
+      ],
+      "codes": [
+        "0915"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          10
+        ],
+        [
+          "1987-04",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-s46h12w322",
+      "air_ids": [
+        "19870403"
+      ],
+      "catalog": [
+        "1987-04-03"
+      ],
+      "codes": [
+        "0919"
+      ],
+      "hits": [
+        [
+          "1987-04",
+          2
+        ],
+        [
+          "1988-03",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-b56d21s66k",
+      "air_ids": [
+        "19870409"
+      ],
+      "catalog": [
+        "1987-04-09"
+      ],
+      "codes": [
+        "0923"
+      ],
+      "hits": [
+        [
+          "1987-04",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-6t0gt5g20w",
+      "air_ids": [
+        "19860605",
+        "19860605-A"
+      ],
+      "catalog": [
+        "1987-06-05"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1986-01",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-ng4gm82g5m",
+      "air_ids": [
+        "19870724"
+      ],
+      "catalog": [
+        "1987-07-24"
+      ],
+      "codes": [
+        "0999"
+      ],
+      "hits": [
+        [
+          "1987-07",
+          1
+        ],
+        [
+          "1987-10",
+          9
+        ],
+        [
+          "1988-07",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-ws8hd7pn8f",
+      "air_ids": [
+        "19870819"
+      ],
+      "catalog": [
+        "1987-08-19"
+      ],
+      "codes": [
+        "1017"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          3
+        ],
+        [
+          "1987-04",
+          11
+        ],
+        [
+          "1987-07",
+          5
+        ],
+        [
+          "1987-10",
+          3
+        ],
+        [
+          "1988-01",
+          10
+        ],
+        [
+          "1988-05",
+          9
+        ],
+        [
+          "1988-06",
+          12
+        ],
+        [
+          "1988-07",
+          9
+        ],
+        [
+          "1988-09",
+          12
+        ],
+        [
+          "1988-10",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-zg6g15v845",
+      "air_ids": [
+        "19870824"
+      ],
+      "catalog": [
+        "1987-08-24"
+      ],
+      "codes": [
+        "1020"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          2
+        ],
+        [
+          "1987-04",
+          6
+        ],
+        [
+          "1987-07",
+          2
+        ],
+        [
+          "1987-10",
+          4
+        ],
+        [
+          "1988-02",
+          12
+        ],
+        [
+          "1988-03",
+          9
+        ],
+        [
+          "1988-04",
+          4
+        ],
+        [
+          "1988-05",
+          6
+        ],
+        [
+          "1988-06",
+          6
+        ],
+        [
+          "1988-07",
+          6
+        ],
+        [
+          "1988-08",
+          8
+        ],
+        [
+          "1988-10",
+          10
+        ],
+        [
+          "1988-12",
+          12
+        ],
+        [
+          "1994-10",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-7940r9mr94",
+      "air_ids": [
+        "19870901"
+      ],
+      "catalog": [
+        "1987-09-01"
+      ],
+      "codes": [
+        "1026"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          1
+        ],
+        [
+          "1987-04",
+          8
+        ],
+        [
+          "1987-07",
+          4
+        ],
+        [
+          "1987-10",
+          2
+        ],
+        [
+          "1988-01",
+          9
+        ],
+        [
+          "1988-02",
+          11
+        ],
+        [
+          "1988-07",
+          10
+        ],
+        [
+          "1988-09",
+          9
+        ],
+        [
+          "1990-07",
+          12
+        ],
+        [
+          "1990-10",
+          12
+        ],
+        [
+          "1991-07",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-5x2599zp4v",
+      "air_ids": [
+        "19870902"
+      ],
+      "catalog": [
+        "1987-09-02"
+      ],
+      "codes": [
+        "1027"
+      ],
+      "hits": [
+        [
+          "1987-10",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-4j09w09j9b",
+      "air_ids": [
+        "19870917"
+      ],
+      "catalog": [
+        "1987-09-17"
+      ],
+      "codes": [
+        "1038"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          8
+        ],
+        [
+          "1987-07",
+          6
+        ],
+        [
+          "1987-10",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-p55db7wh7z",
+      "air_ids": [
+        "19870929"
+      ],
+      "catalog": [
+        "1987-09-29"
+      ],
+      "codes": [
+        "1046"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          12
+        ],
+        [
+          "1987-07",
+          8
+        ],
+        [
+          "1987-10",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-b27pn8z09f",
+      "air_ids": [
+        "19871027"
+      ],
+      "catalog": [
+        "1987-10-27"
+      ],
+      "codes": [
+        "1066"
+      ],
+      "hits": [
+        [
+          "1987-07",
+          9
+        ],
+        [
+          "1987-10",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-5717m04k98",
+      "air_ids": [
+        "19871118"
+      ],
+      "catalog": [
+        "1987-11-18"
+      ],
+      "codes": [
+        "1082"
+      ],
+      "hits": [
+        [
+          "1988-11",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-4x54f1n53d",
+      "air_ids": [
+        "19871230-A",
+        "19871230"
+      ],
+      "catalog": [
+        "1987-12-30"
+      ],
+      "codes": [
+        "1112"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          7
+        ],
+        [
+          "1987-04",
+          12
+        ],
+        [
+          "1987-07",
+          12
+        ],
+        [
+          "1987-10",
+          11
+        ],
+        [
+          "1988-01",
+          12
+        ],
+        [
+          "1988-02",
+          8
+        ],
+        [
+          "1988-04",
+          12
+        ],
+        [
+          "1988-05",
+          11
+        ],
+        [
+          "1988-06",
+          11
+        ],
+        [
+          "1988-12",
+          11
+        ],
+        [
+          "1990-01",
+          12
+        ],
+        [
+          "1990-10",
+          11
+        ],
+        [
+          "1991-01",
+          7
+        ],
+        [
+          "1991-04",
+          11
+        ],
+        [
+          "1991-07",
+          8
+        ],
+        [
+          "1991-10",
+          8
+        ],
+        [
+          "1992-10",
+          7
+        ],
+        [
+          "1993-10",
+          6
+        ],
+        [
+          "1995-10",
+          10
+        ],
+        [
+          "1998-10",
+          8
+        ],
+        [
+          "1999-10",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-js9h41kb16",
+      "air_ids": [
+        "19880101"
+      ],
+      "catalog": [
+        "1988-01-04"
+      ],
+      "codes": [
+        "1114"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          6
+        ],
+        [
+          "1988-01",
+          1
+        ],
+        [
+          "1988-01",
+          2
+        ],
+        [
+          "1988-02",
+          6
+        ],
+        [
+          "1988-03",
+          5
+        ],
+        [
+          "1988-04",
+          10
+        ],
+        [
+          "1988-05",
+          8
+        ],
+        [
+          "1988-10",
+          11
+        ],
+        [
+          "1988-12",
+          9
+        ],
+        [
+          "1990-01",
+          7
+        ],
+        [
+          "1991-01",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-kk94747k1z",
+      "air_ids": [
+        "19880113"
+      ],
+      "catalog": [
+        "1988-01-13"
+      ],
+      "codes": [
+        "1122"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          11
+        ],
+        [
+          "1988-01",
+          3
+        ],
+        [
+          "1988-02",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-vh5cc0vn9w",
+      "air_ids": [
+        "19880127"
+      ],
+      "catalog": [
+        "1988-01-27"
+      ],
+      "codes": [
+        "1132"
+      ],
+      "hits": [
+        [
+          "1988-01",
+          4
+        ],
+        [
+          "1988-02",
+          5
+        ],
+        [
+          "1988-03",
+          7
+        ],
+        [
+          "1988-04",
+          11
+        ],
+        [
+          "1988-05",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-bz6154ff0f",
+      "air_ids": [
+        "19880208"
+      ],
+      "catalog": [
+        "1988-02-08"
+      ],
+      "codes": [
+        "1140"
+      ],
+      "hits": [
+        [
+          "1988-01",
+          7
+        ],
+        [
+          "1988-02",
+          1
+        ],
+        [
+          "1988-03",
+          2
+        ],
+        [
+          "1988-04",
+          6
+        ],
+        [
+          "1988-05",
+          7
+        ],
+        [
+          "1988-06",
+          7
+        ],
+        [
+          "1988-07",
+          7
+        ],
+        [
+          "1988-08",
+          4
+        ],
+        [
+          "1988-09",
+          4
+        ],
+        [
+          "1988-10",
+          6
+        ],
+        [
+          "1988-11",
+          6
+        ],
+        [
+          "1988-12",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-348gf0nf3g",
+      "air_ids": [
+        "19880307"
+      ],
+      "catalog": [
+        "1988-03-07"
+      ],
+      "codes": [
+        "1160"
+      ],
+      "hits": [
+        [
+          "1988-03",
+          1
+        ],
+        [
+          "1988-04",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-rv0cv4cm12",
+      "air_ids": [
+        "19880411"
+      ],
+      "catalog": [
+        "1988-04-11"
+      ],
+      "codes": [
+        "1185"
+      ],
+      "hits": [
+        [
+          "1987-01",
+          9
+        ],
+        [
+          "1988-01",
+          5
+        ],
+        [
+          "1988-02",
+          3
+        ],
+        [
+          "1988-03",
+          3
+        ],
+        [
+          "1988-04",
+          1
+        ],
+        [
+          "1988-05",
+          3
+        ],
+        [
+          "1988-06",
+          3
+        ],
+        [
+          "1988-07",
+          3
+        ],
+        [
+          "1988-08",
+          5
+        ],
+        [
+          "1988-09",
+          3
+        ],
+        [
+          "1988-10",
+          4
+        ],
+        [
+          "1988-11",
+          4
+        ],
+        [
+          "1988-12",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-9c6rx93x7k",
+      "air_ids": [
+        "19880510"
+      ],
+      "catalog": [
+        "1988-05-10"
+      ],
+      "codes": [
+        "3127"
+      ],
+      "hits": [
+        [
+          "1987-10",
+          10
+        ],
+        [
+          "1988-03",
+          10
+        ],
+        [
+          "1988-04",
+          7
+        ],
+        [
+          "1988-05",
+          1
+        ],
+        [
+          "1988-06",
+          5
+        ],
+        [
+          "1988-08",
+          12
+        ],
+        [
+          "1988-10",
+          5
+        ],
+        [
+          "1988-11",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-rx93776r04",
+      "air_ids": [
+        "19880516"
+      ],
+      "catalog": [
+        "1988-05-16"
+      ],
+      "codes": [
+        "1210"
+      ],
+      "hits": [
+        [
+          "1988-01",
+          11
+        ],
+        [
+          "1988-02",
+          9
+        ],
+        [
+          "1988-03",
+          6
+        ],
+        [
+          "1988-04",
+          3
+        ],
+        [
+          "1988-05",
+          2
+        ],
+        [
+          "1988-06",
+          4
+        ],
+        [
+          "1988-07",
+          11
+        ],
+        [
+          "1988-10",
+          9
+        ],
+        [
+          "1988-11",
+          8
+        ],
+        [
+          "1988-12",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-b56d21s53c",
+      "air_ids": [
+        "19880630"
+      ],
+      "catalog": [
+        "1988-06-30"
+      ],
+      "codes": [
+        "1243"
+      ],
+      "hits": [
+        [
+          "1988-05",
+          5
+        ],
+        [
+          "1988-06",
+          1
+        ],
+        [
+          "1988-07",
+          4
+        ],
+        [
+          "1988-08",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-804xg9fv3n",
+      "air_ids": [
+        "19880713"
+      ],
+      "catalog": [
+        "1988-07-13"
+      ],
+      "codes": [
+        "3213"
+      ],
+      "hits": [
+        [
+          "1988-07",
+          1
+        ],
+        [
+          "1988-08",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-1j9765b113",
+      "air_ids": [
+        "19880804"
+      ],
+      "catalog": [
+        "1988-08-04"
+      ],
+      "codes": [
+        "1268"
+      ],
+      "hits": [
+        [
+          "1987-04",
+          9
+        ],
+        [
+          "1988-01",
+          6
+        ],
+        [
+          "1988-02",
+          4
+        ],
+        [
+          "1988-03",
+          4
+        ],
+        [
+          "1988-05",
+          4
+        ],
+        [
+          "1988-06",
+          2
+        ],
+        [
+          "1988-07",
+          2
+        ],
+        [
+          "1988-08",
+          2
+        ],
+        [
+          "1988-09",
+          2
+        ],
+        [
+          "1988-10",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-7m03x84731",
+      "air_ids": [
+        "19880810"
+      ],
+      "catalog": [
+        "1988-08-10"
+      ],
+      "codes": [
+        "1272"
+      ],
+      "hits": [
+        [
+          "1988-08",
+          1
+        ],
+        [
+          "1988-09",
+          5
+        ],
+        [
+          "1988-10",
+          2
+        ],
+        [
+          "1988-11",
+          7
+        ],
+        [
+          "1988-12",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-w08w951g75",
+      "air_ids": [
+        "19880926"
+      ],
+      "catalog": [
+        "1988-09-26"
+      ],
+      "codes": [
+        "1305"
+      ],
+      "hits": [
+        [
+          "1988-06",
+          10
+        ],
+        [
+          "1988-07",
+          8
+        ],
+        [
+          "1988-08",
+          10
+        ],
+        [
+          "1988-09",
+          1
+        ],
+        [
+          "1988-10",
+          7
+        ],
+        [
+          "1988-11",
+          9
+        ],
+        [
+          "1988-12",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-q814m92559",
+      "air_ids": [
+        "19881017"
+      ],
+      "catalog": [
+        "1988-10-17"
+      ],
+      "codes": [
+        "3281"
+      ],
+      "hits": [
+        [
+          "1988-09",
+          8
+        ],
+        [
+          "1988-10",
+          1
+        ],
+        [
+          "1988-11",
+          5
+        ],
+        [
+          "1988-12",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-8g8ff3mm2n",
+      "air_ids": [
+        "19881104"
+      ],
+      "catalog": [
+        "1988-11-04"
+      ],
+      "codes": [
+        "1334"
+      ],
+      "hits": [
+        [
+          "1988-01",
+          8
+        ],
+        [
+          "1988-02",
+          7
+        ],
+        [
+          "1988-03",
+          11
+        ],
+        [
+          "1988-04",
+          2
+        ],
+        [
+          "1988-05",
+          10
+        ],
+        [
+          "1988-06",
+          8
+        ],
+        [
+          "1988-07",
+          5
+        ],
+        [
+          "1988-08",
+          9
+        ],
+        [
+          "1988-09",
+          10
+        ],
+        [
+          "1988-10",
+          8
+        ],
+        [
+          "1988-11",
+          2
+        ],
+        [
+          "1988-12",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-cf9j38m51m",
+      "air_ids": [
+        "19881116"
+      ],
+      "catalog": [
+        "1988-11-16"
+      ],
+      "codes": [
+        "1342"
+      ],
+      "hits": [
+        [
+          "1988-11",
+          1
+        ],
+        [
+          "1988-12",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-sf2m61cg5p",
+      "air_ids": [
+        "19881128"
+      ],
+      "catalog": [
+        "1988-11-28"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1988-11",
+          3
+        ],
+        [
+          "1988-12",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-pr7mp4wd64",
+      "air_ids": [
+        "19890105"
+      ],
+      "catalog": [
+        "1989-01-05"
+      ],
+      "codes": [
+        "3339"
+      ],
+      "hits": [
+        [
+          "1989-01",
+          1
+        ],
+        [
+          "1990-01",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-f18sb3xk5m",
+      "air_ids": [
+        "19890106"
+      ],
+      "catalog": [
+        "1989-01-06"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1989-01",
+          2
+        ],
+        [
+          "1990-01",
+          2
+        ],
+        [
+          "1991-01",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-br8mc8s39w",
+      "air_ids": [
+        "19890109"
+      ],
+      "catalog": [
+        "1989-01-09"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1989-01",
+          3
+        ],
+        [
+          "1990-01",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-cj87h1f97v",
+      "air_ids": [
+        "19890406"
+      ],
+      "catalog": [
+        "1989-04-06"
+      ],
+      "codes": [
+        "1443"
+      ],
+      "hits": [
+        [
+          "1989-04",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-rr1pg1jf2t",
+      "air_ids": [
+        "19890407"
+      ],
+      "catalog": [
+        "1989-04-07"
+      ],
+      "codes": [
+        "1444"
+      ],
+      "hits": [
+        [
+          "1989-04",
+          1
+        ],
+        [
+          "1989-07",
+          8
+        ],
+        [
+          "1990-04",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-n872v2d384",
+      "air_ids": [
+        "19890412"
+      ],
+      "catalog": [
+        "1989-04-12"
+      ],
+      "codes": [
+        "1447"
+      ],
+      "hits": [
+        [
+          "1989-01",
+          6
+        ],
+        [
+          "1989-04",
+          5
+        ],
+        [
+          "1989-07",
+          11
+        ],
+        [
+          "1989-10",
+          10
+        ],
+        [
+          "1990-04",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-7659c6sm8j",
+      "air_ids": [
+        "19890413"
+      ],
+      "catalog": [
+        "1989-04-13"
+      ],
+      "codes": [
+        "1448"
+      ],
+      "hits": [
+        [
+          "1988-03",
+          12
+        ],
+        [
+          "1988-04",
+          9
+        ],
+        [
+          "1988-09",
+          11
+        ],
+        [
+          "1989-01",
+          4
+        ],
+        [
+          "1989-04",
+          3
+        ],
+        [
+          "1989-07",
+          4
+        ],
+        [
+          "1989-10",
+          7
+        ],
+        [
+          "1990-01",
+          9
+        ],
+        [
+          "1990-04",
+          8
+        ],
+        [
+          "1991-04",
+          8
+        ],
+        [
+          "1992-10",
+          12
+        ],
+        [
+          "1994-10",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-dz02z13f2k",
+      "air_ids": [
+        "19890420"
+      ],
+      "catalog": [
+        "1989-04-20"
+      ],
+      "codes": [
+        "1453"
+      ],
+      "hits": [
+        [
+          "1989-04",
+          2
+        ],
+        [
+          "1989-04",
+          7
+        ],
+        [
+          "1990-04",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-1z41r6nk6p",
+      "air_ids": [
+        "19890426",
+        "19890426-A"
+      ],
+      "catalog": [
+        "1989-04-26"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1989-04",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-qj77s7jm12",
+      "air_ids": [
+        "19890505"
+      ],
+      "catalog": [
+        "1989-05-05"
+      ],
+      "codes": [
+        "1464"
+      ],
+      "hits": [
+        [
+          "1989-04",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-028pc2tp5w",
+      "air_ids": [
+        "19890608"
+      ],
+      "catalog": [
+        "1989-06-08"
+      ],
+      "codes": [
+        "1488"
+      ],
+      "hits": [
+        [
+          "1989-07",
+          6
+        ],
+        [
+          "1989-10",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-n00zp3wp67",
+      "air_ids": [
+        "19890613"
+      ],
+      "catalog": [
+        "1989-06-13"
+      ],
+      "codes": [
+        "1491"
+      ],
+      "hits": [
+        [
+          "1989-07",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-zw18k75w11",
+      "air_ids": [
+        "19890719"
+      ],
+      "catalog": [
+        "1989-07-19"
+      ],
+      "codes": [
+        "1517"
+      ],
+      "hits": [
+        [
+          "1989-07",
+          1
+        ],
+        [
+          "1989-10",
+          9
+        ],
+        [
+          "1990-07",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-h12v40kk4z",
+      "air_ids": [
+        "19890828"
+      ],
+      "catalog": [
+        "1989-08-28"
+      ],
+      "codes": [
+        "1545"
+      ],
+      "hits": [
+        [
+          "1988-09",
+          7
+        ],
+        [
+          "1989-01",
+          8
+        ],
+        [
+          "1989-07",
+          3
+        ],
+        [
+          "1989-10",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-5d8nc5sv89",
+      "air_ids": [
+        "19890922"
+      ],
+      "catalog": [
+        "1989-09-22"
+      ],
+      "codes": [
+        "1564"
+      ],
+      "hits": [
+        [
+          "1989-10",
+          6
+        ],
+        [
+          "1990-01",
+          11
+        ],
+        [
+          "1990-07",
+          7
+        ],
+        [
+          "1990-10",
+          9
+        ],
+        [
+          "1991-07",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-h41jh3dr64",
+      "air_ids": [
+        "19890925"
+      ],
+      "catalog": [
+        "1989-09-25"
+      ],
+      "codes": [
+        "1565"
+      ],
+      "hits": [
+        [
+          "1989-01",
+          12
+        ],
+        [
+          "1989-07",
+          12
+        ],
+        [
+          "1989-10",
+          4
+        ],
+        [
+          "1990-01",
+          10
+        ],
+        [
+          "1990-07",
+          5
+        ],
+        [
+          "1990-10",
+          8
+        ],
+        [
+          "1991-07",
+          11
+        ],
+        [
+          "1991-10",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-s17sn01x2b",
+      "air_ids": [
+        "19891006"
+      ],
+      "catalog": [
+        "1989-10-06"
+      ],
+      "codes": [
+        "1574"
+      ],
+      "hits": [
+        [
+          "1989-01",
+          11
+        ],
+        [
+          "1989-04",
+          10
+        ],
+        [
+          "1989-07",
+          5
+        ],
+        [
+          "1989-10",
+          1
+        ],
+        [
+          "1990-01",
+          5
+        ],
+        [
+          "1990-10",
+          2
+        ],
+        [
+          "1992-10",
+          10
+        ],
+        [
+          "1998-10",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-jd4pk07q6t",
+      "air_ids": [
+        "19891013"
+      ],
+      "catalog": [
+        "1989-10-13"
+      ],
+      "codes": [
+        "1579"
+      ],
+      "hits": [
+        [
+          "1989-01",
+          10
+        ],
+        [
+          "1989-10",
+          3
+        ],
+        [
+          "1990-10",
+          3
+        ],
+        [
+          "1991-10",
+          5
+        ],
+        [
+          "1992-10",
+          11
+        ],
+        [
+          "1997-10",
+          10
+        ],
+        [
+          "1998-10",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-np1wd3qr7q",
+      "air_ids": [
+        "19891017"
+      ],
+      "catalog": [
+        "1989-10-17"
+      ],
+      "codes": [
+        "1581"
+      ],
+      "hits": [
+        [
+          "1989-01",
+          5
+        ],
+        [
+          "1989-04",
+          11
+        ],
+        [
+          "1989-07",
+          10
+        ],
+        [
+          "1989-10",
+          2
+        ],
+        [
+          "1990-04",
+          12
+        ],
+        [
+          "1990-07",
+          1
+        ],
+        [
+          "1990-10",
+          1
+        ],
+        [
+          "1991-04",
+          9
+        ],
+        [
+          "1991-07",
+          5
+        ],
+        [
+          "1992-10",
+          4
+        ],
+        [
+          "1994-10",
+          6
+        ],
+        [
+          "1998-10",
+          4
+        ],
+        [
+          "1999-10",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-bn9x05xz26",
+      "air_ids": [
+        "19891106"
+      ],
+      "catalog": [
+        "1989-11-06"
+      ],
+      "codes": [
+        "1595"
+      ],
+      "hits": [
+        [
+          "1988-11",
+          12
+        ],
+        [
+          "1989-01",
+          9
+        ],
+        [
+          "1989-04",
+          12
+        ],
+        [
+          "1989-10",
+          8
+        ],
+        [
+          "1990-01",
+          8
+        ],
+        [
+          "1990-10",
+          10
+        ],
+        [
+          "1991-01",
+          9
+        ],
+        [
+          "1991-10",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-9s1kh0fj4q",
+      "air_ids": [
+        "19891107"
+      ],
+      "catalog": [
+        "1989-11-07"
+      ],
+      "codes": [
+        "1596"
+      ],
+      "hits": [
+        [
+          "1989-07",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-8c9r20sg0r",
+      "air_ids": [
+        "19891127"
+      ],
+      "catalog": [
+        "1989-11-27"
+      ],
+      "codes": [
+        "1610"
+      ],
+      "hits": [
+        [
+          "1989-10",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-9c6rx93z10",
+      "air_ids": [
+        "19900416"
+      ],
+      "catalog": [
+        "1990-04-16"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1990-04",
+          1
+        ],
+        [
+          "1990-07",
+          4
+        ],
+        [
+          "1990-10",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-c24qj78h9w",
+      "air_ids": [
+        "19900424"
+      ],
+      "catalog": [
+        "1990-04-24"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1990-01",
+          6
+        ],
+        [
+          "1990-04",
+          2
+        ],
+        [
+          "1990-07",
+          6
+        ],
+        [
+          "1990-10",
+          5
+        ],
+        [
+          "1991-04",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-c53dz03q1b",
+      "air_ids": [
+        "19900425"
+      ],
+      "catalog": [
+        "1990-04-25"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1990-04",
+          3
+        ],
+        [
+          "1990-07",
+          9
+        ],
+        [
+          "1990-10",
+          7
+        ],
+        [
+          "1991-01",
+          6
+        ],
+        [
+          "1991-04",
+          6
+        ],
+        [
+          "1991-10",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-xk84j0bv9b",
+      "air_ids": [
+        "19900427"
+      ],
+      "catalog": [
+        "1990-04-27"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1990-04",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-9p2w37mf4m",
+      "air_ids": [
+        "19900501"
+      ],
+      "catalog": [
+        "1990-05-01"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1990-01",
+          4
+        ],
+        [
+          "1990-04",
+          5
+        ],
+        [
+          "1990-07",
+          2
+        ],
+        [
+          "1990-10",
+          4
+        ],
+        [
+          "1991-01",
+          12
+        ],
+        [
+          "1991-04",
+          7
+        ],
+        [
+          "1993-10",
+          9
+        ],
+        [
+          "1995-10",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-8s4jm2415s",
+      "air_ids": [
+        "19900803"
+      ],
+      "catalog": [
+        "1990-08-03"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1990-07",
+          10
+        ],
+        [
+          "1997-10",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-736m03zg7z",
+      "air_ids": [
+        "19910131"
+      ],
+      "catalog": [
+        "1991-01-31"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1991-01",
+          1
+        ],
+        [
+          "1991-04",
+          3
+        ],
+        [
+          "1991-07",
+          2
+        ],
+        [
+          "1991-10",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-2f7jq0tb49",
+      "air_ids": [
+        "19900401"
+      ],
+      "catalog": [
+        "1991-04-01"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1990-04",
+          7
+        ],
+        [
+          "1991-01",
+          4
+        ],
+        [
+          "1991-04",
+          2
+        ],
+        [
+          "1991-07",
+          4
+        ],
+        [
+          "1991-10",
+          4
+        ],
+        [
+          "1992-10",
+          8
+        ],
+        [
+          "1994-10",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-cj87h1fb0z",
+      "air_ids": [
+        "19910402"
+      ],
+      "catalog": [
+        "1991-04-02"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1990-04",
+          9
+        ],
+        [
+          "1991-01",
+          2
+        ],
+        [
+          "1991-04",
+          1
+        ],
+        [
+          "1991-07",
+          3
+        ],
+        [
+          "1991-10",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cpb-aacip/507-m61bk17f6s",
+      "air_ids": [
+        "19910712"
+      ],
+      "catalog": [
+        "1991-07-12"
+      ],
+      "codes": [],
+      "hits": [
+        [
+          "1990-07",
+          3
+        ],
+        [
+          "1991-01",
+          3
+        ],
+        [
+          "1991-04",
+          4
+        ],
+        [
+          "1991-07",
+          1
+        ],
+        [
+          "1991-10",
+          1
+        ]
+      ]
+    }
+  ]
+}

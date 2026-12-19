@@ -102,8 +102,18 @@ def check(browser, db, width):
     page.fill("#query", "handgun")
     assert page.locator("#items time").all_text_contents() == ["1989-06-27","2020-05-05"]
     assert page.evaluate("document.documentElement.scrollWidth") <= width
+    page.goto((census.ROOT / "newshour.html").as_uri())
+    assert page.locator("#items tr").count() == 107
+    page.locator("#conflicts").click()
+    assert page.locator("#items tr").count() == 3
+    assert "NH-19880101" in page.locator("#items").inner_text()
+    page.locator("#focus").click()
+    assert page.locator("#items tr").count() == 17
+    page.fill("#query", "NH-1122")
+    assert page.locator("#items a").get_attribute("href").endswith("507-kk94747k1z")
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
     assert not errors, errors
-    print(f"{width}px verified directory, {total} comparison rows, complete export five guide issues and podcast catalog")
+    print(f"{width}px verified directory, {total} comparison rows, complete export, five guides, podcast and NewsHour indexes")
     page.close()
 
 

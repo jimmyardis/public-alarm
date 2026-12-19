@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NewsHour air dates | Atlas of Public Alarm</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1080px;padding:2rem 5vw 5rem;background:#f5f1e8;color:#282c29;font:18px/1.55 Georgia,serif}
+nav,label,input,select,button,small,output,summary,th,td{font:15px/1.5 system-ui,sans-serif}
+a,summary{color:#1d5554;text-underline-offset:3px}
+h1,h2{font-weight:normal;line-height:1.06;margin:1rem 0}
+h1{font-size:clamp(36px,6vw,70px);letter-spacing:-.04em}
+p{max-width:72ch}
+small{display:block;color:#66513a}
+section{margin-top:2rem;padding-top:1rem;border-top:2px solid #2b433e}
+.controls{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+label{display:grid;gap:4px}
+select,input,button{padding:9px 12px;background:#fffdf7;border:1px solid #878e82;border-radius:3px;color:inherit;max-width:100%}
+button,summary,select{cursor:pointer}
+button:hover,button:focus-visible{background:#dae7e0}
+output{display:block;padding:1rem 0}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:12px 6px;border-bottom:1px solid #c6c7bc;font-variant-numeric:tabular-nums}
+th{font-weight:600}
+@media(max-width:680px){label{width:100%}thead{display:none}td{display:block;border:none;padding:2px 0}td:before{content:attr(data-label) "  ";display:inline-block;min-width:7rem;color:#66513a}tr{display:block;border-top:1px solid #c6c7bc;padding:.6rem 0}}
+</style>
+</head>
+<body>
+<nav><a href="index.html">Atlas of Public Alarm</a> / <a href="broadcasts.html#newshour">Broadcast archive</a></nav>
+<main>
+<section>
+<small>THE MACNEIL/LEHRER NEWSHOUR &nbsp; / &nbsp; METADATA REVIEW</small>
+<h1>Checking the air date</h1>
+<p>For 107 editions, the date in the American Archive of Public Broadcasting catalog agrees with a full air-date identifier from NewsHour Productions. Those fields belong to the same archival record. They support the broadcast date, but say nothing about local carriage or how much time a topic received.</p>
+<p>One record is <a href="https://americanarchive.org/catalog/cpb-aacip-507-js9h41kb16">dated January 4, 1988</a>, while its identifier points to January 1. Three such conflicts are set aside. <button id="conflicts">Inspect conflicting dates</button></p>
+<details><summary>What qualifies and what is missing?</summary>
+<p>We searched indexed catalog entries using 44 queries with year and month terms. The search often returned other months and years. We kept matching series records with both date fields and collapsed 449 search hits into 118 archive IDs. Two records have only a suffixed air-date identifier. Six fall outside 1985&ndash;1999. A missing show code means we did not retrieve that field.</p>
+<p>This index is a discovery set. Search rankings, catalog gaps and the series title limit which years appear. Avoid comparing annual totals as if they measured production. The <a href="broadcasts.html#newshour">separate five-date pilot</a> tracks excerpt review. These searches add no reviewed airtime.</p>
+<p><a href="data/newshour_index.json">Download queries, result positions and date fields</a> / <a href="https://americanarchive.org/about-the-american-archive/metadata-transcripts">Archive notes on metadata quality</a></p>
+</details>
+</section>
+<section>
+<h2>Inspect the records</h2>
+<div class="controls">
+<label>Catalog year<select id="year"><option value="">All years</option></select></label>
+<label>Decision<select id="decision"><option value="matched">Dates agree</option><option value="date conflict">Date conflict</option><option value="suffix only">Suffix only</option><option value="outside period">Outside period</option><option value="">All decisions</option></select></label>
+<label>Search by date or ID<input id="query" type="search" placeholder="1988-10 or NH-1122"></label>
+<button id="focus">1988</button><button id="all">Show all</button>
+</div>
+<output id="count" aria-live="polite"></output>
+<table>
+<thead><tr><th>Catalog date</th><th>Air date ID</th><th>Show code</th><th>Decision</th><th>Archive record</th></tr></thead>
+<tbody id="items"></tbody>
+</table>
+</section>
+</main>
+<script src="data/newshour.js"></script>
+<script>
+const year = document.querySelector('#year');
+const decision = document.querySelector('#decision');
+const query = document.querySelector('#query');
+const items = document.querySelector('#items');
+const fields = [...document.querySelectorAll('th')].map(th => th.textContent);
+for (const value of [...new Set(newsIndex.map(row => row.catalog_date.slice(0,4)))].sort()) year.add(new Option(value,value));
+function render() {
+  items.replaceChildren();
+  for (const row of newsIndex) {
+    const code = row.show_code ? 'NH-' + row.show_code : 'Unknown';
+    if (!row.catalog_date.startsWith(year.value) || (decision.value && row.decision !== decision.value)) continue;
+    const searchable = [row.catalog_date,row.air_ids,code,row.archive_id].join(' ').toLowerCase();
+    if (!searchable.includes(query.value.trim().toLowerCase())) continue;
+    const tr = items.insertRow();
+    const values = [row.catalog_date,row.air_ids,code,row.decision];
+    for (const text of values) tr.insertCell().textContent = text;
+    const link = document.createElement('a');
+    link.href = row.url;
+    link.textContent = row.archive_id;
+    tr.insertCell().append(link);
+    fields.forEach((name,i) => tr.cells[i].dataset.label = name);
+  }
+  document.querySelector('#count').textContent = items.rows.length + ' of ' + newsIndex.length + ' records';
+}
+for (const input of [year,decision,query]) input.oninput = render;
+function reset(y, status) {
+  year.value = y;
+  decision.value = status;
+  query.value = '';
+  render();
+}
+document.querySelector('#focus').onclick = () => reset('1988','');
+document.querySelector('#conflicts').onclick = () => {reset('','date conflict');decision.focus();};
+document.querySelector('#all').onclick = () => reset('','');
+render();
+</script>
+</body>
+</html>

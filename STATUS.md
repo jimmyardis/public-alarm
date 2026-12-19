@@ -34,3 +34,5 @@ December 19 ownership update. The 1988 Miami AM frame has 15 yearbook licensee n
 December 19 syndication update. July 1993 Sanibel follow-up includes five checked issues, 35 recurring time-slot observations, four channel labels, six selected programs and four distributors. Eight series references are linked separately. No change to confirmed broadcasts or reviewed airtime.
 
 December 19 archive retrieval. Added 87 publisher-dated selections on oprah.html, searchable separately from three confirmed broadcasts and 35 local recurring slots. The catalog defaults to the 38 pre-2000 selections. Dates are publisher references pending independent verification. The feed contains no population denominator.
+
+December 19. The catalog adds 107 broadcast dates based on matching indexed AAPB date fields. The database now contains 110 confirmed program editions including the original three. Of 118 new candidate records, 11 were held out. These are catalog-level checks only. Annual hit totals cannot measure production or attention.
