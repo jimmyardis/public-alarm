@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which deaths made the news? · Atlas of Public Alarm</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:970px;margin:0 auto;padding:24px 5%;background:#f7f4ed;color:#1d302d;font:18px/1.52 Georgia,serif}
+a{color:#00615a;text-underline-offset:3px}
+header,small,label,select,button,table,footer{font:14px/1.45 system-ui}
+header,footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid #aaa799;padding:12px 0}
+h1{font-size:clamp(44px,7vw,76px);letter-spacing:-.045em;line-height:1.04;margin:38px 0 18px}
+h2{font-size:28px;margin:32px 0 10px}p{max-width:70ch;margin:8px 0 18px}
+.lead{font-size:22px}select,button{display:block;font-size:15px;padding:9px;border:1px solid #827f78;background:#fffdf7;color:inherit;cursor:pointer;max-width:100%}
+#summary{border-left:4px solid #aa4821;padding:10px 15px;background:#eee8dc;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:10px 5px;border-bottom:1px solid #d0cbbc}
+th{font-weight:600}th:first-child{width:36%}td:nth-child(2){text-align:right;padding-right:15px}td:last-child{width:45%}
+small{color:#515b55;display:block}th small{font-size:12px;font-weight:400}
+.bar{height:8px;background:#e1ddd1;margin-top:4px}.bar div{height:100%;background:#88918b}
+.focus .bar div{background:#ae461e}.comparison .bar div{background:#006b61}
+.focus th{color:#9c3814}.comparison th{color:#006158}
+footer{align-items:center;border-top:1px solid #aaa799}
+@media(max-width:530px){table,th small{font-size:12px}td,th{padding:9px 3px}td:nth-child(2){padding-right:6px}td:last-child{width:34%}}
+</style>
+<header><a href="index.html">Atlas of Public Alarm</a><span>LOS ANGELES COUNTY &nbsp; / &nbsp; CASE 0080</span></header>
+<main>
+<h1>Which deaths made the news?</h1>
+<p class="lead">Across three months in 1996 and 1997, Los Angeles local television portrayed far fewer accidental poisoning deaths relative to their frequency than road traffic deaths.</p>
+<p>Researchers compared people portrayed as dead in local news with deaths recorded in state files. They counted repeated reports of an event once. This tells us which deaths appeared in the sample. It leaves airtime, audience size and public beliefs unknown.</p>
+<h2>Compare with accidental poisoning</h2>
+<label>Choose another cause<select id="other"></select></label>
+<p id="summary" aria-live="polite"></p>
+<small>The default pair uses the two largest accidental categories by deaths. We selected this rule after seeing the data. The original study used homicide and assault as its reference.</small>
+<h2>All published causes</h2>
+<p><small>November 1996, March and May 1997 combined · Each bar spans 0–100% of deaths in that row. A single death can fill a bar.</small></p>
+<table>
+<thead><tr><th scope="col">Cause and ICD-9 code</th><th scope="col">Deaths</th><th scope="col">Portrayed on TV</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p><small id="omitted"></small></p>
+<details><summary>How many people do the percentages imply?</summary>
+<p>These are arithmetic reconstructions. We looked for whole numbers of people that would round to the reported percentage at one decimal place. The researchers did not supply individual matches here.</p>
+<ul id="counts"></ul></details>
+<h2>How the comparison works</h2>
+<p id="method"></p>
+<p>The researchers examined recent local incidents, excluding teasers, trials and events more than three days old. That window may miss causes identified later. Availability of images, access to a scene and privacy could also affect what aired.</p>
+<p>The gap supports a finding of low relative visibility in this sample. Whether people underestimated poisoning risk, whether more coverage would have helped, and whether institutions responded remain open questions.</p>
+<h2>Evidence</h2>
+<p><a id="source">Local television news coverage of traumatic deaths and injuries</a> · December 2001<br><small id="locator"></small></p>
+<p><small>This is a secondary analysis of one study. The Atlas has yet to independently review the tapes or death records. The pooled data cannot establish a monthly trend or a national pattern.</small></p>
+</main>
+<footer><a href="case-studies/la-trauma.md">Methods and reproducibility</a><button id="download">Download evidence · JSON</button></footer>
+<script src="data/la_trauma.js"></script>
+<script>
+const byId=id=>document.getElementById(id);
+const {frame,causes}=trauma;
+const focal=causes.find(r=>r.code==='E850-E869');
+const other=byId('other');
+const make=(tag,text='')=>{const node=document.createElement(tag);node.textContent=text;return node};
+for(const r of causes){
+  if(r!==focal) other.add(new Option(r.cause,r.code));
+  const tr=make('tr');
+  tr.id=r.code;
+  const name=make('th',r.cause);
+  name.scope='row';
+  name.append(make('small',r.code));
+  const cell=make('td',r.shown_pct.toFixed(1)+'%');
+  const track=make('div'), fill=make('div');
+  track.className='bar';
+  fill.style.width=r.shown_pct+'%';
+  track.append(fill);
+  cell.append(track);
+  tr.append(name,make('td',r.deaths),cell);
+  byId('rows').append(tr);
+  const n=r.compatible_min===r.compatible_max?r.compatible_min:r.compatible_min+'–'+r.compatible_max;
+  byId('counts').append(make('li',r.cause+' · '+n+' implied out of '+r.deaths));
+}
+function update(){
+  const comp=causes.find(r=>r.code===other.value);
+  const gap=comp.shown_pct-focal.shown_pct;
+  const relation=gap===0?'equal to':Math.abs(gap).toFixed(1)+' percentage points '+(gap>0?'below':'above');
+  byId('summary').textContent='Accidental poisoning ('+focal.shown_pct+'%) was '+relation+' the share for '+comp.cause.toLowerCase()+' ('+comp.shown_pct.toFixed(1)+'%).';
+  for(const r of causes) byId(r.code).className=r===focal?'focus':r===comp?'comparison':'';
+}
+other.value=causes.find(r=>r.accidental && r!==focal).code;
+other.onchange=update;
+update();
+byId('method').textContent='One bilingual coder reviewed '+frame.broadcasts.toLocaleString('en-US')+' broadcasts from '+frame.weekdays+' sampled weekdays. '+frame.panel+' '+frame.deduplication;
+byId('omitted').textContent=frame.exclusions;
+byId('source').href=frame.url;
+byId('locator').textContent=frame.locator;
+byId('download').onclick=()=>{
+  const url=URL.createObjectURL(new Blob([JSON.stringify(trauma,null,2)],{type:'application/json'}));
+  const a=make('a');
+  a.href=url;
+  a.download='atlas-la-trauma.json';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+</script>
+</html>

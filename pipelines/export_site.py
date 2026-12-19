@@ -53,8 +53,21 @@ def exports(db):
             SELECT * FROM case_timeline WHERE episode_id='apa-0040' ORDER BY event_date,id
         """)]
     }
+    trauma = {
+        "frame": dict(db.execute("""
+            SELECT f.*,s.url,s.published_at FROM portrayal_frame f JOIN source s ON s.id=f.source_id
+            WHERE f.id='la-tv-9697'
+        """).fetchone()),
+        "months": [r[0] for r in db.execute("""
+            SELECT month FROM portrayal_month WHERE frame_id='la-tv-9697' ORDER BY month
+        """)],
+        "causes": [dict(r) for r in db.execute("""
+            SELECT * FROM portrayal_bounds WHERE frame_id='la-tv-9697' ORDER BY deaths DESC,code
+        """)],
+    }
     episodes = json.dumps(registry, indent=2, ensure_ascii=False)
     return {
+        "data/la_trauma.js": "const trauma = " + json.dumps(trauma, indent=2) + ";\n",
         "data/y2k.js": "const y2k = " + json.dumps(y2k, indent=2) + ";\n",
         "data/nh_panel.js": "const nhPanel = " + json.dumps(panel, indent=2) + ";\n",
         "data/newshour.js": "const newsIndex = " + json.dumps(news, indent=2) + ";\n",

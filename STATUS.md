@@ -40,3 +40,5 @@ December 19. The catalog adds 107 broadcast dates based on matching indexed AAPB
 December 19 coverage calendar. Of 300 quarterly targets, 13 have air-date evidence and none have excerpt review. Of 261 weekdays in 1988, 18 have supported dates, two have excerpt review. The 90-page metadata snapshot contributes candidate dates separately. The three calendar panels overlap and their totals are not additive.
 
 December 19 · Y2K has five Gallup waves, 15 response shares, eight dated events and two distinct illustrated disruptions. The SQLite build, 56 tests and 390/1280 browser runs including JSON download passed.
+
+December 19 · 80 candidates. Los Angeles TV comparison added 11 published mortality categories over three pooled months. All 59 tests passed, database rebuilt and both viewport checks passed including comparator selection and download.

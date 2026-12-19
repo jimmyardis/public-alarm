@@ -22,3 +22,5 @@ Accept a cataloged NewsHour date when an explicit unsuffixed NH Air Date matches
 Freeze one constructed week per calendar quarter across 1985-1999. Use a fixed digest ranking within each quarter and weekday to avoid selecting by archive availability. Include holidays. Treat the full 1988 weekday calendar and original fall pilot separately. Retain the AAPB OAI dateCreated as an independent field, with exact archive-ID linkage to the date index. The two discovery routes share one archive.
 
 December 19 · Retain total survey sample and question-specific base separately. Poll estimates describe shares of respondents. Scoring them against federal systems would substitute a different population and outcome.
+
+December 19 · Use same-frame death portrayal percentages for the neglected-danger pilot. Choose the two largest accidental categories by death count and expose all comparisons. This is an exploratory selection. No community-level inference from portrayal to beliefs.

@@ -139,8 +139,19 @@ def check(browser, db, width):
         page.locator("#download").click()
     assert download.value.suggested_filename == "atlas-y2k.json"
     assert len(json.loads(download.value.path().read_text())["polls"]) == 15
+    page.goto((census.ROOT / "la-trauma.html").as_uri())
+    assert page.locator("#rows tr").count() == 11
+    assert "60.0 percentage points below" in page.locator("#summary").inner_text()
+    page.select_option("#other","E880-E888")
+    assert "8.6 percentage points below" in page.locator("#summary").inner_text()
+    page.locator("summary").click()
+    assert "5 implied out of 129" in page.locator("#counts").inner_text()
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
+    with page.expect_download() as download:
+        page.locator("#download").click()
+    assert len(json.loads(download.value.path().read_text())["causes"]) == 11
     assert not errors, errors
-    print(f"{width}px verified directory, {total} comparison rows, complete export, five guides, podcast, NewsHour, calendar and Y2K")
+    print(f"{width}px verified directory, {total} comparison rows, complete export, five guides, podcast, NewsHour, calendar, Y2K and LA trauma")
     page.close()
 
 

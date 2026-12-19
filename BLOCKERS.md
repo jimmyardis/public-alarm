@@ -10,3 +10,5 @@ Census v1. Verify the January 1989 transition with contemporary post-switch reco
 Update. WPTV and WPEC were matched by call and channel. The independent Palm Beach market roster still needs inspection. The January 16, 1989 trade report confirms WTVJ and WCIX affiliations. WSVN's actual Fox schedule still needs verification.
 
 The AAPB advanced JSON sample and individual PBCore metadata URL returned 404. Direct catalog requests sometimes showed a verification page. Used indexed public metadata and the documented public OAI-PMH feed. Full transcript API access requires research credentials per the project documentation. No credentials requested or challenges bypassed.
+
+December 19 · Direct PMC1275967 page returned a browser challenge. Search index exposed Methods and Table 1. Visual verification and independent review of source tapes and state mortality files remain open.

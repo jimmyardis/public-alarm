@@ -401,6 +401,16 @@ const episodes = [
     "evidence_status": "unreviewed"
   },
   {
+    "id": "apa-0080",
+    "start_year": 1996,
+    "end_year": 1997,
+    "title": "Accidental poisoning and local TV coverage in Los Angeles",
+    "topic": "health",
+    "status": "candidate",
+    "date_precision": "year",
+    "evidence_status": "partial"
+  },
+  {
     "id": "apa-0040",
     "start_year": 1998,
     "end_year": 2000,
