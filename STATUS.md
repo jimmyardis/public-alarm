@@ -30,3 +30,5 @@ December 19 distribution pilot. The 158 transcribed listings cover 75 named plac
 December 19 FM follow-up. Six matches among 28 dial labels in 1988 cover 25 of 79 place listings. Six among 30 in 1989 cover 20 of 79. WSWN AM and FM have separate records. The two 1989 La Belle-related discrepancies remain open. These targeted matches describe catalog linkage only.
 
 December 19 ownership update. The 1988 Miami AM frame has 15 yearbook licensee names accepted at directory level and one disputed name. Six group owners are explicit, including one licensee identified as a group owner. Two of five selected Florida FM stations have licensee checks. The census now offers reverse lookup of direct management, ownership, network and supply links. No inference about shared stories follows from a common news service.
+
+December 19 syndication update. July 1993 Sanibel follow-up includes five checked issues, 35 recurring time-slot observations, four channel labels, six selected programs and four distributors. Eight series references are linked separately. No change to confirmed broadcasts or reviewed airtime.

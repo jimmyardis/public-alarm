@@ -2,6 +2,16 @@ const census = {
   "schema_version": 1,
   "census_source": [
     {
+      "id": "almanac93",
+      "title": "International Television Almanac, 1993 edition",
+      "url": "https://www.worldradiohistory.com/Archive-International-Television-Almanac/1993/International-Television-Almanac-1993.pdf#page=125",
+      "published": "1993",
+      "retrieved": "2026-12-19",
+      "locator": "Printed page 463, Current First-Run Hour Strip, distributor column. Edition-level evidence.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "am88",
       "title": "American Radio, Winter 1988",
       "url": "https://www.worldradiohistory.com/Archive-Duncan-American-Radio/Duncan-1988-Winter.pdf#page=59",
@@ -48,6 +58,16 @@ const census = {
       "published": "1989-01-16",
       "retrieved": "2026-12-19",
       "locator": "WSVN news article, prime time and early fringe comparisons.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "bc-talk93",
+      "title": "Broadcasting & Cable, June 14, 1993",
+      "url": "https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1993/BC-1993-06-14.pdf#page=16",
+      "published": "1993-06-14",
+      "retrieved": "2026-12-19",
+      "locator": "Talk Channel report, opening identification of three Multimedia titles.",
       "source_type": "trade",
       "rights": "Metadata and links only"
     },
@@ -720,6 +740,13 @@ const census = {
       "source_id": "yb57"
     },
     {
+      "id": "king-world",
+      "label": "King World",
+      "kind": "syndicator",
+      "medium": "television",
+      "source_id": "almanac93"
+    },
+    {
       "id": "la-belle-fm",
       "label": "La Belle 92.1 FM",
       "kind": "outlet",
@@ -769,11 +796,25 @@ const census = {
       "source_id": "yb61"
     },
     {
+      "id": "multi-ent",
+      "label": "Multimedia Entertainment",
+      "kind": "syndicator",
+      "medium": "television",
+      "source_id": "bc-talk93"
+    },
+    {
       "id": "nbc",
       "label": "NBC",
       "kind": "network",
       "medium": "television",
       "source_id": "aug"
+    },
+    {
+      "id": "paramount",
+      "label": "Paramount",
+      "kind": "syndicator",
+      "medium": "television",
+      "source_id": "almanac93"
     },
     {
       "id": "post-newsweek",
@@ -921,6 +962,13 @@ const census = {
       "kind": "outlet",
       "medium": "newspaper",
       "source_id": "times-end"
+    },
+    {
+      "id": "tribune-ent",
+      "label": "Tribune Entertainment",
+      "kind": "syndicator",
+      "medium": "television",
+      "source_id": "almanac93"
     },
     {
       "id": "upi",

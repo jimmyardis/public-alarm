@@ -38,6 +38,9 @@ def build(destination):
             census.load(conn)
             for name in ("ontology/carriage.sql", "data/carriage.sql"):
                 conn.executescript((ROOT / name).read_text(encoding="utf-8"))
+            errors = conn.execute("SELECT * FROM guide_violations").fetchall()
+            if errors:
+                raise ValueError(f"Guide validation failed: {errors}")
             missing = conn.execute("""
                 SELECT id FROM program_carriage c WHERE NOT EXISTS (
                     SELECT 1 FROM media_presence p WHERE p.outlet_id=c.outlet_id

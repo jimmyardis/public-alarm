@@ -1,8 +1,16 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Broadcast archive | Atlas of Public Alarm</title>
-<style>body{font:18px/1.55 Georgia,serif;background:#f5f1e8;color:#282c29;max-width:42rem;margin:auto;padding:2rem 5vw}a{color:#274e51}h1{line-height:1.1;font-size:clamp(2rem,6vw,3.8rem)}h2{font-size:1.4rem}time{display:block;margin-top:3rem}section{border-top:1px solid #aaa;margin-top:2rem}</style>
-<nav><a href="index.html">Atlas of Public Alarm</a> / Broadcast archive</nav>
+<style>body{font:18px/1.55 Georgia,serif;background:#f5f1e8;color:#282c29;max-width:42rem;margin:auto;padding:2rem 5vw}a{color:#274e51}h1{line-height:1.1;font-size:clamp(2rem,6vw,3.8rem)}h2{font-size:1.4rem}time{display:block;margin-top:3rem}section{border-top:1px solid #aaa;margin-top:2rem}
+#sanibel table{border-collapse:collapse;width:100%;font:15px/1.45 system-ui,sans-serif}
+#sanibel th,#sanibel td{border-bottom:1px solid #ccc8bb;padding:.6rem .4rem;text-align:left;vertical-align:top}
+#sanibel summary,#sanibel select{cursor:pointer;color:#274e51}
+#sanibel select{background:#fffdf7;padding:.45rem;border:1px solid #7d8c85;font:inherit;max-width:100%}
+#sanibel small,#sanibel output{display:block;font:14px/1.5 system-ui,sans-serif;margin:.45rem 0}
+#sanibel details{margin-top:.4rem}
+@media(max-width:480px){#sanibel table{font-size:13px}#sanibel th,#sanibel td{padding:.4rem .2rem;overflow-wrap:anywhere}}
+</style>
+<nav><a href="index.html">Atlas of Public Alarm</a> / Broadcast archive / <a href="#sanibel">Talk show schedules</a></nav>
 <main><time datetime="1988-10-25">October 25, 1988</time>
 <h1>Devil Worship: Exposing Satan's Underground</h1>
 <p>NBC aired this network special hosted by Geraldo Rivera. The archive currently confirms the broadcast date and program identity. Segment contents await review.</p>
@@ -51,16 +59,17 @@ for (const slot of reportedSlots) {
 </script>
 <section id="sanibel">
 <h2>Daytime talk in Sanibel, Florida</h2>
-<p>The July 2, 1993 issue of the <i>Island Reporter</i> lists six shows from our research panel across seven channel entries. Geraldo appears twice. Both listings could refer to the same episode.</p>
-<table style="text-align:left;border-spacing:0.7em">
-<thead><tr><th>Daypart</th><th>Channel</th><th>Programs</th></tr></thead>
-<tbody>
-<tr><td>Morning</td><td>2 NBC</td><td>Sally Jessy Raphael, Jerry Springer</td></tr>
-<tr><td>Morning</td><td>5 CBS</td><td>Maury Povich</td></tr>
-<tr><td>Afternoon</td><td>2 NBC</td><td>Donahue, Oprah Winfrey</td></tr>
-<tr><td>Afternoon</td><td>7 ABC</td><td>Geraldo</td></tr>
-<tr><td>Afternoon</td><td>9 WGN</td><td>Geraldo</td></tr>
-</tbody></table>
-<p>The date belongs to the newspaper issue. The recurring grid leaves individual air dates, episode subjects and reruns unresolved. Channel labels follow the local guide.</p>
-<a href="https://www.digifind-it.com/sanibel/DATA/newspapers/IslandReporter/1993/1993-07-02.pdf#page=37">Island Reporter, printed page 9C</a>
-</section></main></html>
+<p>All five July 1993 issues of the <i>Island Reporter</i> show the same seven listings for six selected talk shows. Geraldo appears at noon and again at 5 p.m. The grids leave the episode identities and reruns unknown.</p>
+<label>Guide issue <select id="issue"></select></label>
+<output id="guide-status" aria-live="polite"></output>
+<a id="guide-page">Open the scanned grid on page 9C</a>
+<table><thead><tr><th>Local start</th><th>Channel</th><th>Program</th><th>Distributor</th></tr></thead>
+<tbody id="grid"></tbody></table>
+<p>Three of the six programs share one distributor, Multimedia Entertainment. The distribution records describe the series in 1993. They cannot identify a specific local contract, broadcast or shared story.</p>
+<details><summary>How to read the dates and counts</summary>
+<p>We checked all July Friday issues for the six shows identified in the first guide. Each issue contributes one recurring morning and afternoon grid. The 35 entries count printed slots. They cannot establish the number of broadcasts or the range of topics. Channel names follow the guide. <a href="census.html#coverage">See the unresolved local channel labels</a>.</p>
+<p>The almanac and trade article are separate references for Donahue and Sally Jessy Raphael. Additional references never multiply the number of listings.</p></details>
+</section></main>
+<script src="data/guides.js"></script>
+<script src="guides.js"></script>
+</html>

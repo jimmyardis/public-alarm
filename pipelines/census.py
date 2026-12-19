@@ -60,7 +60,7 @@ def load(db):
     for filename in ("ontology/census.sql", "data/census.sql", "data/miami_1988.sql", "data/florida_1989.sql",
                      "data/florida_contacts.sql", "data/miami_radio.sql",
                      "ontology/distribution.sql", "data/distribution.sql", "data/florida_fm.sql",
-                     "ontology/licensing.sql", "data/miami_licenses.sql"):
+                     "ontology/licensing.sql", "data/miami_licenses.sql", "data/syndicators.sql"):
         db.executescript((ROOT / filename).read_text(encoding="utf-8"))
     with (ROOT / "data/dolphins_distribution.csv").open(encoding="utf-8", newline="") as src:
         rows = csv.reader(src)

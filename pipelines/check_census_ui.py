@@ -79,8 +79,20 @@ def check(browser, db, width):
     with page.expect_download() as event:
         page.locator("#download").click()
     assert json.loads(event.value.path().read_bytes()) == census.dataset(db)
+    page.goto((census.ROOT / "broadcasts.html").as_uri() + "#sanibel")
+    for day, pdf_page in [(2,37), (9,29), (16,33), (23,29), (30,33)]:
+        issue = f"1993-07-{day:02d}"
+        page.select_option("#issue", issue)
+        assert page.locator("#grid tr").count() == 7
+        assert page.locator("#grid tr").filter(has_text="Geraldo").count() == 2
+        assert "4 distributors" in page.locator("#guide-status").inner_text()
+        assert page.locator("#guide-page").get_attribute("href").endswith(f"{issue}.pdf#page={pdf_page}")
+    sally = page.locator("#grid tr").filter(has_text="Sally Jessy Raphael")
+    sally.locator("summary").click()
+    assert sally.locator("a").count() == 2
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
     assert not errors, errors
-    print(f"{width}px verified directory, {total} comparison rows and complete export")
+    print(f"{width}px verified directory, {total} comparison rows, complete export and five guide issues")
     page.close()
 
 

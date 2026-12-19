@@ -23,8 +23,18 @@ def exports(db):
         SELECT series_id, year, value FROM annual_estimate ORDER BY series_id, year
     """)]
     slots = [dict(row) for row in db.execute("SELECT * FROM reported_slots ORDER BY period, local_start")]
+    guide = {
+        "targets": [dict(r) for r in db.execute("SELECT * FROM guide_target ORDER BY panel,issue_date")],
+        "observations": [dict(r) for r in db.execute("""
+            SELECT * FROM guide_observations ORDER BY panel,issue_date,local_start,channel_label
+        """)],
+        "sources": [dict(r) for r in db.execute("""
+            SELECT * FROM syndication_sources ORDER BY program_id,reference_year,source_id
+        """)],
+    }
     episodes = json.dumps(registry, indent=2, ensure_ascii=False)
     return {
+        "data/guides.js": "const guides = " + json.dumps(guide, indent=2) + ";\n",
         "data/carriage.js": "const reportedSlots = " + json.dumps(slots, indent=2) + ";\n",
         "data/census.js": census.javascript(db),
         "data/episodes.json": episodes,
