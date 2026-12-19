@@ -20,3 +20,5 @@ Census pilot v1. Six outlet identities, five scoped frames, two national license
 December 19. Miami crosswalk completed at edition precision. Query station_crosswalk and inspect census.html. Six matches across nine commercial entries and eight team contacts. National completeness remains unknown. Local SQLite and the browser export are restored.
 
 December 19. Compared scans from both Dolphins directories, verified WTVJ and WCIX after the change, and linked three reported January 1989 program slots. See station_crosswalk and reported_slots. No new individual episode counts.
+
+December 19. Two Florida contact panels add 32 dated names, including two disputed Evening Times records. The 1988 census view now represents 24 distinct outlets across media and the 1989 view represents 22. Counts reflect changing source coverage. The two wire services remain outside the outlet count.

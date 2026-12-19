@@ -7,12 +7,13 @@ ROOT = Path(__file__).resolve().parents[1]
 TABLES = (
     "census_source", "census_place", "media_entity", "media_identity",
     "media_link", "media_presence", "census_coverage", "census_member",
+    "directory_section", "directory_item", "directory_dispute", "outlet_event",
     "census_audit", "census_stages", "station_listing", "roster_comparison", "station_crosswalk",
 )
 
 
 def validate(db):
-    errors = db.execute("SELECT * FROM census_violations").fetchall()
+    errors = db.execute("SELECT * FROM census_violations UNION ALL SELECT * FROM directory_violations").fetchall()
     if errors:
         raise ValueError(f"Census validation failed: {list(map(tuple, errors))}")
     invalid_frames = db.execute("""
@@ -39,7 +40,8 @@ def validate(db):
 
 
 def load(db):
-    for filename in ("ontology/census.sql", "data/census.sql", "data/miami_1988.sql", "data/florida_1989.sql"):
+    for filename in ("ontology/census.sql", "data/census.sql", "data/miami_1988.sql", "data/florida_1989.sql",
+                     "data/florida_contacts.sql"):
         db.executescript((ROOT / filename).read_text(encoding="utf-8"))
     validate(db)
 

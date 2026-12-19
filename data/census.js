@@ -72,6 +72,16 @@ const census = {
       "rights": "Metadata and links only"
     },
     {
+      "id": "ftl-cat",
+      "title": "Library of Congress, Fort Lauderdale News",
+      "url": "https://www.loc.gov/item/sn82005116/",
+      "published": null,
+      "retrieved": "2026-12-19",
+      "locator": "Title, dates, weekend variants, LCCN.",
+      "source_type": "catalog",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "guide",
       "title": "Island Reporter, Sanibel",
       "url": "https://www.digifind-it.com/sanibel/DATA/newspapers/IslandReporter/1993/1993-07-02.pdf#page=37",
@@ -92,6 +102,16 @@ const census = {
       "rights": "Metadata and links only"
     },
     {
+      "id": "news-end",
+      "title": "Museum of Miami, From the Archives",
+      "url": "https://museumofmiami.org/exhibition/from-the-archives/",
+      "published": "2017",
+      "retrieved": "2026-12-19",
+      "locator": "Miami News Collection, cessation date and disposition of assets.",
+      "source_type": "retrospective",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "oct",
       "title": "Broadcasting, Miami affiliation agreements",
       "url": "https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1988/BC-1988-10-17.pdf#page=31",
@@ -99,6 +119,56 @@ const census = {
       "retrieved": "2026-12-18",
       "locator": "Page 31, WSVN signs with Fox and January plans",
       "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "pb-history",
+      "title": "Palm Beach County History Online, Communication",
+      "url": "https://www.pbchistoryonline.org/page/communication",
+      "published": null,
+      "retrieved": "2026-12-19",
+      "locator": "Newspapers, 1987 merger and editions of The Palm Beach Post.",
+      "source_type": "retrospective",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "press88",
+      "title": "Miami Dolphins Media Guide, 1988",
+      "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1988-miami-dolphins-media-guide.pdf#page=158",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "Printed page 310, News Organizations. Top-level labels only.",
+      "source_type": "listing",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "press89",
+      "title": "Miami Dolphins Media Guide, 1989",
+      "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1989-miami-dolphins-media-guide.pdf#page=169",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Printed page 333, News Organizations. Top-level labels only.",
+      "source_type": "listing",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "radio88",
+      "title": "Miami Dolphins Media Guide, 1988",
+      "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1988-miami-dolphins-media-guide.pdf#page=158",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "Printed page 311, Flagship Radio Stations and Radio Stations.",
+      "source_type": "listing",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "radio89",
+      "title": "Miami Dolphins Media Guide, 1989",
+      "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1989-miami-dolphins-media-guide.pdf#page=170",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Printed page 334, Flagship Radio Stations and Radio Stations.",
+      "source_type": "listing",
       "rights": "Metadata and links only"
     },
     {
@@ -120,9 +190,35 @@ const census = {
       "locator": "Dates, notes and history of the 1972 merger",
       "source_type": "catalog",
       "rights": "Metadata and links only"
+    },
+    {
+      "id": "sun-cat",
+      "title": "Library of Congress, Sun-Sentinel",
+      "url": "https://www.loc.gov/item/sn82005117/",
+      "published": null,
+      "retrieved": "2026-12-19",
+      "locator": "Title, dates and LCCN.",
+      "source_type": "catalog",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "times-end",
+      "title": "Florida Newspaper History Chronology, 1783-2001",
+      "url": "https://pure.lib.usf.edu/ws/portalfiles/portal/40722274/Florida%20Newspaper%20History%20Chronology%201783-2001.pdf#page=86",
+      "published": null,
+      "retrieved": "2026-12-19",
+      "locator": "Printed page 85, Palm Beach County, September 25, 1987.",
+      "source_type": "retrospective",
+      "rights": "Metadata and links only"
     }
   ],
   "census_place": [
+    {
+      "id": "boca",
+      "name": "Boca Raton",
+      "scale": "local",
+      "parent_id": "fl"
+    },
     {
       "id": "dc",
       "name": "District of Columbia",
@@ -134,6 +230,18 @@ const census = {
       "name": "Florida",
       "scale": "state",
       "parent_id": "us"
+    },
+    {
+      "id": "ftl",
+      "name": "Fort Lauderdale",
+      "scale": "local",
+      "parent_id": "mia"
+    },
+    {
+      "id": "ftm",
+      "name": "Fort Myers",
+      "scale": "local",
+      "parent_id": "fl"
     },
     {
       "id": "hialeah",
@@ -199,11 +307,32 @@ const census = {
       "source_id": "dolphins88"
     },
     {
+      "id": "ap",
+      "label": "Associated Press",
+      "kind": "wire",
+      "medium": "wire",
+      "source_id": "press88"
+    },
+    {
+      "id": "bocanews",
+      "label": "Boca Raton News",
+      "kind": "outlet",
+      "medium": "newspaper",
+      "source_id": "press88"
+    },
+    {
       "id": "cbs",
       "label": "CBS",
       "kind": "network",
       "medium": "television",
       "source_id": "aug"
+    },
+    {
+      "id": "cox",
+      "label": "Cox Enterprises",
+      "kind": "organization",
+      "medium": null,
+      "source_id": "news-end"
     },
     {
       "id": "daily",
@@ -213,11 +342,32 @@ const census = {
       "source_id": "news"
     },
     {
+      "id": "digest",
+      "label": "Dolphin Digest",
+      "kind": "outlet",
+      "medium": "other",
+      "source_id": "press88"
+    },
+    {
       "id": "fox",
       "label": "Fox",
       "kind": "network",
       "medium": "television",
       "source_id": "aug"
+    },
+    {
+      "id": "ftnews",
+      "label": "Fort Lauderdale News",
+      "kind": "outlet",
+      "medium": "newspaper",
+      "source_id": "press88"
+    },
+    {
+      "id": "ftpress",
+      "label": "Fort Myers News Press",
+      "kind": "outlet",
+      "medium": "newspaper",
+      "source_id": "press89"
     },
     {
       "id": "ge",
@@ -227,11 +377,25 @@ const census = {
       "source_id": "oct"
     },
     {
+      "id": "herald",
+      "label": "Miami Herald",
+      "kind": "outlet",
+      "medium": "newspaper",
+      "source_id": "press88"
+    },
+    {
       "id": "merged",
       "label": "Washington Star lineage after merger",
       "kind": "outlet",
       "medium": "newspaper",
       "source_id": "star"
+    },
+    {
+      "id": "mianews",
+      "label": "Miami News",
+      "kind": "outlet",
+      "medium": "newspaper",
+      "source_id": "press88"
     },
     {
       "id": "nbc",
@@ -241,11 +405,46 @@ const census = {
       "source_id": "aug"
     },
     {
+      "id": "postpb",
+      "label": "Palm Beach Post",
+      "kind": "outlet",
+      "medium": "newspaper",
+      "source_id": "press88"
+    },
+    {
+      "id": "sentinel",
+      "label": "Sun-Sentinel",
+      "kind": "outlet",
+      "medium": "newspaper",
+      "source_id": "press88"
+    },
+    {
       "id": "star",
       "label": "Evening Star",
       "kind": "outlet",
       "medium": "newspaper",
       "source_id": "star"
+    },
+    {
+      "id": "tattler",
+      "label": "Hollywood Sun-Tattler",
+      "kind": "outlet",
+      "medium": "newspaper",
+      "source_id": "press88"
+    },
+    {
+      "id": "timespb",
+      "label": "Evening Times",
+      "kind": "outlet",
+      "medium": "newspaper",
+      "source_id": "times-end"
+    },
+    {
+      "id": "upi",
+      "label": "United Press International",
+      "kind": "wire",
+      "medium": "wire",
+      "source_id": "press88"
     },
     {
       "id": "wbfs",
@@ -276,11 +475,32 @@ const census = {
       "source_id": "fact88"
     },
     {
+      "id": "winz",
+      "label": "WINZ",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "radio88"
+    },
+    {
+      "id": "wiod",
+      "label": "WIOD",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "radio88"
+    },
+    {
       "id": "wltv",
       "label": "WLTV",
       "kind": "outlet",
       "medium": "television",
       "source_id": "fact88"
+    },
+    {
+      "id": "wnws",
+      "label": "WNWS",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "radio88"
     },
     {
       "id": "wpbf",
@@ -311,6 +531,20 @@ const census = {
       "source_id": "fact88-calls"
     },
     {
+      "id": "wqam",
+      "label": "WQAM",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "radio88"
+    },
+    {
+      "id": "wqba",
+      "label": "WQBA",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "radio88"
+    },
+    {
       "id": "wscv",
       "label": "WSCV",
       "kind": "outlet",
@@ -334,6 +568,42 @@ const census = {
   ],
   "media_identity": [
     {
+      "id": "ap-88",
+      "entity_id": "ap",
+      "scheme": "service name",
+      "identifier": "Associated Press",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "ap-89",
+      "entity_id": "ap",
+      "scheme": "service name",
+      "identifier": "Associated Press",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
+    },
+    {
+      "id": "bocanews-88",
+      "entity_id": "bocanews",
+      "scheme": "title",
+      "identifier": "Boca Raton News",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "bocanews-89",
+      "entity_id": "bocanews",
+      "scheme": "title",
+      "identifier": "Boca Raton News",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
+    },
+    {
       "id": "daily-lccn",
       "entity_id": "daily",
       "scheme": "LCCN",
@@ -350,6 +620,24 @@ const census = {
       "first_year": 1921,
       "last_year": 1972,
       "source_id": "news"
+    },
+    {
+      "id": "digest-88",
+      "entity_id": "digest",
+      "scheme": "title",
+      "identifier": "Dolphin Digest",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "digest-89",
+      "entity_id": "digest",
+      "scheme": "title",
+      "identifier": "Dolphin Digest",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
     },
     {
       "id": "fact88-wbfs",
@@ -586,6 +874,60 @@ const census = {
       "source_id": "dolphins89"
     },
     {
+      "id": "ftl-lccn",
+      "entity_id": "ftnews",
+      "scheme": "LCCN",
+      "identifier": "sn82005116",
+      "first_year": 1988,
+      "last_year": 1989,
+      "source_id": "ftl-cat"
+    },
+    {
+      "id": "ftnews-88",
+      "entity_id": "ftnews",
+      "scheme": "title",
+      "identifier": "Fort Lauderdale News",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "ftnews-89",
+      "entity_id": "ftnews",
+      "scheme": "title",
+      "identifier": "Fort Lauderdale News",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
+    },
+    {
+      "id": "ftpress-89",
+      "entity_id": "ftpress",
+      "scheme": "title",
+      "identifier": "Fort Myers News Press",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
+    },
+    {
+      "id": "herald-88",
+      "entity_id": "herald",
+      "scheme": "title",
+      "identifier": "Miami Herald",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "herald-89",
+      "entity_id": "herald",
+      "scheme": "title",
+      "identifier": "Miami Herald",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
+    },
+    {
       "id": "merged-lccn",
       "entity_id": "merged",
       "scheme": "LCCN",
@@ -602,6 +944,51 @@ const census = {
       "first_year": 1972,
       "last_year": 1973,
       "source_id": "news"
+    },
+    {
+      "id": "mianews-88",
+      "entity_id": "mianews",
+      "scheme": "title",
+      "identifier": "Miami News",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "postpb-88",
+      "entity_id": "postpb",
+      "scheme": "title",
+      "identifier": "Palm Beach Post",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "postpb-89",
+      "entity_id": "postpb",
+      "scheme": "title",
+      "identifier": "Palm Beach Post",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
+    },
+    {
+      "id": "sentinel-88",
+      "entity_id": "sentinel",
+      "scheme": "title",
+      "identifier": "Sun-Sentinel",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "sentinel-89",
+      "entity_id": "sentinel",
+      "scheme": "title",
+      "identifier": "Sun-Sentinel",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
     },
     {
       "id": "star-lccn",
@@ -631,6 +1018,51 @@ const census = {
       "source_id": "star"
     },
     {
+      "id": "sun-lccn",
+      "entity_id": "sentinel",
+      "scheme": "LCCN",
+      "identifier": "sn82005117",
+      "first_year": 1988,
+      "last_year": 1989,
+      "source_id": "sun-cat"
+    },
+    {
+      "id": "tattler-88",
+      "entity_id": "tattler",
+      "scheme": "title",
+      "identifier": "Hollywood Sun-Tattler",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "tattler-89",
+      "entity_id": "tattler",
+      "scheme": "title",
+      "identifier": "The Sun-Tattler",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
+    },
+    {
+      "id": "upi-88",
+      "entity_id": "upi",
+      "scheme": "service name",
+      "identifier": "United Press International",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88"
+    },
+    {
+      "id": "upi-89",
+      "entity_id": "upi",
+      "scheme": "service name",
+      "identifier": "United Press International",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89"
+    },
+    {
       "id": "washstar-title",
       "entity_id": "merged",
       "scheme": "title",
@@ -656,6 +1088,96 @@ const census = {
       "first_year": 1989,
       "last_year": 1989,
       "source_id": "retro"
+    },
+    {
+      "id": "winz-88",
+      "entity_id": "winz",
+      "scheme": "call sign",
+      "identifier": "WINZ",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88"
+    },
+    {
+      "id": "winz-89",
+      "entity_id": "winz",
+      "scheme": "call sign",
+      "identifier": "WINZ",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89"
+    },
+    {
+      "id": "wiod-88",
+      "entity_id": "wiod",
+      "scheme": "call sign",
+      "identifier": "WIOD",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88"
+    },
+    {
+      "id": "wiod-89",
+      "entity_id": "wiod",
+      "scheme": "call sign",
+      "identifier": "WIOD",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89"
+    },
+    {
+      "id": "wnws-88",
+      "entity_id": "wnws",
+      "scheme": "call sign",
+      "identifier": "WNWS",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88"
+    },
+    {
+      "id": "wnws-89",
+      "entity_id": "wnws",
+      "scheme": "call sign",
+      "identifier": "WNWS",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89"
+    },
+    {
+      "id": "wqam-88",
+      "entity_id": "wqam",
+      "scheme": "call sign",
+      "identifier": "WQAM",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88"
+    },
+    {
+      "id": "wqam-89",
+      "entity_id": "wqam",
+      "scheme": "call sign",
+      "identifier": "WQAM",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89"
+    },
+    {
+      "id": "wqba-88",
+      "entity_id": "wqba",
+      "scheme": "call sign",
+      "identifier": "WQBA",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88"
+    },
+    {
+      "id": "wqba-89",
+      "entity_id": "wqba",
+      "scheme": "call sign",
+      "identifier": "WQBA",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89"
     },
     {
       "id": "wsvn-call-1988",
@@ -740,6 +1262,39 @@ const census = {
       "note": "NBC parent identified in trade reporting."
     },
     {
+      "id": "news-cox",
+      "subject_id": "mianews",
+      "relation": "owned_by",
+      "object_id": "cox",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "provisional",
+      "source_id": "news-end",
+      "note": "The museum identifies the parent in its account of asset disposal in 1989. Check the ownership dates independently."
+    },
+    {
+      "id": "pb-cox",
+      "subject_id": "postpb",
+      "relation": "owned_by",
+      "object_id": "cox",
+      "first_year": 1987,
+      "last_year": 1987,
+      "status": "documented",
+      "source_id": "pb-history",
+      "note": "Ownership at merger."
+    },
+    {
+      "id": "pb-merge",
+      "subject_id": "timespb",
+      "relation": "merged_into",
+      "object_id": "postpb",
+      "first_year": 1987,
+      "last_year": 1987,
+      "status": "documented",
+      "source_id": "pb-history",
+      "note": "The Post continued with morning and evening editions."
+    },
+    {
       "id": "star-merger",
       "subject_id": "star",
       "relation": "merged_into",
@@ -760,6 +1315,17 @@ const census = {
       "status": "documented",
       "source_id": "aug",
       "note": "August observation before the switch."
+    },
+    {
+      "id": "times-cox",
+      "subject_id": "timespb",
+      "relation": "owned_by",
+      "object_id": "cox",
+      "first_year": 1987,
+      "last_year": 1987,
+      "status": "documented",
+      "source_id": "pb-history",
+      "note": "Ownership at merger."
     },
     {
       "id": "tvj-88",
@@ -951,12 +1517,93 @@ const census = {
   ],
   "media_presence": [
     {
+      "outlet_id": "bocanews",
+      "place_id": "boca",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "bocanews",
+      "place_id": "boca",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "daily",
       "place_id": "wash",
       "role": "published_in",
       "first_year": 1921,
       "last_year": 1972,
       "source_id": "news",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "digest",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "digest",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "ftnews",
+      "place_id": "ftl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "ftnews",
+      "place_id": "ftl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "ftpress",
+      "place_id": "ftm",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "herald",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "herald",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89",
       "status": "documented"
     },
     {
@@ -969,12 +1616,84 @@ const census = {
       "status": "documented"
     },
     {
+      "outlet_id": "mianews",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "postpb",
+      "place_id": "west-palm",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "postpb",
+      "place_id": "west-palm",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "sentinel",
+      "place_id": "ftl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "sentinel",
+      "place_id": "ftl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "star",
       "place_id": "wash",
       "role": "published_in",
       "first_year": 1854,
       "last_year": 1972,
       "source_id": "star",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "tattler",
+      "place_id": "hollywood-fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "press88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "tattler",
+      "place_id": "hollywood-fl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "press89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "timespb",
+      "place_id": "west-palm",
+      "role": "published_in",
+      "first_year": 1987,
+      "last_year": 1987,
+      "source_id": "times-end",
       "status": "documented"
     },
     {
@@ -1032,6 +1751,42 @@ const census = {
       "status": "documented"
     },
     {
+      "outlet_id": "winz",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "winz",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wiod",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wiod",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "wltv",
       "place_id": "mia",
       "role": "listed_in",
@@ -1047,6 +1802,24 @@ const census = {
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "fact88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wnws",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wnws",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89",
       "status": "documented"
     },
     {
@@ -1110,6 +1883,42 @@ const census = {
       "first_year": 1989,
       "last_year": 1989,
       "source_id": "dolphins89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wqam",
+      "place_id": "hollywood-fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wqam",
+      "place_id": "hollywood-fl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wqba",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "radio88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wqba",
+      "place_id": "fl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "radio89",
       "status": "documented"
     },
     {
@@ -1276,6 +2085,102 @@ const census = {
       "resolution_share": 1.0
     },
     {
+      "id": "newspaper88",
+      "label": "Newspaper labels",
+      "place_id": "fl",
+      "snapshot": "1988",
+      "medium": "newspaper",
+      "unit": "title",
+      "design": "roster",
+      "expected": 8,
+      "scope": "Eight top-level daily press labels on six lines. Shared contact rows may include two titles. Embedded edition mentions and writer affiliations are outside this count.",
+      "source_id": "press88",
+      "listed": 8,
+      "matched": 7,
+      "distinct_entities": 7,
+      "resolution_share": 0.875
+    },
+    {
+      "id": "newspaper89",
+      "label": "Newspaper labels",
+      "place_id": "fl",
+      "snapshot": "1989",
+      "medium": "newspaper",
+      "unit": "title",
+      "design": "roster",
+      "expected": 8,
+      "scope": "Eight top-level daily press labels on six lines. Shared contact rows may include two titles. Embedded edition mentions and writer affiliations are outside this count.",
+      "source_id": "press89",
+      "listed": 8,
+      "matched": 7,
+      "distinct_entities": 7,
+      "resolution_share": 0.875
+    },
+    {
+      "id": "other88",
+      "label": "Specialty weekly",
+      "place_id": "fl",
+      "snapshot": "1988",
+      "medium": "other",
+      "unit": "title",
+      "design": "roster",
+      "expected": 1,
+      "scope": "Dolphin Digest is labeled weekly. Publication format needs independent verification.",
+      "source_id": "press88",
+      "listed": 1,
+      "matched": 1,
+      "distinct_entities": 1,
+      "resolution_share": 1.0
+    },
+    {
+      "id": "other89",
+      "label": "Specialty weekly",
+      "place_id": "fl",
+      "snapshot": "1989",
+      "medium": "other",
+      "unit": "title",
+      "design": "roster",
+      "expected": 1,
+      "scope": "Dolphin Digest is labeled weekly. Publication format needs independent verification.",
+      "source_id": "press89",
+      "listed": 1,
+      "matched": 1,
+      "distinct_entities": 1,
+      "resolution_share": 1.0
+    },
+    {
+      "id": "radio88",
+      "label": "Radio contacts",
+      "place_id": "fl",
+      "snapshot": "1988",
+      "medium": "radio",
+      "unit": "outlet",
+      "design": "roster",
+      "expected": 5,
+      "scope": "Two flagship and three additional radio contacts. Excludes the separate game distribution list. Frequencies are AM in kHz.",
+      "source_id": "radio88",
+      "listed": 5,
+      "matched": 5,
+      "distinct_entities": 5,
+      "resolution_share": 1.0
+    },
+    {
+      "id": "radio89",
+      "label": "Radio contacts",
+      "place_id": "fl",
+      "snapshot": "1989",
+      "medium": "radio",
+      "unit": "outlet",
+      "design": "roster",
+      "expected": 5,
+      "scope": "Two flagship and three additional radio contacts. Excludes the separate game distribution list. Frequencies are AM in kHz.",
+      "source_id": "radio89",
+      "listed": 5,
+      "matched": 5,
+      "distinct_entities": 5,
+      "resolution_share": 1.0
+    },
+    {
       "id": "san93",
       "label": "Sanibel guide crosswalk",
       "place_id": "san",
@@ -1322,6 +2227,38 @@ const census = {
       "matched": 0,
       "distinct_entities": 0,
       "resolution_share": null
+    },
+    {
+      "id": "wire88",
+      "label": "Wire services",
+      "place_id": "fl",
+      "snapshot": "1988",
+      "medium": "wire",
+      "unit": "service",
+      "design": "roster",
+      "expected": 2,
+      "scope": "Two services listed separately. No client relationships inferred.",
+      "source_id": "press88",
+      "listed": 2,
+      "matched": 2,
+      "distinct_entities": 2,
+      "resolution_share": 1.0
+    },
+    {
+      "id": "wire89",
+      "label": "Wire services",
+      "place_id": "fl",
+      "snapshot": "1989",
+      "medium": "wire",
+      "unit": "service",
+      "design": "roster",
+      "expected": 2,
+      "scope": "Two services listed separately. No client relationships inferred.",
+      "source_id": "press89",
+      "listed": 2,
+      "matched": 2,
+      "distinct_entities": 2,
+      "resolution_share": 1.0
     }
   ],
   "census_member": [
@@ -1543,6 +2480,202 @@ const census = {
       "source_id": "aug"
     },
     {
+      "frame_id": "newspaper88",
+      "entry_key": "Boca Raton News",
+      "entity_id": "bocanews",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "newspaper88",
+      "entry_key": "Evening Times",
+      "entity_id": null,
+      "resolution": "disputed",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "newspaper88",
+      "entry_key": "Fort Lauderdale News",
+      "entity_id": "ftnews",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "newspaper88",
+      "entry_key": "Hollywood Sun-Tattler",
+      "entity_id": "tattler",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "newspaper88",
+      "entry_key": "Miami Herald",
+      "entity_id": "herald",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "newspaper88",
+      "entry_key": "Miami News",
+      "entity_id": "mianews",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "newspaper88",
+      "entry_key": "Palm Beach Post",
+      "entity_id": "postpb",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "newspaper88",
+      "entry_key": "Sun-Sentinel",
+      "entity_id": "sentinel",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "newspaper89",
+      "entry_key": "Boca Raton News",
+      "entity_id": "bocanews",
+      "resolution": "matched",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "newspaper89",
+      "entry_key": "Evening Times",
+      "entity_id": null,
+      "resolution": "disputed",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "newspaper89",
+      "entry_key": "Fort Lauderdale News",
+      "entity_id": "ftnews",
+      "resolution": "matched",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "newspaper89",
+      "entry_key": "Fort Myers News Press",
+      "entity_id": "ftpress",
+      "resolution": "matched",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "newspaper89",
+      "entry_key": "Miami Herald",
+      "entity_id": "herald",
+      "resolution": "matched",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "newspaper89",
+      "entry_key": "Palm Beach Post",
+      "entity_id": "postpb",
+      "resolution": "matched",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "newspaper89",
+      "entry_key": "Sun-Sentinel",
+      "entity_id": "sentinel",
+      "resolution": "matched",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "newspaper89",
+      "entry_key": "The Sun-Tattler",
+      "entity_id": "tattler",
+      "resolution": "matched",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "other88",
+      "entry_key": "Dolphin Digest",
+      "entity_id": "digest",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "other89",
+      "entry_key": "Dolphin Digest",
+      "entity_id": "digest",
+      "resolution": "matched",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "radio88",
+      "entry_key": "WINZ",
+      "entity_id": "winz",
+      "resolution": "matched",
+      "source_id": "radio88"
+    },
+    {
+      "frame_id": "radio88",
+      "entry_key": "WIOD",
+      "entity_id": "wiod",
+      "resolution": "matched",
+      "source_id": "radio88"
+    },
+    {
+      "frame_id": "radio88",
+      "entry_key": "WNWS",
+      "entity_id": "wnws",
+      "resolution": "matched",
+      "source_id": "radio88"
+    },
+    {
+      "frame_id": "radio88",
+      "entry_key": "WQAM",
+      "entity_id": "wqam",
+      "resolution": "matched",
+      "source_id": "radio88"
+    },
+    {
+      "frame_id": "radio88",
+      "entry_key": "WQBA",
+      "entity_id": "wqba",
+      "resolution": "matched",
+      "source_id": "radio88"
+    },
+    {
+      "frame_id": "radio89",
+      "entry_key": "WINZ",
+      "entity_id": "winz",
+      "resolution": "matched",
+      "source_id": "radio89"
+    },
+    {
+      "frame_id": "radio89",
+      "entry_key": "WIOD",
+      "entity_id": "wiod",
+      "resolution": "matched",
+      "source_id": "radio89"
+    },
+    {
+      "frame_id": "radio89",
+      "entry_key": "WNWS",
+      "entity_id": "wnws",
+      "resolution": "matched",
+      "source_id": "radio89"
+    },
+    {
+      "frame_id": "radio89",
+      "entry_key": "WQAM",
+      "entity_id": "wqam",
+      "resolution": "matched",
+      "source_id": "radio89"
+    },
+    {
+      "frame_id": "radio89",
+      "entry_key": "WQBA",
+      "entity_id": "wqba",
+      "resolution": "matched",
+      "source_id": "radio89"
+    },
+    {
       "frame_id": "san93",
       "entry_key": "2 NBC",
       "entity_id": null,
@@ -1569,6 +2702,376 @@ const census = {
       "entity_id": null,
       "resolution": "unresolved",
       "source_id": "guide"
+    },
+    {
+      "frame_id": "wire88",
+      "entry_key": "Associated Press",
+      "entity_id": "ap",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "wire88",
+      "entry_key": "United Press International",
+      "entity_id": "upi",
+      "resolution": "matched",
+      "source_id": "press88"
+    },
+    {
+      "frame_id": "wire89",
+      "entry_key": "Associated Press",
+      "entity_id": "ap",
+      "resolution": "matched",
+      "source_id": "press89"
+    },
+    {
+      "frame_id": "wire89",
+      "entry_key": "United Press International",
+      "entity_id": "upi",
+      "resolution": "matched",
+      "source_id": "press89"
+    }
+  ],
+  "directory_section": [
+    {
+      "source_id": "press88",
+      "heading": "News Organizations",
+      "row_count": 9
+    },
+    {
+      "source_id": "press89",
+      "heading": "News Organizations",
+      "row_count": 9
+    },
+    {
+      "source_id": "radio88",
+      "heading": "Flagship Radio Stations + Radio Stations",
+      "row_count": 5
+    },
+    {
+      "source_id": "radio89",
+      "heading": "Flagship Radio Stations + Radio Stations",
+      "row_count": 5
+    }
+  ],
+  "directory_item": [
+    {
+      "source_id": "press88",
+      "row_no": 1,
+      "position": 1,
+      "frame_id": "newspaper88",
+      "entry_key": "Miami Herald",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 2,
+      "position": 1,
+      "frame_id": "newspaper88",
+      "entry_key": "Miami News",
+      "descriptor": "PM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 3,
+      "position": 1,
+      "frame_id": "newspaper88",
+      "entry_key": "Fort Lauderdale News",
+      "descriptor": "PM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 3,
+      "position": 2,
+      "frame_id": "newspaper88",
+      "entry_key": "Sun-Sentinel",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 4,
+      "position": 1,
+      "frame_id": "newspaper88",
+      "entry_key": "Palm Beach Post",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 4,
+      "position": 2,
+      "frame_id": "newspaper88",
+      "entry_key": "Evening Times",
+      "descriptor": "PM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 5,
+      "position": 1,
+      "frame_id": "newspaper88",
+      "entry_key": "Hollywood Sun-Tattler",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 6,
+      "position": 1,
+      "frame_id": "wire88",
+      "entry_key": "Associated Press",
+      "descriptor": null,
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 7,
+      "position": 1,
+      "frame_id": "wire88",
+      "entry_key": "United Press International",
+      "descriptor": null,
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 8,
+      "position": 1,
+      "frame_id": "newspaper88",
+      "entry_key": "Boca Raton News",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press88",
+      "row_no": 9,
+      "position": 1,
+      "frame_id": "other88",
+      "entry_key": "Dolphin Digest",
+      "descriptor": "Weekly",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 1,
+      "position": 1,
+      "frame_id": "newspaper89",
+      "entry_key": "Miami Herald",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 2,
+      "position": 1,
+      "frame_id": "newspaper89",
+      "entry_key": "Fort Lauderdale News",
+      "descriptor": "PM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 2,
+      "position": 2,
+      "frame_id": "newspaper89",
+      "entry_key": "Sun-Sentinel",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 3,
+      "position": 1,
+      "frame_id": "newspaper89",
+      "entry_key": "Palm Beach Post",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 3,
+      "position": 2,
+      "frame_id": "newspaper89",
+      "entry_key": "Evening Times",
+      "descriptor": "PM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 4,
+      "position": 1,
+      "frame_id": "newspaper89",
+      "entry_key": "Fort Myers News Press",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 5,
+      "position": 1,
+      "frame_id": "newspaper89",
+      "entry_key": "The Sun-Tattler",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 6,
+      "position": 1,
+      "frame_id": "wire89",
+      "entry_key": "Associated Press",
+      "descriptor": null,
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 7,
+      "position": 1,
+      "frame_id": "wire89",
+      "entry_key": "United Press International",
+      "descriptor": null,
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 8,
+      "position": 1,
+      "frame_id": "newspaper89",
+      "entry_key": "Boca Raton News",
+      "descriptor": "AM",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "press89",
+      "row_no": 9,
+      "position": 1,
+      "frame_id": "other89",
+      "entry_key": "Dolphin Digest",
+      "descriptor": "Weekly",
+      "frequency_khz": null
+    },
+    {
+      "source_id": "radio88",
+      "row_no": 1,
+      "position": 1,
+      "frame_id": "radio88",
+      "entry_key": "WIOD",
+      "descriptor": "Flagship",
+      "frequency_khz": 610
+    },
+    {
+      "source_id": "radio88",
+      "row_no": 2,
+      "position": 1,
+      "frame_id": "radio88",
+      "entry_key": "WQBA",
+      "descriptor": "Flagship, Spanish",
+      "frequency_khz": 1140
+    },
+    {
+      "source_id": "radio88",
+      "row_no": 3,
+      "position": 1,
+      "frame_id": "radio88",
+      "entry_key": "WQAM",
+      "descriptor": "Radio Stations",
+      "frequency_khz": 560
+    },
+    {
+      "source_id": "radio88",
+      "row_no": 4,
+      "position": 1,
+      "frame_id": "radio88",
+      "entry_key": "WNWS",
+      "descriptor": "Radio Stations",
+      "frequency_khz": 790
+    },
+    {
+      "source_id": "radio88",
+      "row_no": 5,
+      "position": 1,
+      "frame_id": "radio88",
+      "entry_key": "WINZ",
+      "descriptor": "Radio Stations",
+      "frequency_khz": 940
+    },
+    {
+      "source_id": "radio89",
+      "row_no": 1,
+      "position": 1,
+      "frame_id": "radio89",
+      "entry_key": "WIOD",
+      "descriptor": "Flagship",
+      "frequency_khz": 610
+    },
+    {
+      "source_id": "radio89",
+      "row_no": 2,
+      "position": 1,
+      "frame_id": "radio89",
+      "entry_key": "WQBA",
+      "descriptor": "Flagship, Spanish",
+      "frequency_khz": 1140
+    },
+    {
+      "source_id": "radio89",
+      "row_no": 3,
+      "position": 1,
+      "frame_id": "radio89",
+      "entry_key": "WQAM",
+      "descriptor": "Radio Stations",
+      "frequency_khz": 560
+    },
+    {
+      "source_id": "radio89",
+      "row_no": 4,
+      "position": 1,
+      "frame_id": "radio89",
+      "entry_key": "WNWS",
+      "descriptor": "Radio Stations",
+      "frequency_khz": 790
+    },
+    {
+      "source_id": "radio89",
+      "row_no": 5,
+      "position": 1,
+      "frame_id": "radio89",
+      "entry_key": "WINZ",
+      "descriptor": "Radio Stations",
+      "frequency_khz": 940
+    }
+  ],
+  "directory_dispute": [
+    {
+      "frame_id": "newspaper88",
+      "entry_key": "Evening Times",
+      "candidate_id": "timespb",
+      "source_id": "times-end",
+      "reason": "This title ceased publication in 1987. The guide may refer to an edition of the Post or repeat an outdated name."
+    },
+    {
+      "frame_id": "newspaper89",
+      "entry_key": "Evening Times",
+      "candidate_id": "timespb",
+      "source_id": "times-end",
+      "reason": "This title ceased publication in 1987. The guide may refer to an edition of the Post or repeat an outdated name."
+    }
+  ],
+  "outlet_event": [
+    {
+      "outlet_id": "mianews",
+      "event_date": "1988-12-31",
+      "event": "ceased publication",
+      "source_id": "news-end"
+    },
+    {
+      "outlet_id": "timespb",
+      "event_date": "1987-09-25",
+      "event": "ceased publication",
+      "source_id": "times-end"
     }
   ],
   "census_audit": [
@@ -1751,6 +3254,198 @@ const census = {
       "unknown": 3
     },
     {
+      "frame_id": "newspaper88",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 8
+    },
+    {
+      "frame_id": "newspaper88",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 8
+    },
+    {
+      "frame_id": "newspaper88",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 8
+    },
+    {
+      "frame_id": "newspaper88",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 8
+    },
+    {
+      "frame_id": "newspaper89",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 8
+    },
+    {
+      "frame_id": "newspaper89",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 8
+    },
+    {
+      "frame_id": "newspaper89",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 8
+    },
+    {
+      "frame_id": "newspaper89",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 8
+    },
+    {
+      "frame_id": "other88",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "other88",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "other88",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "other88",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "other89",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "other89",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "other89",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "other89",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "radio88",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "radio88",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "radio88",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "radio88",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "radio89",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "radio89",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "radio89",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "radio89",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
       "frame_id": "san93",
       "stage": "access",
       "complete": 0,
@@ -1781,6 +3476,70 @@ const census = {
       "partial": 0,
       "negative": 0,
       "unknown": 4
+    },
+    {
+      "frame_id": "wire88",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    {
+      "frame_id": "wire88",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    {
+      "frame_id": "wire88",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    {
+      "frame_id": "wire88",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    {
+      "frame_id": "wire89",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    {
+      "frame_id": "wire89",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    {
+      "frame_id": "wire89",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    {
+      "frame_id": "wire89",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 2
     }
   ],
   "station_listing": [

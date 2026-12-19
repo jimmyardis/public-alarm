@@ -83,3 +83,31 @@ class CensusTest(unittest.TestCase):
             SELECT comparison_entry FROM station_crosswalk
             WHERE id='team-1988-1989' AND result='comparison only'
         """).fetchall(), [('WPBF-TV',)])
+
+    def test_directory_counting_units(self):
+        for year in ('88','89'):
+            self.assertEqual(self.db.execute('''
+                SELECT count(DISTINCT row_no),count(*),count(entity_id) FROM directory_item i
+                JOIN census_member m USING(frame_id,entry_key) WHERE i.source_id=?
+            ''', ('press'+year,)).fetchone(), (9,11,10))
+            self.assertEqual(self.db.execute('''
+                SELECT count(*),sum(frequency_khz=1140 AND descriptor LIKE '%Spanish%')
+                FROM directory_item WHERE source_id=?
+            ''', ('radio'+year,)).fetchone(), (5,1))
+        self.db.execute("DELETE FROM directory_item WHERE entry_key='Sun-Sentinel'")
+        with self.assertRaisesRegex(ValueError, 'inconsistent directory'):
+            census.validate(self.db)
+
+    def test_stale_label_never_creates_an_outlet(self):
+        self.assertEqual(self.db.execute('''
+            SELECT count(*) FROM media_presence WHERE outlet_id='timespb' AND last_year>=1988
+        ''').fetchone()[0], 0)
+        self.db.execute('''UPDATE census_member SET resolution='matched',entity_id='timespb'
+                           WHERE entry_key='Evening Times' ''')
+        with self.assertRaisesRegex(ValueError, 'matched after closure'):
+            census.validate(self.db)
+
+    def test_ancestor_match_cannot_flow_downward(self):
+        self.db.execute("UPDATE census_frame SET place_id='ftl' WHERE id='newspaper88'")
+        with self.assertRaisesRegex(ValueError, 'no dated identity'):
+            census.validate(self.db)

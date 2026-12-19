@@ -2,7 +2,7 @@
 
 The census is the first priority. Read research/census.md before bulk collection. Run python -m unittest discover -s tests, python -m pipelines.build_database and python -m pipelines.export_site. Open census.html. The source and schema are data/census.sql and ontology/census.sql. Use python -m pipelines.census for portable JSON.
 
-Next reconcile a bounded 1988 station roster with independent contemporary listings, verify the Miami switch after January 1, and resolve Sanibel labels using cable-system evidence. Establish outlet-to-content links and audit identity errors before expanding collection. Campaign rhetoric remains deferred.
+The Miami commercial comparison and two post-switch affiliations are verified within their stated scope. Next check radio and print identities against independent sources and resolve Sanibel labels using cable-system evidence. Establish outlet-to-content links and audit identity errors before expanding collection. Campaign rhetoric remains deferred.
 
 ## Earlier research phase
 
@@ -35,3 +35,5 @@ The original directive and evaluation rubric are in the sibling codex-public-ala
 December 19 census checkpoint. The first bounded 1988 reconciliation is in data/miami_1988.sql. Run python -m pipelines.census to inspect station_crosswalk. Validate station identities against dated local records, test the two Palm Beach contacts against their own market, and verify the post-switch affiliations. Retain the frozen original lists.
 
 Florida update. Inspect data/florida_1989.sql and SELECT * FROM reported_slots. Verify WSVN Fox carriage using dated program listings. Independently check Palm Beach rank 54 from the 1988 Factbook before enumerating its roster. The local Dolphins guide scans are cached under runs/team88.pdf and runs/team89.pdf and excluded from Git.
+
+The two Florida press and radio snapshots are in data/florida_contacts.sql. Join directory_item to census_member on (frame_id, entry_key), group by source_id and row_no to reconstruct contacts, and read directory_dispute before using matched counts. Check WQBA and other frequencies independently. Preserve repeated stale labels.

@@ -60,6 +60,16 @@ function render() {
       add(body, 'strong', readable(p.role) + ' ' + places.get(p.place_id).name + ' · ' + p.status);
       cite(body, p.source_id);
     }
+    for (const event of census.outlet_event.filter(e => e.outlet_id === entity.id &&
+        Number(e.event_date.slice(0,4)) === year)) {
+      add(body, 'strong', event.event_date + ' / ' + event.event);
+      cite(body, event.source_id);
+    }
+    for (const member of census.census_member.filter(m => m.entity_id === entity.id &&
+        sources.get(m.source_id).published === String(year))) {
+      const listing = census.directory_item.find(i => i.frame_id === member.frame_id && i.entry_key === member.entry_key);
+      if (listing?.frequency_khz) add(body, 'div', listing.frequency_khz + ' kHz AM / ' + listing.descriptor);
+    }
     const relations = census.media_link.filter(r => r.subject_id === entity.id && visible(r));
     for (const relation of relations) {
       const target = entities.get(relation.object_id);
@@ -76,7 +86,7 @@ function render() {
       }
     }
     for (const slot of reportedSlots.filter(s => s.outlet_id === entity.id && Number(s.period.slice(0, 4)) === year)) {
-      const link = add(body, 'a', slot.program_name + ' � ' + slot.period + ' � ' + slot.local_start + ' local');
+      const link = add(body, 'a', slot.program_name + ' · ' + slot.period + ' · ' + slot.local_start + ' local');
       link.href = 'broadcasts.html#carriage';
     }
     const details = add(body, 'details');
@@ -121,7 +131,19 @@ function showFrame(frame) {
   const list = add(details, 'ul');
   for (const member of census.census_member.filter(m => m.frame_id === frame.id)) {
     const item = add(list, 'li', member.entry_key + ' → ' + (entities.get(member.entity_id)?.label || member.resolution));
+    const matches = row => row.frame_id === frame.id && row.entry_key === member.entry_key;
+    const listing = census.directory_item.find(matches);
+    if (listing) {
+      const section = census.directory_section.find(s => s.source_id === listing.source_id);
+      const labels = [section.heading, 'row ' + listing.row_no + ' of ' + section.row_count,
+        'name ' + listing.position, listing.descriptor, listing.frequency_khz && listing.frequency_khz + ' kHz AM'];
+      add(item, 'small', labels.filter(Boolean).join(' / '));
+    }
     cite(item, member.source_id);
+    for (const dispute of census.directory_dispute.filter(matches)) {
+      add(item, 'strong', dispute.reason);
+      cite(item, dispute.source_id);
+    }
     for (const audit of census.census_audit.filter(a => a.frame_id === frame.id && a.entry_key === member.entry_key)) {
       add(item, 'small', audit.stage + ' · ' + audit.finding + ' · ' + audit.note);
       cite(item, audit.source_id);

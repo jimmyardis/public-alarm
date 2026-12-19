@@ -122,6 +122,14 @@ LEFT JOIN census_audit a ON a.frame_id=f.id AND a.stage=stages.stage
 WHERE f.design IN ('roster','purposive')
 GROUP BY f.id, stages.stage;
 
+CREATE VIEW place_ancestors AS
+WITH RECURSIVE lineage(place_id, ancestor) AS (
+    SELECT id,id FROM census_place
+    UNION
+    SELECT l.place_id,p.parent_id FROM lineage l JOIN census_place p ON p.id=l.ancestor
+    WHERE p.parent_id IS NOT NULL
+) SELECT * FROM lineage;
+
 CREATE VIEW census_violations AS
 SELECT id AS record_id,'invalid roster size' AS problem FROM census_coverage
 WHERE listed > expected OR (design='aggregate' AND listed<>0)
@@ -145,7 +153,8 @@ SELECT m.frame_id,'no dated identity in this place' FROM census_member m
 JOIN census_frame f ON f.id=m.frame_id
 WHERE m.resolution='matched' AND f.unit IN ('title','outlet') AND NOT EXISTS (
     SELECT 1 FROM media_presence p WHERE p.outlet_id=m.entity_id
-    AND p.place_id=f.place_id AND p.status='documented'
+    AND p.place_id IN (SELECT place_id FROM place_ancestors WHERE ancestor=f.place_id)
+    AND p.status='documented'
     AND CAST(substr(f.snapshot,1,4) AS INTEGER) BETWEEN p.first_year AND p.last_year
 );
 
@@ -191,3 +200,68 @@ SELECT *, CASE WHEN primary_entry IS NULL THEN 'comparison only'
                WHEN primary_id<>comparison_id THEN 'identity conflict'
                ELSE 'agreement' END AS result
 FROM pairs;
+
+-- Multiple names can share a printed contact. Keep page order independent of identity.
+CREATE TABLE directory_section (
+    source_id TEXT PRIMARY KEY NOT NULL REFERENCES census_source(id),
+    heading TEXT NOT NULL,
+    row_count INTEGER NOT NULL CHECK(row_count>0)
+);
+CREATE TABLE directory_item (
+    source_id TEXT NOT NULL REFERENCES directory_section(source_id),
+    row_no INTEGER NOT NULL CHECK(row_no>0),
+    position INTEGER NOT NULL CHECK(position>0),
+    frame_id TEXT NOT NULL,
+    entry_key TEXT NOT NULL,
+    descriptor TEXT,
+    frequency_khz INTEGER CHECK(frequency_khz>0),
+    PRIMARY KEY(source_id,row_no,position),
+    UNIQUE(frame_id,entry_key),
+    FOREIGN KEY(frame_id,entry_key) REFERENCES census_member(frame_id,entry_key)
+);
+CREATE TABLE outlet_event (
+    outlet_id TEXT NOT NULL REFERENCES media_entity(id),
+    event_date TEXT NOT NULL CHECK(date(event_date) IS event_date),
+    event TEXT NOT NULL CHECK(event IN ('ceased publication','first issue','last issue','launched')),
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    PRIMARY KEY(outlet_id,event_date,event,source_id)
+);
+CREATE TABLE directory_dispute (
+    frame_id TEXT NOT NULL,
+    entry_key TEXT NOT NULL,
+    candidate_id TEXT NOT NULL REFERENCES media_entity(id),
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    reason TEXT NOT NULL CHECK(length(trim(reason))>0),
+    PRIMARY KEY(frame_id,entry_key,candidate_id),
+    FOREIGN KEY(frame_id,entry_key) REFERENCES directory_item(frame_id,entry_key)
+);
+CREATE VIEW directory_violations AS
+SELECT m.frame_id AS id,'dispute status mismatch' AS problem FROM directory_item i
+JOIN census_member m USING(frame_id,entry_key)
+WHERE (m.resolution='disputed')<>EXISTS(
+    SELECT 1 FROM directory_dispute d WHERE d.frame_id=m.frame_id AND d.entry_key=m.entry_key)
+UNION ALL
+SELECT m.frame_id,'matched after closure' FROM census_member m
+JOIN census_frame f ON f.id=m.frame_id JOIN outlet_event e ON e.outlet_id=m.entity_id
+WHERE e.event='ceased publication' AND e.event_date<f.snapshot
+UNION ALL
+SELECT s.source_id AS id,'incomplete directory' AS problem FROM directory_section s
+LEFT JOIN directory_item i USING(source_id)
+GROUP BY s.source_id HAVING count(DISTINCT row_no)<>s.row_count OR max(row_no)>s.row_count
+UNION ALL
+SELECT source_id,'missing name in row' FROM directory_item GROUP BY source_id,row_no
+HAVING max(position)<>count(*)
+UNION ALL
+SELECT m.frame_id,'inconsistent directory item' FROM census_member m
+JOIN census_frame f ON f.id=m.frame_id JOIN directory_section s ON s.source_id=f.source_id
+LEFT JOIN directory_item i USING(frame_id,entry_key)
+LEFT JOIN media_entity e ON e.id=m.entity_id
+WHERE i.source_id IS NOT f.source_id OR m.source_id<>f.source_id
+   OR (f.medium='radio')<>(i.frequency_khz IS NOT NULL)
+   OR (f.medium='wire' AND m.resolution='matched' AND e.kind<>'wire')
+UNION ALL
+SELECT f.id,'missing directory member' FROM census_coverage f JOIN directory_section s USING(source_id)
+WHERE f.expected IS NOT f.listed
+UNION ALL
+SELECT i.frame_id,'wrong directory source' FROM directory_item i
+JOIN census_frame f ON f.id=i.frame_id WHERE i.source_id<>f.source_id;
