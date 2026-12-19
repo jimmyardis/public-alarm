@@ -12,3 +12,5 @@ NewsHour pilot. Two of five target dates have archived transcripts with partial 
 December 18. The missing-children case adds candidate apa-0079 and 13 NISMART-2 estimates. The live CSV now has 79 candidates. The study uses 1999 as a reference year for multiple collection periods. The archived SQLite snapshot still has 78.
 
 Youth crime. Added 30 years of national homicide offender counts and rates for ages 14 to 17, two Fox projections and a separate DiIulio arrest comparison. See youth-crime.html and forecast_review.
+
+December 18 evening. The database contains 79 candidates, 19 programs, three documented broadcasts, seven schedule entries, 13 survey benchmarks and 60 annual estimates. The newspaper audit covers January and October 1918. The October keyword results have not been classified by subject. No complete newspaper attention series is available.

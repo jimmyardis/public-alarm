@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=0",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "0a8a289cbfc24160cd060145c8397aea20428a98291b9d38e396c907275bc185",
+    "retrieved_at": "2026-12-19T02:19:08.742259+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=100",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "8df866af85091d497c13ced32be66c0a6f3af26d483bfe4ba3b9ab98bd423ae1",
+    "retrieved_at": "2026-12-19T02:20:10.564128+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=200",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "36ddd72715825575f399d1cb0eef6884ae949bb06b2c00dfeb0817ad65d8c24f",
+    "retrieved_at": "2026-12-19T02:20:12.691372+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=300",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "08ae9b5239f00718c2126be10aeb124c71b99bf7502a7cd4f95b8d44eea5e86d",
+    "retrieved_at": "2026-12-19T02:20:14.738032+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=400",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "c87fcc8ad4b22f18acc56d53bab32f28fb561686abd4209ac90fcae4b3a5045a",
+    "retrieved_at": "2026-12-19T02:20:17.042607+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=500",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "1f73c3bd96c085caa861514daeb2f088e6167563eff8fe049a030efe3569e195",
+    "retrieved_at": "2026-12-19T02:20:19.782781+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=600",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "15a67180d0e9843a943705cb1ef0da3870c31f78436d218ec39c73f51ec6d573",
+    "retrieved_at": "2026-12-19T02:20:21.857823+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=700",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "80f3ed14040318d452e265cdb0b106db0f68327c63a843cb395a2e7b9455b977",
+    "retrieved_at": "2026-12-19T02:20:24.153213+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=800",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "1c62d52facb4209601f2cce35a79be032ae11f047135f2f2a3cf4ee96c670321",
+    "retrieved_at": "2026-12-19T02:20:26.140051+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=900",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "c65fcc7614f25b62d94b11eb8e71b3c6ecd340494b7e53cc9b30d19fcd86b5ea",
+    "retrieved_at": "2026-12-19T02:20:51.733186+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1000",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "9956885c38958401c87963cf9725b70779e795d00ec1d0146d68e2a20d751c1a",
+    "retrieved_at": "2026-12-19T02:20:53.758341+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1100",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "c0a5bc7e2041c01d9784e225f4f3b4fd7beab86edd6c5eeec2e9b84b5fd07809",
+    "retrieved_at": "2026-12-19T02:20:55.914989+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1200",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "c83a8c46d1d567b97acf797f3e2e0c376c52c9e8c7a6973e6a7ed2e17790aebd",
+    "retrieved_at": "2026-12-19T02:20:58.162562+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1300",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "d3a93402cad73abf371cf41b7f11d4da6d1d864e9d2161fd5d9e385958088796",
+    "retrieved_at": "2026-12-19T02:21:03.038225+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1400",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "3116c8801917d48fa6a4cdffe9dee74dd9ec4d5622091507850584666ded119d",
+    "retrieved_at": "2026-12-19T02:21:05.067359+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1500",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "1d8e165278604fdcb0e64b11d3658541c929d9ab8c9d0e80b892b9cc96c11c0b",
+    "retrieved_at": "2026-12-19T02:21:07.127815+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1600",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "d795ed91bde21b8f33b47dfe39beca04e9f9d8b74e232b89486de9b585031e99",
+    "retrieved_at": "2026-12-19T02:21:09.409696+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1700",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "ef5af32a893c37e37b3afc8660eb2f7ce0f2d13554c7850d845ec9ae230821f1",
+    "retrieved_at": "2026-12-19T02:21:11.387111+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1800",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "cb3b40eada48d8ead37b0b1b5b1e39d93ecf0a7f2db377e52d1a97e2d286f8f9",
+    "retrieved_at": "2026-12-19T02:21:13.468210+00:00"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/filter?dataset=biglam%2FAmericanStories-parquet&config=1918&split=train&where=%22date%22%3E%3D%271918-10-01%27+AND+%22date%22%3C%3D%271918-10-31%27+AND+%22newspaper_name%22%3D%27Evening+star.%27&length=100&offset=1900",
+    "revision": "e95a0b159d20b676a23de60474184d268186ce28",
+    "sha256": "e2a20547bf9717366de5ea4e4e808a070a87e881fa9d6d3658365a425adf8c76",
+    "retrieved_at": "2026-12-19T02:21:15.478424+00:00"
+  }
+]
