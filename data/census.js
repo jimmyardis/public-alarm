@@ -52,6 +52,26 @@ const census = {
       "rights": "Metadata and links only"
     },
     {
+      "id": "belle-change",
+      "title": "Pulse, August 11, 1989",
+      "url": "https://www.worldradiohistory.com/Archive-Radio-Ink/1989/Pulse-1989-08-11.pdf#page=27",
+      "published": "1989-08-11",
+      "retrieved": "2026-12-19",
+      "locator": "Call Letter Changes, Belle Glade FM and correction concerning 900 AM. Report date only.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "belle89",
+      "title": "Directory of Religious Broadcasting, 1989",
+      "url": "https://www.worldradiohistory.com/Archive-All-BC/NRB-Religious-Broadcasting/80s/Directory-of-Religious-Broadcasting-1989.pdf#page=32",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Florida, WSWN 900 AM, Belle Glade.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "dolphins88",
       "title": "Miami Dolphins Media Guide, 1988",
       "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1988-miami-dolphins-media-guide.pdf#page=158",
@@ -102,6 +122,36 @@ const census = {
       "rights": "Metadata and links only"
     },
     {
+      "id": "fl-yb88",
+      "title": "Broadcasting/Cablecasting Yearbook 1988",
+      "url": "https://www.worldradiohistory.com/Archive-BC-YB/1988/B-Radio-1988-YB.pdf#page=60",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "B-60, La Belle WVHG, Live Oak WQHL and Macclenny WJXR.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "fm88",
+      "title": "FM Atlas, 11th edition",
+      "url": "https://www.worldradiohistory.com/Archive-FM-Atlas/FM-Atlas-11-1988.pdf#page=33",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "Florida map. Belle Glade, La Belle, Live Oak, Macclenny and Venice. Indexed map labels.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "fm89",
+      "title": "FM Atlas, 12th edition",
+      "url": "https://www.worldradiohistory.com/Archive-FM-Atlas/FM-Atlas-12-1989.pdf#page=33",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Florida map. Belle Glade, La Belle, Live Oak and Macclenny. Indexed map labels.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "ftl-cat",
       "title": "Library of Congress, Fort Lauderdale News",
       "url": "https://www.loc.gov/item/sn82005116/",
@@ -119,6 +169,16 @@ const census = {
       "retrieved": "2026-12-18",
       "locator": "Page 9C, morning and afternoon rows for the pilot talk shows",
       "source_type": "listing",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "labelle-change",
+      "title": "Popular Communications, December 1988",
+      "url": "https://www.worldradiohistory.com/Archive-Popular-Communications/80s/Popular-Communications-1988-12.pdf#page=60",
+      "published": "1988-12",
+      "retrieved": "2026-12-19",
+      "locator": "Broadcast Topix, Call Letter Changes, La Belle. Publication month only.",
+      "source_type": "trade",
       "rights": "Metadata and links only"
     },
     {
@@ -270,9 +330,25 @@ const census = {
       "locator": "Printed page 85, Palm Beach County, September 25, 1987.",
       "source_type": "retrospective",
       "rights": "Metadata and links only"
+    },
+    {
+      "id": "venice89",
+      "title": "FM Atlas, 12th edition",
+      "url": "https://www.worldradiohistory.com/Archive-FM-Atlas/FM-Atlas-12-1989.pdf#page=100",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Florida directory, Venice row, WCTQ.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
     }
   ],
   "census_place": [
+    {
+      "id": "belle-glade",
+      "name": "Belle Glade",
+      "scale": "local",
+      "parent_id": "fl"
+    },
     {
       "id": "boca",
       "name": "Boca Raton",
@@ -316,6 +392,24 @@ const census = {
       "parent_id": "fl"
     },
     {
+      "id": "la-belle",
+      "name": "La Belle",
+      "scale": "local",
+      "parent_id": "fl"
+    },
+    {
+      "id": "live-oak",
+      "name": "Live Oak",
+      "scale": "local",
+      "parent_id": "fl"
+    },
+    {
+      "id": "macclenny",
+      "name": "Macclenny",
+      "scale": "local",
+      "parent_id": "fl"
+    },
+    {
       "id": "mia",
       "name": "Miami / Fort Lauderdale",
       "scale": "metro",
@@ -344,6 +438,12 @@ const census = {
       "name": "United States",
       "scale": "national",
       "parent_id": null
+    },
+    {
+      "id": "venice-fl",
+      "name": "Venice, Florida",
+      "scale": "local",
+      "parent_id": "fl"
     },
     {
       "id": "wash",
@@ -444,6 +544,13 @@ const census = {
       "source_id": "press88"
     },
     {
+      "id": "la-belle-fm",
+      "label": "La Belle 92.1 FM",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "fm88"
+    },
+    {
       "id": "merged",
       "label": "Washington Star lineage after merger",
       "kind": "outlet",
@@ -535,6 +642,13 @@ const census = {
       "source_id": "am88"
     },
     {
+      "id": "wctq",
+      "label": "WCTQ",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "fm88"
+    },
+    {
       "id": "wdzl",
       "label": "WDZL",
       "kind": "outlet",
@@ -568,6 +682,13 @@ const census = {
       "kind": "outlet",
       "medium": "radio",
       "source_id": "radio88"
+    },
+    {
+      "id": "wjxr",
+      "label": "WJXR",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "fm88"
     },
     {
       "id": "wkat",
@@ -647,6 +768,13 @@ const census = {
       "source_id": "radio88"
     },
     {
+      "id": "wqhl-fm",
+      "label": "WQHL FM",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "fm88"
+    },
+    {
       "id": "wrbd",
       "label": "WRBD",
       "kind": "outlet",
@@ -680,6 +808,20 @@ const census = {
       "kind": "outlet",
       "medium": "television",
       "source_id": "aug"
+    },
+    {
+      "id": "wswn-am",
+      "label": "WSWN AM",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "belle89"
+    },
+    {
+      "id": "wswn-fm",
+      "label": "Belle Glade 93.5 FM",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "fm88"
     },
     {
       "id": "wtvj",
@@ -993,6 +1135,24 @@ const census = {
       "source_id": "press89"
     },
     {
+      "id": "belle-am89-wswn-am",
+      "entity_id": "wswn-am",
+      "scheme": "call sign (AM)",
+      "identifier": "WSWN",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "belle89"
+    },
+    {
+      "id": "belle-rename",
+      "entity_id": "wswn-fm",
+      "scheme": "new call reported (FM)",
+      "identifier": "WBGF",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "belle-change"
+    },
+    {
       "id": "bocanews-88",
       "entity_id": "bocanews",
       "scheme": "title",
@@ -1126,6 +1286,96 @@ const census = {
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "fact88"
+    },
+    {
+      "id": "fl-fm88-la-belle-fm",
+      "entity_id": "la-belle-fm",
+      "scheme": "call sign (FM)",
+      "identifier": "WVHG",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88"
+    },
+    {
+      "id": "fl-fm88-wctq",
+      "entity_id": "wctq",
+      "scheme": "call sign (FM)",
+      "identifier": "WCTQ",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88"
+    },
+    {
+      "id": "fl-fm88-wjxr",
+      "entity_id": "wjxr",
+      "scheme": "call sign (FM)",
+      "identifier": "WJXR",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88"
+    },
+    {
+      "id": "fl-fm88-wqhl-fm",
+      "entity_id": "wqhl-fm",
+      "scheme": "call sign (FM)",
+      "identifier": "WQHL",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88"
+    },
+    {
+      "id": "fl-fm88-wswn-fm",
+      "entity_id": "wswn-fm",
+      "scheme": "call sign (FM)",
+      "identifier": "WSWN",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88"
+    },
+    {
+      "id": "fl-fm89-la-belle-fm",
+      "entity_id": "la-belle-fm",
+      "scheme": "call sign (FM)",
+      "identifier": "WKZY",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "fm89"
+    },
+    {
+      "id": "fl-fm89-wctq",
+      "entity_id": "wctq",
+      "scheme": "call sign (FM)",
+      "identifier": "WCTQ",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "venice89"
+    },
+    {
+      "id": "fl-fm89-wjxr",
+      "entity_id": "wjxr",
+      "scheme": "call sign (FM)",
+      "identifier": "WJXR",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "fm89"
+    },
+    {
+      "id": "fl-fm89-wqhl-fm",
+      "entity_id": "wqhl-fm",
+      "scheme": "call sign (FM)",
+      "identifier": "WQHL",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "fm89"
+    },
+    {
+      "id": "fl-fm89-wswn-fm",
+      "entity_id": "wswn-fm",
+      "scheme": "call sign (FM)",
+      "identifier": "WSWN",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "fm89"
     },
     {
       "id": "fl-team88-wcix",
@@ -1333,6 +1583,15 @@ const census = {
       "first_year": 1989,
       "last_year": 1989,
       "source_id": "press89"
+    },
+    {
+      "id": "labelle-rename",
+      "entity_id": "la-belle-fm",
+      "scheme": "new call reported (FM)",
+      "identifier": "WKZY",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "labelle-change"
     },
     {
       "id": "merged-lccn",
@@ -2014,6 +2273,24 @@ const census = {
       "status": "documented"
     },
     {
+      "outlet_id": "la-belle-fm",
+      "place_id": "la-belle",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "la-belle-fm",
+      "place_id": "la-belle",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "fm89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "merged",
       "place_id": "wash",
       "role": "published_in",
@@ -2176,6 +2453,24 @@ const census = {
       "status": "documented"
     },
     {
+      "outlet_id": "wctq",
+      "place_id": "venice-fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wctq",
+      "place_id": "venice-fl",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "venice89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "wdzl",
       "place_id": "mia",
       "role": "listed_in_market",
@@ -2281,6 +2576,33 @@ const census = {
       "first_year": 1989,
       "last_year": 1989,
       "source_id": "am89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wjxr",
+      "place_id": "macclenny",
+      "role": "licensed_to",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fl-yb88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wjxr",
+      "place_id": "macclenny",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wjxr",
+      "place_id": "macclenny",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "fm89",
       "status": "documented"
     },
     {
@@ -2527,6 +2849,24 @@ const census = {
       "status": "documented"
     },
     {
+      "outlet_id": "wqhl-fm",
+      "place_id": "live-oak",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wqhl-fm",
+      "place_id": "live-oak",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "fm89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "wrbd",
       "place_id": "mia",
       "role": "listed_in_market",
@@ -2626,6 +2966,33 @@ const census = {
       "status": "provisional"
     },
     {
+      "outlet_id": "wswn-am",
+      "place_id": "belle-glade",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "belle89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wswn-fm",
+      "place_id": "belle-glade",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fm88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wswn-fm",
+      "place_id": "belle-glade",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "fm89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "wtvj",
       "place_id": "mia",
       "role": "serves",
@@ -2682,6 +3049,22 @@ const census = {
   ],
   "census_coverage": [
     {
+      "id": "belle-am89",
+      "label": "Belle Glade AM check",
+      "place_id": "fl",
+      "snapshot": "1989",
+      "medium": "radio",
+      "unit": "outlet",
+      "design": "purposive",
+      "expected": 1,
+      "scope": "Check the additional AM frequency under WSWN separately from the FM station.",
+      "source_id": "belle89",
+      "listed": 1,
+      "matched": 1,
+      "distinct_entities": 1,
+      "resolution_share": 1.0
+    },
+    {
       "id": "dc72",
       "label": "Washington newspaper merger",
       "place_id": "wash",
@@ -2695,6 +3078,38 @@ const census = {
       "listed": 2,
       "matched": 2,
       "distinct_entities": 2,
+      "resolution_share": 1.0
+    },
+    {
+      "id": "fl-fm88",
+      "label": "Florida FM identity checks",
+      "place_id": "fl",
+      "snapshot": "1988",
+      "medium": "radio",
+      "unit": "outlet",
+      "design": "purposive",
+      "expected": 5,
+      "scope": "Five targeted directory lookups for calls in the network table. Map labels identify listed localities.",
+      "source_id": "fm88",
+      "listed": 5,
+      "matched": 5,
+      "distinct_entities": 5,
+      "resolution_share": 1.0
+    },
+    {
+      "id": "fl-fm89",
+      "label": "Florida FM identity checks",
+      "place_id": "fl",
+      "snapshot": "1989",
+      "medium": "radio",
+      "unit": "outlet",
+      "design": "purposive",
+      "expected": 5,
+      "scope": "Repeat the five locality and frequency lookups. The La Belle call has changed. The Venice entry comes from the directory.",
+      "source_id": "fm89",
+      "listed": 5,
+      "matched": 5,
+      "distinct_entities": 5,
       "resolution_share": 1.0
     },
     {
@@ -2972,6 +3387,13 @@ const census = {
   ],
   "census_member": [
     {
+      "frame_id": "belle-am89",
+      "entry_key": "WSWN",
+      "entity_id": "wswn-am",
+      "resolution": "matched",
+      "source_id": "belle89"
+    },
+    {
       "frame_id": "dc72",
       "entry_key": "sn82016181",
       "entity_id": "daily",
@@ -2984,6 +3406,76 @@ const census = {
       "entity_id": "star",
       "resolution": "matched",
       "source_id": "star"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WCTQ",
+      "entity_id": "wctq",
+      "resolution": "matched",
+      "source_id": "fm88"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WJXR",
+      "entity_id": "wjxr",
+      "resolution": "matched",
+      "source_id": "fm88"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WQHL",
+      "entity_id": "wqhl-fm",
+      "resolution": "matched",
+      "source_id": "fm88"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WSWN",
+      "entity_id": "wswn-fm",
+      "resolution": "matched",
+      "source_id": "fm88"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WVHG",
+      "entity_id": "la-belle-fm",
+      "resolution": "matched",
+      "source_id": "fm88"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WCTQ",
+      "entity_id": "wctq",
+      "resolution": "matched",
+      "source_id": "venice89"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WJXR",
+      "entity_id": "wjxr",
+      "resolution": "matched",
+      "source_id": "fm89"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WKZY",
+      "entity_id": "la-belle-fm",
+      "resolution": "matched",
+      "source_id": "fm89"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WQHL",
+      "entity_id": "wqhl-fm",
+      "resolution": "matched",
+      "source_id": "fm89"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WSWN",
+      "entity_id": "wswn-fm",
+      "resolution": "matched",
+      "source_id": "fm89"
     },
     {
       "frame_id": "fl-team88",
@@ -4294,6 +4786,105 @@ const census = {
       "event_date": "1987-09-25",
       "event": "ceased publication",
       "source_id": "times-end"
+    }
+  ],
+  "radio_reference": [
+    {
+      "frame_id": "belle-am89",
+      "entry_key": "WSWN",
+      "band": "AM",
+      "frequency_khz": 900,
+      "place_id": "belle-glade"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "place_id": "venice-fl"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "place_id": "macclenny"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100,
+      "place_id": "live-oak"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500,
+      "place_id": "belle-glade"
+    },
+    {
+      "frame_id": "fl-fm88",
+      "entry_key": "WVHG",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "place_id": "la-belle"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "place_id": "venice-fl"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "place_id": "macclenny"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WKZY",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "place_id": "la-belle"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100,
+      "place_id": "live-oak"
+    },
+    {
+      "frame_id": "fl-fm89",
+      "entry_key": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500,
+      "place_id": "belle-glade"
+    }
+  ],
+  "distribution_dispute": [
+    {
+      "panel": "net89",
+      "call_sign": "WKZY",
+      "band": "AM",
+      "frequency_khz": 1430,
+      "candidate_id": "la-belle-fm",
+      "source_id": "fm89",
+      "reason": "The atlas lists WKZY at 92.1 FM in La Belle. That evidence cannot substantiate the guide AM listing. A second AM identity is still possible."
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WVHG",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "candidate_id": "la-belle-fm",
+      "source_id": "labelle-change",
+      "reason": "A December 1988 call-change report and the 1989 atlas identify WKZY. The team still lists WVHG for Arcadia. Its separate WKZY 1430 AM listing for La Belle needs verification."
     }
   ],
   "distribution_panel": [
@@ -5803,9 +6394,9 @@ const census = {
       "band": "FM",
       "frequency_khz": 92100,
       "places": 6,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "wctq",
+      "identity_source": "fm88",
+      "rationale": "Venice FM label matches."
     },
     {
       "panel": "net88",
@@ -5893,9 +6484,9 @@ const census = {
       "band": "FM",
       "frequency_khz": 92100,
       "places": 3,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "wjxr",
+      "identity_source": "fm88",
+      "rationale": "Macclenny FM label matches."
     },
     {
       "panel": "net88",
@@ -5953,9 +6544,9 @@ const census = {
       "band": "FM",
       "frequency_khz": 98100,
       "places": 4,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "wqhl-fm",
+      "identity_source": "fm88",
+      "rationale": "Live Oak FM label matches."
     },
     {
       "panel": "net88",
@@ -5983,9 +6574,9 @@ const census = {
       "band": "FM",
       "frequency_khz": 93500,
       "places": 4,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "wswn-fm",
+      "identity_source": "fm88",
+      "rationale": "Belle Glade FM label matches."
     },
     {
       "panel": "net88",
@@ -6023,9 +6614,9 @@ const census = {
       "band": "FM",
       "frequency_khz": 92100,
       "places": 2,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "la-belle-fm",
+      "identity_source": "fm88",
+      "rationale": "La Belle label before the reported call change."
     },
     {
       "panel": "net88",
@@ -6083,9 +6674,9 @@ const census = {
       "band": "FM",
       "frequency_khz": 92100,
       "places": 3,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "wctq",
+      "identity_source": "venice89",
+      "rationale": "Venice matches by call and frequency. Advertised places changed."
     },
     {
       "panel": "net89",
@@ -6163,9 +6754,9 @@ const census = {
       "band": "FM",
       "frequency_khz": 92100,
       "places": 3,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "wjxr",
+      "identity_source": "fm89",
+      "rationale": "Macclenny FM label matches."
     },
     {
       "panel": "net89",
@@ -6253,9 +6844,9 @@ const census = {
       "band": "FM",
       "frequency_khz": 98100,
       "places": 4,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "wqhl-fm",
+      "identity_source": "fm89",
+      "rationale": "Live Oak FM label matches."
     },
     {
       "panel": "net89",
@@ -6283,9 +6874,9 @@ const census = {
       "band": "AM",
       "frequency_khz": 900,
       "places": 2,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "wswn-am",
+      "identity_source": "belle89",
+      "rationale": "Belle Glade AM frequency verified independently of FM."
     },
     {
       "panel": "net89",
@@ -6293,9 +6884,9 @@ const census = {
       "band": "FM",
       "frequency_khz": 93500,
       "places": 2,
-      "entity_id": null,
-      "identity_source": null,
-      "rationale": null
+      "entity_id": "wswn-fm",
+      "identity_source": "fm89",
+      "rationale": "Belle Glade FM label matches within the year. Pulse later reports WBGF."
     },
     {
       "panel": "net89",
@@ -6355,8 +6946,8 @@ const census = {
       "places": 75,
       "calls": 28,
       "dial_labels": 28,
-      "matched_labels": 1,
-      "distinct_outlets": 1
+      "matched_labels": 6,
+      "distinct_outlets": 6
     },
     {
       "panel": "net89",
@@ -6364,11 +6955,20 @@ const census = {
       "places": 75,
       "calls": 29,
       "dial_labels": 30,
-      "matched_labels": 1,
-      "distinct_outlets": 1
+      "matched_labels": 6,
+      "distinct_outlets": 6
     }
   ],
   "distribution_match": [
+    {
+      "panel": "net88",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "frame_id": "fl-fm88",
+      "entry_key": "WCTQ",
+      "rationale": "Venice FM label matches."
+    },
     {
       "panel": "net88",
       "call_sign": "WIOD",
@@ -6379,6 +6979,51 @@ const census = {
       "rationale": "Guide identifies Miami flagship. Miami winter directory independently matches call and frequency."
     },
     {
+      "panel": "net88",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "frame_id": "fl-fm88",
+      "entry_key": "WJXR",
+      "rationale": "Macclenny FM label matches."
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100,
+      "frame_id": "fl-fm88",
+      "entry_key": "WQHL",
+      "rationale": "Live Oak FM label matches."
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500,
+      "frame_id": "fl-fm88",
+      "entry_key": "WSWN",
+      "rationale": "Belle Glade FM label matches."
+    },
+    {
+      "panel": "net88",
+      "call_sign": "WVHG",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "frame_id": "fl-fm88",
+      "entry_key": "WVHG",
+      "rationale": "La Belle label before the reported call change."
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WCTQ",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "frame_id": "fl-fm89",
+      "entry_key": "WCTQ",
+      "rationale": "Venice matches by call and frequency. Advertised places changed."
+    },
+    {
       "panel": "net89",
       "call_sign": "WIOD",
       "band": "AM",
@@ -6386,6 +7031,42 @@ const census = {
       "frame_id": "mia-am89",
       "entry_key": "WIOD",
       "rationale": "Guide identifies Miami flagship. Miami winter directory independently matches call and frequency."
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WJXR",
+      "band": "FM",
+      "frequency_khz": 92100,
+      "frame_id": "fl-fm89",
+      "entry_key": "WJXR",
+      "rationale": "Macclenny FM label matches."
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WQHL",
+      "band": "FM",
+      "frequency_khz": 98100,
+      "frame_id": "fl-fm89",
+      "entry_key": "WQHL",
+      "rationale": "Live Oak FM label matches."
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WSWN",
+      "band": "AM",
+      "frequency_khz": 900,
+      "frame_id": "belle-am89",
+      "entry_key": "WSWN",
+      "rationale": "Belle Glade AM frequency verified independently of FM."
+    },
+    {
+      "panel": "net89",
+      "call_sign": "WSWN",
+      "band": "FM",
+      "frequency_khz": 93500,
+      "frame_id": "fl-fm89",
+      "entry_key": "WSWN",
+      "rationale": "Belle Glade FM label matches within the year. Pulse later reports WBGF."
     }
   ],
   "distribution_changes": [
@@ -6942,6 +7623,38 @@ const census = {
   ],
   "census_stages": [
     {
+      "frame_id": "belle-am89",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "belle-am89",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "belle-am89",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
+      "frame_id": "belle-am89",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    {
       "frame_id": "dc72",
       "stage": "access",
       "complete": 0,
@@ -6972,6 +7685,70 @@ const census = {
       "partial": 1,
       "negative": 0,
       "unknown": 1
+    },
+    {
+      "frame_id": "fl-fm88",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "fl-fm88",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "fl-fm88",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "fl-fm88",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "fl-fm89",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "fl-fm89",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "fl-fm89",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
+    },
+    {
+      "frame_id": "fl-fm89",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 5
     },
     {
       "frame_id": "fl-team88",

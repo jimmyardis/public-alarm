@@ -27,6 +27,31 @@ CREATE TABLE distribution_listing (
     UNIQUE(panel,place_label,call_sign,band,frequency_khz),
     FOREIGN KEY(panel,page) REFERENCES distribution_page(panel,page)
 );
+-- Targeted lookups do not invent row numbers or claim a complete directory.
+CREATE TABLE radio_reference (
+    frame_id TEXT NOT NULL,
+    entry_key TEXT NOT NULL,
+    band TEXT NOT NULL CHECK(band IN ('AM','FM')),
+    frequency_khz INTEGER NOT NULL CHECK(typeof(frequency_khz)='integer' AND frequency_khz>0),
+    place_id TEXT NOT NULL REFERENCES census_place(id),
+    PRIMARY KEY(frame_id,entry_key),
+    FOREIGN KEY(frame_id,entry_key) REFERENCES census_member(frame_id,entry_key)
+);
+CREATE VIEW radio_evidence AS
+SELECT frame_id,entry_key,band,frequency_khz FROM radio_reference
+UNION ALL
+SELECT frame_id,entry_key,'AM',frequency_khz FROM directory_item WHERE frequency_khz IS NOT NULL;
+
+CREATE TABLE distribution_dispute (
+    panel TEXT NOT NULL REFERENCES distribution_panel(id),
+    call_sign TEXT NOT NULL,
+    band TEXT NOT NULL CHECK(band IN ('AM','FM')),
+    frequency_khz INTEGER NOT NULL,
+    candidate_id TEXT REFERENCES media_entity(id),
+    source_id TEXT NOT NULL REFERENCES census_source(id),
+    reason TEXT NOT NULL CHECK(length(trim(reason))>0),
+    PRIMARY KEY(panel,call_sign,band,frequency_khz)
+);
 CREATE TABLE distribution_match (
     panel TEXT NOT NULL REFERENCES distribution_panel(id),
     call_sign TEXT NOT NULL,
@@ -53,6 +78,20 @@ SELECT d.panel,count(*) AS listings,count(DISTINCT place_label) AS places,
        count(DISTINCT call_sign) AS calls,s.dial_labels,s.matched_labels,s.distinct_outlets
 FROM distribution_listing d JOIN signals s USING(panel) GROUP BY d.panel;
 CREATE VIEW distribution_violations AS
+SELECT r.frame_id AS id,'invalid radio reference' AS problem FROM radio_reference r
+JOIN census_member m USING(frame_id,entry_key) JOIN census_frame f ON f.id=r.frame_id
+WHERE f.medium<>'radio' OR m.resolution<>'matched'
+   OR (r.band='FM' AND r.frequency_khz<10000)
+   OR (r.band='AM' AND r.frequency_khz>=10000)
+   OR EXISTS (SELECT 1 FROM directory_item i WHERE i.frame_id=r.frame_id AND i.entry_key=r.entry_key)
+   OR NOT EXISTS (SELECT 1 FROM media_presence p
+        WHERE p.outlet_id=m.entity_id AND p.place_id=r.place_id AND p.source_id=m.source_id
+        AND p.status='documented' AND CAST(substr(f.snapshot,1,4) AS INTEGER) BETWEEN p.first_year AND p.last_year)
+UNION ALL
+SELECT x.panel,'invalid distribution dispute' FROM distribution_dispute x
+LEFT JOIN distribution_signals s USING(panel,call_sign,band,frequency_khz)
+WHERE s.panel IS NULL OR s.entity_id IS NOT NULL
+UNION ALL
 SELECT p.panel AS id,'incomplete distribution page' AS problem
 FROM distribution_page p LEFT JOIN distribution_listing d USING(panel,page)
 GROUP BY p.panel,p.page
@@ -65,10 +104,10 @@ SELECT x.panel,'unsubstantiated distribution match' FROM distribution_match x
 JOIN distribution_panel p ON p.id=x.panel
 JOIN census_member m ON m.frame_id=x.frame_id AND m.entry_key=x.entry_key
 JOIN census_frame f ON f.id=m.frame_id
-LEFT JOIN directory_item i ON i.frame_id=m.frame_id AND i.entry_key=m.entry_key
+LEFT JOIN radio_evidence i ON i.frame_id=m.frame_id AND i.entry_key=m.entry_key
 WHERE m.resolution<>'matched' OR f.medium<>'radio' OR x.call_sign<>m.entry_key
    OR p.season<>CAST(substr(f.snapshot,1,4) AS INTEGER)
-   OR x.band<>'AM' OR x.frequency_khz IS NOT i.frequency_khz
+   OR x.band IS NOT i.band OR x.frequency_khz IS NOT i.frequency_khz
    OR NOT EXISTS (SELECT 1 FROM distribution_listing d WHERE d.panel=x.panel
         AND d.call_sign=x.call_sign AND d.band=x.band AND d.frequency_khz=x.frequency_khz);
 

@@ -30,6 +30,8 @@ for (const place of places.values()) {
 const media = new Set([...entities.values()].filter(e => e.kind === 'outlet').map(e => e.medium));
 for (const medium of media) byId('medium').add(new Option(medium, medium));
 
+const frequencyText = row => row.band === 'FM'
+  ? (row.frequency_khz / 1000) + ' MHz FM' : row.frequency_khz + ' kHz AM';
 function render() {
   const year = byId('year').valueAsNumber;
   const medium = byId('medium').value;
@@ -68,6 +70,11 @@ function render() {
     for (const member of census.census_member.filter(m => m.entity_id === entity.id &&
         sources.get(m.source_id).published === String(year))) {
       const listing = census.directory_item.find(i => i.frame_id === member.frame_id && i.entry_key === member.entry_key);
+      const reference = census.radio_reference.find(i => i.frame_id === member.frame_id && i.entry_key === member.entry_key);
+      if (reference) {
+        const line = add(body, 'div', member.entry_key + ' / ' + frequencyText(reference));
+        cite(line, member.source_id);
+      }
       if (listing?.frequency_khz) {
         const line = add(body, 'div', listing.frequency_khz + ' kHz AM / ' + listing.descriptor);
         cite(line, listing.source_id);
@@ -135,6 +142,8 @@ function showFrame(frame) {
   for (const member of census.census_member.filter(m => m.frame_id === frame.id)) {
     const item = add(list, 'li', member.entry_key + ' → ' + (entities.get(member.entity_id)?.label || member.resolution));
     const matches = row => row.frame_id === frame.id && row.entry_key === member.entry_key;
+    const reference = census.radio_reference.find(matches);
+    if (reference) add(item, 'small', frequencyText(reference) + ' / ' + places.get(reference.place_id).name);
     const listing = census.directory_item.find(matches);
     if (listing) {
       const section = census.directory_section.find(s => s.source_id === listing.source_id);
@@ -227,6 +236,10 @@ function showDistribution() {
     add(evidence, 'strong', info.season + ' / ' + info.service);
     const pages = census.distribution_page.filter(p => p.panel === panel);
     for (const source of new Set(pages.map(p => p.source_id))) cite(evidence, source);
+    for (const dispute of census.distribution_dispute.filter(d => d.panel === panel)) {
+      add(evidence, 'em', dial(dispute) + ' / ' + dispute.reason);
+      cite(evidence, dispute.source_id);
+    }
     for (const signal of census.distribution_signals.filter(s => s.panel === panel && s.entity_id)) {
       add(evidence, 'div', dial(signal) + ' / ' + signal.places + ' places. ' + signal.rationale);
       cite(evidence, signal.identity_source);
@@ -265,6 +278,18 @@ function showDistribution() {
           const line = add(cell, 'div', label(d) + ' ');
           const link = add(line, 'a', 'p. ' + d.page + ', line ' + d.line_no);
           link.href = sources.get(pageSource(d)).url;
+          const same = row => row.panel === d.panel && row.call_sign === d.call_sign &&
+            row.band === d.band && row.frequency_khz === d.frequency_khz;
+          const signal = census.distribution_signals.find(same);
+          const dispute = census.distribution_dispute.find(same);
+          const note = add(line, 'small');
+          if (dispute) {
+            add(note, 'a', 'Disputed label').href = sources.get(dispute.source_id).url;
+          } else if (signal?.entity_id) {
+            add(note, 'a', 'Matched / ' + entities.get(signal.entity_id).label).href = sources.get(signal.identity_source).url;
+          } else {
+            note.textContent = 'Identity unchecked';
+          }
         }
       }
     }

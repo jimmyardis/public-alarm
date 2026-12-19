@@ -134,7 +134,7 @@ class CensusTest(unittest.TestCase):
     def test_network_units(self):
         self.assertEqual(self.db.execute("""
             SELECT * FROM distribution_counts ORDER BY panel
-        """).fetchall(), [('net88',79,75,28,28,1,1), ('net89',79,75,29,30,1,1)])
+        """).fetchall(), [('net88',79,75,28,28,6,6), ('net89',79,75,29,30,6,6)])
         self.assertEqual(self.db.execute("""
             SELECT band,frequency_khz,places FROM distribution_signals
             WHERE panel='net89' AND call_sign='WSWN' ORDER BY band
@@ -152,6 +152,30 @@ class CensusTest(unittest.TestCase):
             census.validate(self.db)
 
     def test_directory_match_has_to_be_contemporaneous(self):
-        self.db.execute("UPDATE distribution_match SET frame_id='mia-am88' WHERE panel='net89'")
+        self.db.execute("UPDATE distribution_match SET frame_id='mia-am88' WHERE panel='net89' AND call_sign='WIOD'")
         with self.assertRaisesRegex(ValueError, 'unsubstantiated distribution'):
+            census.validate(self.db)
+
+    def test_call_alone_cannot_merge_different_bands(self):
+        self.assertEqual(self.db.execute('''
+            SELECT band,entity_id FROM distribution_signals
+            WHERE panel='net89' AND call_sign='WSWN' ORDER BY band
+        ''').fetchall(), [('AM','wswn-am'),('FM','wswn-fm')])
+        self.db.execute('''UPDATE distribution_match SET frame_id='fl-fm89'
+                           WHERE call_sign='WSWN' AND band='AM' ''')
+        with self.assertRaisesRegex(ValueError, 'unsubstantiated distribution'):
+            census.validate(self.db)
+
+    def test_retired_call_keeps_its_original_label(self):
+        self.assertEqual(self.db.execute('''
+            SELECT panel,entity_id FROM distribution_signals WHERE call_sign='WVHG' ORDER BY panel
+        ''').fetchall(), [('net88','la-belle-fm'),('net89',None)])
+        self.db.execute('''INSERT INTO distribution_match VALUES
+            ('net89','WVHG','FM',92100,'fl-fm89','WKZY','Same frequency')''')
+        with self.assertRaisesRegex(ValueError, 'invalid distribution dispute'):
+            census.validate(self.db)
+
+    def test_frequency_cannot_use_mhz_in_khz_field(self):
+        self.db.execute("UPDATE radio_reference SET frequency_khz=92 WHERE entry_key='WKZY'")
+        with self.assertRaisesRegex(ValueError, 'invalid radio reference'):
             census.validate(self.db)

@@ -16,13 +16,16 @@ def check(browser, db, width):
     page.goto((census.ROOT / "index.html").as_uri())
     page.get_by_text("Historical media census").click()
 
+    page.wait_for_url("**/census.html")
+    page.locator("#network-counts tr").first.wait_for(state="attached")
+
     def compare_directory(year, medium="", documented=False):
         expected = db.execute("""
             SELECT count(DISTINCT outlet_id) FROM media_presence p JOIN media_entity e ON e.id=p.outlet_id
             WHERE ? BETWEEN first_year AND last_year AND (?='' OR medium=?)
                   AND (NOT ? OR status='documented')
         """, (year, medium, medium, documented)).fetchone()[0]
-        assert page.locator("#directory article").count() == expected
+        assert page.locator("#directory article").count() == expected, (year, medium, expected, page.locator("#status").inner_text())
         assert page.evaluate("document.documentElement.scrollWidth") <= width
 
     compare_directory(1988)
@@ -52,8 +55,13 @@ def check(browser, db, width):
     page.locator("#network-reset").click()
     assert network.locator("tr").count() == 76
     page.fill("#network-query", "West Palm Beach")
-    assert network.locator("a").count() == 4
-    assert network.locator("a").last.get_attribute("href").endswith("#page=169")
+    pages = network.locator("a").filter(has_text="p. ")
+    assert pages.count() == 4
+    assert pages.last.get_attribute("href").endswith("#page=169")
+    page.fill("#network-query", "Arcadia")
+    assert "Disputed label" in network.inner_text() and "Matched / La Belle" in network.inner_text()
+    page.fill("#network-query", "Moore Haven")
+    assert "Matched / WSWN AM" in network.inner_text() and "Matched / Belle Glade 93.5 FM" in network.inner_text()
     assert page.evaluate("document.documentElement.scrollWidth") <= width
     with page.expect_download() as event:
         page.locator("#download").click()

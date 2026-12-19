@@ -9,6 +9,7 @@ TABLES = (
     "census_source", "census_place", "media_entity", "media_identity",
     "media_link", "media_presence", "census_coverage", "census_member",
     "directory_section", "directory_item", "directory_dispute", "outlet_event",
+    "radio_reference", "distribution_dispute",
     "distribution_panel", "distribution_page", "distribution_listing",
     "distribution_signals", "distribution_counts", "distribution_match", "distribution_changes",
     "census_audit", "census_stages", "station_listing", "roster_comparison", "station_crosswalk",
@@ -56,7 +57,7 @@ def validate(db):
 def load(db):
     for filename in ("ontology/census.sql", "data/census.sql", "data/miami_1988.sql", "data/florida_1989.sql",
                      "data/florida_contacts.sql", "data/miami_radio.sql",
-                     "ontology/distribution.sql", "data/distribution.sql"):
+                     "ontology/distribution.sql", "data/distribution.sql", "data/florida_fm.sql"):
         db.executescript((ROOT / filename).read_text(encoding="utf-8"))
     with (ROOT / "data/dolphins_distribution.csv").open(encoding="utf-8", newline="") as src:
         rows = csv.reader(src)
