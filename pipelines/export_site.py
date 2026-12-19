@@ -22,8 +22,10 @@ def exports(db):
     series = [dict(row) for row in db.execute("""
         SELECT series_id, year, value FROM annual_estimate ORDER BY series_id, year
     """)]
+    slots = [dict(row) for row in db.execute("SELECT * FROM reported_slots ORDER BY period, local_start")]
     episodes = json.dumps(registry, indent=2, ensure_ascii=False)
     return {
+        "data/carriage.js": "const reportedSlots = " + json.dumps(slots, indent=2) + ";\n",
         "data/census.js": census.javascript(db),
         "data/episodes.json": episodes,
         "data/atlas.js": (

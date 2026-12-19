@@ -54,7 +54,7 @@ CREATE TABLE media_link (
 CREATE TABLE media_presence (
     outlet_id TEXT NOT NULL REFERENCES media_entity(id),
     place_id TEXT NOT NULL REFERENCES census_place(id),
-    role TEXT NOT NULL CHECK(role IN ('published_in','licensed_to','serves','carried_in','headquartered_in')),
+    role TEXT NOT NULL CHECK(role IN ('listed_in','published_in','licensed_to','serves','carried_in','headquartered_in')),
     first_year INTEGER NOT NULL,
     last_year INTEGER NOT NULL CHECK(last_year >= first_year),
     source_id TEXT NOT NULL REFERENCES census_source(id),
@@ -174,11 +174,12 @@ WITH entries AS (
 ), pairs AS (
     SELECT c.id, a.entry_key AS primary_entry, a.channel AS primary_channel,
            b.entry_key AS comparison_entry, b.channel AS comparison_channel,
-           a.entity_id AS primary_id, b.entity_id AS comparison_id
+           a.entity_id AS primary_id, b.entity_id AS comparison_id,
+           a.description AS primary_description, b.description AS comparison_description
     FROM roster_comparison c JOIN entries a ON a.frame_id=c.primary_frame
     LEFT JOIN entries b ON b.frame_id=c.comparison_frame AND b.callsign=a.callsign
     UNION ALL
-    SELECT c.id, NULL, NULL, b.entry_key, b.channel, NULL, b.entity_id
+    SELECT c.id, NULL, NULL, b.entry_key, b.channel, NULL, b.entity_id, NULL, b.description
     FROM roster_comparison c JOIN entries b ON b.frame_id=c.comparison_frame
     WHERE NOT EXISTS (SELECT 1 FROM entries a
                       WHERE a.frame_id=c.primary_frame AND a.callsign=b.callsign)

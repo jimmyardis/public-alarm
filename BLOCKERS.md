@@ -6,3 +6,5 @@ Located dlc_gonzo_ver01 from the January 29 scan. The public S3 batch manifest r
 October 1918 acquisition succeeded on retry. October 1, 7, 11, 12 and 19 are absent from the selected title query. Resolve title variants and scan coverage with the original issues. No inferred zeroes.
 
 Census v1. Verify the January 1989 transition with contemporary post-switch records. The Sanibel channel labels need local cable crosswalks. The two FCC controls lack matched national rosters.
+
+Update. WPTV and WPEC were matched by call and channel. The independent Palm Beach market roster still needs inspection. The January 16, 1989 trade report confirms WTVJ and WCIX affiliations. WSVN's actual Fox schedule still needs verification.

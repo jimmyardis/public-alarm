@@ -36,6 +36,17 @@ def build(destination):
             ):
                 conn.executescript((ROOT / "data" / name).read_text(encoding="utf-8"))
             census.load(conn)
+            for name in ("ontology/carriage.sql", "data/carriage.sql"):
+                conn.executescript((ROOT / name).read_text(encoding="utf-8"))
+            missing = conn.execute("""
+                SELECT id FROM program_carriage c WHERE NOT EXISTS (
+                    SELECT 1 FROM media_presence p WHERE p.outlet_id=c.outlet_id
+                    AND p.status='documented'
+                    AND CAST(substr(c.period,1,4) AS INTEGER) BETWEEN p.first_year AND p.last_year
+                )
+            """).fetchall()
+            if missing:
+                raise ValueError(f"Carriage without dated outlet evidence: {missing}")
             if conn.execute("PRAGMA integrity_check").fetchone() != ("ok",):
                 raise ValueError("Database failed integrity check")
         finally:

@@ -33,3 +33,5 @@ Open index.html for the local registry. After editing the data, regenerate the s
 The original directive and evaluation rubric are in the sibling codex-public-alarm-handoff folder. Use RESEARCH_LOG.md and DECISIONS.md for the source trail and assumptions.
 
 December 19 census checkpoint. The first bounded 1988 reconciliation is in data/miami_1988.sql. Run python -m pipelines.census to inspect station_crosswalk. Validate station identities against dated local records, test the two Palm Beach contacts against their own market, and verify the post-switch affiliations. Retain the frozen original lists.
+
+Florida update. Inspect data/florida_1989.sql and SELECT * FROM reported_slots. Verify WSVN Fox carriage using dated program listings. Independently check Palm Beach rank 54 from the 1988 Factbook before enumerating its roster. The local Dolphins guide scans are cached under runs/team88.pdf and runs/team89.pdf and excluded from Git.

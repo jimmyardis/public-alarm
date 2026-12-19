@@ -6,3 +6,5 @@ December 18. Added public television as a separate comparison panel. A target is
 December 18. The forecast comparison uses Fox's approximate prose and preserves his assumptions. A numeric point error applies only to an exact point forecast. DiIulio's attributed statement lacks a precise baseline and refers to people, so only a proxy comparison is recorded. Both source series use criminal justice records. Their agreement does not independently identify changes in all youth violence.
 
 Count continuing outlets separately from names, licenses, programming, owners and appearances. A merger creates a successor in the pilot. Geography and relationships require explicit period evidence. No inferred continuity across an observation gap. Purposive samples support internal accounting only.
+
+December 19. Annual sports guide comparison retains all entries on both sides. Agreement means identity and channel agree, even across network changes. A listed contact city is distinct from a city of license. Program carriage joins program IDs and census outlets only in the full Atlas database, preserving the standalone census export.

@@ -39,7 +39,7 @@ def validate(db):
 
 
 def load(db):
-    for filename in ("ontology/census.sql", "data/census.sql", "data/miami_1988.sql"):
+    for filename in ("ontology/census.sql", "data/census.sql", "data/miami_1988.sql", "data/florida_1989.sql"):
         db.executescript((ROOT / filename).read_text(encoding="utf-8"))
     validate(db)
 

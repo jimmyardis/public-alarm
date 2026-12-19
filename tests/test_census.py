@@ -57,7 +57,7 @@ class CensusTest(unittest.TestCase):
         self.assertEqual(links, [('affiliated_with','cbs'),('owned_by','nbc')])
         self.assertEqual(self.db.execute("""
             SELECT count(*) FROM media_link
-            WHERE first_year=1989 AND status='documented'
+            WHERE first_year=1989 AND status='documented' AND subject_id='wsvn'
         """).fetchone()[0], 0)
 
     def test_two_sided_station_reconciliation(self):
@@ -68,8 +68,18 @@ class CensusTest(unittest.TestCase):
         self.assertEqual(counts, {'agreement': 6, 'primary only': 3, 'comparison only': 2})
         self.db.execute("UPDATE station_listing SET channel=11 WHERE entry_key='WPLG-TV'")
         self.assertEqual(self.db.execute("""
-            SELECT result FROM station_crosswalk WHERE primary_entry='WPLG'
+            SELECT result FROM station_crosswalk WHERE id='miami-1988' AND primary_entry='WPLG'
         """).fetchone()[0], 'channel conflict')
         self.db.execute("DELETE FROM station_listing WHERE entry_key='WPLG-TV'")
         with self.assertRaisesRegex(ValueError, 'Incomplete'):
             census.validate(self.db)
+
+    def test_directory_continuity_does_not_imply_same_network(self):
+        self.assertEqual(self.db.execute("""
+            SELECT primary_description, comparison_description, result
+            FROM station_crosswalk WHERE id='team-1988-1989' AND primary_entry='WTVJ-TV'
+        """).fetchone(), ('CBS', 'NBC', 'agreement'))
+        self.assertEqual(self.db.execute("""
+            SELECT comparison_entry FROM station_crosswalk
+            WHERE id='team-1988-1989' AND result='comparison only'
+        """).fetchall(), [('WPBF-TV',)])

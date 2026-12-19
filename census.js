@@ -48,7 +48,8 @@ function render() {
     const presence = census.media_presence.filter(p => p.outlet_id === entity.id &&
       visible(p) && inPlace(p.place_id, selectedPlace));
     if (!presence.length) continue;
-    const identities = census.media_identity.filter(i => i.entity_id === entity.id && active(i));
+    const identities = census.media_identity.filter(i => i.entity_id === entity.id && active(i) &&
+      (all || sources.get(i.source_id).source_type !== 'retrospective'));
     const titles = identities.filter(i => i.scheme === 'title').map(i => i.identifier);
     const article = add(directory, 'article');
     const heading = add(article, 'div');
@@ -73,6 +74,10 @@ function render() {
           cite(line, parent.source_id);
         }
       }
+    }
+    for (const slot of reportedSlots.filter(s => s.outlet_id === entity.id && Number(s.period.slice(0, 4)) === year)) {
+      const link = add(body, 'a', slot.program_name + ' · ' + slot.period + ' · ' + slot.local_start + ' local');
+      link.href = 'broadcasts.html#carriage';
     }
     const details = add(body, 'details');
     add(details, 'summary', 'Names and identifiers in this year');
@@ -151,6 +156,7 @@ function compareRosters(comparison) {
   const primary = frames.get(comparison.primary_frame);
   const secondary = frames.get(comparison.comparison_frame);
   const rows = census.station_crosswalk.filter(row => row.id === comparison.id);
+  add(container, 'h3', primary.snapshot + ' / ' + secondary.snapshot);
   const matches = rows.filter(row => row.result === 'agreement').length;
   add(container, 'strong', matches + ' of ' + primary.expected + ' primary entries match by call sign and channel.');
   add(container, 'p', comparison.interpretation);
@@ -164,7 +170,8 @@ function compareRosters(comparison) {
     for (const side of ['primary', 'comparison']) {
       const key = row[side + '_entry'];
       const value = key ? key + ' (' + row[side + '_channel'] + ')' : 'Absent from list';
-      add(tr, side === 'primary' ? 'th' : 'td', value);
+      const cell = add(tr, side === 'primary' ? 'th' : 'td', value);
+      if (row[side + '_description']) add(cell, 'small', row[side + '_description']);
     }
     add(tr, 'td', row.result);
   }

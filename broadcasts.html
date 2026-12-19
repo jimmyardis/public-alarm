@@ -30,6 +30,25 @@
 <h3>What the sample covers</h3>
 <p>We searched for one NewsHour edition per weekday across five weeks. We reviewed excerpts for October 11 and 19. September 30, October 3 and October 27 remain unlocated. This small sample cannot establish how often the program covered AIDS.</p>
 </section>
+<section id="carriage">
+<h2>Miami after the network switch</h2>
+<p>In January 1989, a local ratings comparison documented these time slots. The report describes programming across several days. Individual episode topics and dates remain unknown.</p>
+<ul id="slots"></ul>
+<p><a href="census.html#comparison">Compare the station directories</a></p>
+</section>
+<script src="data/carriage.js"></script>
+<script>
+for (const slot of reportedSlots) {
+  const item = document.createElement('li');
+  item.textContent = slot.station + ' / ' + slot.program_name + ' / ' + slot.period + ' / ' +
+    slot.local_start + ' to ' + slot.local_end + ' local. ';
+  const source = document.createElement('a');
+  source.href = slot.url;
+  source.textContent = slot.locator;
+  item.append(source);
+  document.querySelector('#slots').append(item);
+}
+</script>
 <section id="sanibel">
 <h2>Daytime talk in Sanibel, Florida</h2>
 <p>The July 2, 1993 issue of the <i>Island Reporter</i> lists six shows from our research panel across seven channel entries. Geraldo appears twice. Both listings could refer to the same episode.</p>

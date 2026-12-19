@@ -12,6 +12,16 @@ const census = {
       "rights": "Metadata and links only"
     },
     {
+      "id": "bc-jan89",
+      "title": "Broadcasting, Miami ratings after the switch",
+      "url": "https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1989/BC-1989-01-16.pdf#page=118",
+      "published": "1989-01-16",
+      "retrieved": "2026-12-19",
+      "locator": "WSVN news article, prime time and early fringe comparisons.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "dolphins88",
       "title": "Miami Dolphins Media Guide, 1988",
       "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1988-miami-dolphins-media-guide.pdf#page=158",
@@ -22,12 +32,32 @@ const census = {
       "rights": "Metadata and links only"
     },
     {
+      "id": "dolphins89",
+      "title": "Miami Dolphins Media Guide, 1989",
+      "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FMIADMG-1989-miami-dolphins-media-guide.pdf#page=170",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Printed page 334, Television Stations, all nine rows.",
+      "source_type": "listing",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "fact88",
       "title": "Television Factbook, 1988 edition",
       "url": "https://www.worldradiohistory.com/Archive-TV-Digest/Factbook-80%27s/1988-TV-Factbook/TV-Factbook-1988-Index.pdf#page=33",
       "published": "1988",
       "retrieved": "2026-12-19",
       "locator": "Television Market Rankings, Miami row, rank 14. Household ranks use 1986-87 Arbitron data.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "fact88-calls",
+      "title": "Television Factbook, 1988 call sign index",
+      "url": "https://www.worldradiohistory.com/Archive-TV-Digest/Factbook-80%27s/1988-TV-Factbook/TV-Factbook-1988-Index.pdf",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "Alphabetical call sign index, WPEC and WPTV. Cities and channels only.",
       "source_type": "trade",
       "rights": "Metadata and links only"
     },
@@ -106,9 +136,33 @@ const census = {
       "parent_id": "us"
     },
     {
+      "id": "hialeah",
+      "name": "Hialeah",
+      "scale": "local",
+      "parent_id": "fl"
+    },
+    {
+      "id": "hollywood-fl",
+      "name": "Hollywood, Florida",
+      "scale": "local",
+      "parent_id": "fl"
+    },
+    {
       "id": "mia",
       "name": "Miami / Fort Lauderdale",
       "scale": "metro",
+      "parent_id": "fl"
+    },
+    {
+      "id": "palm",
+      "name": "Palm Beach",
+      "scale": "local",
+      "parent_id": "fl"
+    },
+    {
+      "id": "pbg",
+      "name": "Palm Beach Gardens",
+      "scale": "local",
       "parent_id": "fl"
     },
     {
@@ -128,6 +182,12 @@ const census = {
       "name": "Washington, D.C.",
       "scale": "local",
       "parent_id": "dc"
+    },
+    {
+      "id": "west-palm",
+      "name": "West Palm Beach",
+      "scale": "local",
+      "parent_id": "fl"
     }
   ],
   "media_entity": [
@@ -223,11 +283,32 @@ const census = {
       "source_id": "fact88"
     },
     {
+      "id": "wpbf",
+      "label": "WPBF",
+      "kind": "outlet",
+      "medium": "television",
+      "source_id": "dolphins89"
+    },
+    {
+      "id": "wpec",
+      "label": "WPEC",
+      "kind": "outlet",
+      "medium": "television",
+      "source_id": "fact88-calls"
+    },
+    {
       "id": "wplg",
       "label": "WPLG",
       "kind": "outlet",
       "medium": "television",
       "source_id": "fact88"
+    },
+    {
+      "id": "wptv",
+      "label": "WPTV",
+      "kind": "outlet",
+      "medium": "television",
+      "source_id": "fact88-calls"
     },
     {
       "id": "wscv",
@@ -350,6 +431,159 @@ const census = {
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "fact88"
+    },
+    {
+      "id": "fl-team88-wcix",
+      "entity_id": "wcix",
+      "scheme": "guide call sign",
+      "identifier": "WCIX-TV",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88"
+    },
+    {
+      "id": "fl-team88-wltv",
+      "entity_id": "wltv",
+      "scheme": "guide call sign",
+      "identifier": "WLTV-TV",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88"
+    },
+    {
+      "id": "fl-team88-wpec",
+      "entity_id": "wpec",
+      "scheme": "guide call sign",
+      "identifier": "WPEC-TV",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88"
+    },
+    {
+      "id": "fl-team88-wplg",
+      "entity_id": "wplg",
+      "scheme": "guide call sign",
+      "identifier": "WPLG-TV",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88"
+    },
+    {
+      "id": "fl-team88-wptv",
+      "entity_id": "wptv",
+      "scheme": "guide call sign",
+      "identifier": "WPTV-TV",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88"
+    },
+    {
+      "id": "fl-team88-wscv",
+      "entity_id": "wscv",
+      "scheme": "guide call sign",
+      "identifier": "WSCV-TV",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88"
+    },
+    {
+      "id": "fl-team88-wsvn",
+      "entity_id": "wsvn",
+      "scheme": "guide call sign",
+      "identifier": "WSVN-TV",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88"
+    },
+    {
+      "id": "fl-team88-wtvj",
+      "entity_id": "wtvj",
+      "scheme": "guide call sign",
+      "identifier": "WTVJ-TV",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88"
+    },
+    {
+      "id": "fl-team89-wcix",
+      "entity_id": "wcix",
+      "scheme": "guide call sign",
+      "identifier": "WCIX-TV",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89"
+    },
+    {
+      "id": "fl-team89-wltv",
+      "entity_id": "wltv",
+      "scheme": "guide call sign",
+      "identifier": "WLTV-TV",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89"
+    },
+    {
+      "id": "fl-team89-wpbf",
+      "entity_id": "wpbf",
+      "scheme": "guide call sign",
+      "identifier": "WPBF-TV",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89"
+    },
+    {
+      "id": "fl-team89-wpec",
+      "entity_id": "wpec",
+      "scheme": "guide call sign",
+      "identifier": "WPEC-TV",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89"
+    },
+    {
+      "id": "fl-team89-wplg",
+      "entity_id": "wplg",
+      "scheme": "guide call sign",
+      "identifier": "WPLG-TV",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89"
+    },
+    {
+      "id": "fl-team89-wptv",
+      "entity_id": "wptv",
+      "scheme": "guide call sign",
+      "identifier": "WPTV-TV",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89"
+    },
+    {
+      "id": "fl-team89-wscv",
+      "entity_id": "wscv",
+      "scheme": "guide call sign",
+      "identifier": "WSCV-TV",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89"
+    },
+    {
+      "id": "fl-team89-wsvn",
+      "entity_id": "wsvn",
+      "scheme": "guide call sign",
+      "identifier": "WSVN-TV",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89"
+    },
+    {
+      "id": "fl-team89-wtvj",
+      "entity_id": "wtvj",
+      "scheme": "guide call sign",
+      "identifier": "WTVJ-TV",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89"
     },
     {
       "id": "merged-lccn",
@@ -550,6 +784,17 @@ const census = {
       "note": "Completed purchase reported. Licensee unverified."
     },
     {
+      "id": "wcix-89-cbs",
+      "subject_id": "wcix",
+      "relation": "affiliated_with",
+      "object_id": "cbs",
+      "first_year": 1989,
+      "last_year": 1989,
+      "status": "documented",
+      "source_id": "bc-jan89",
+      "note": "Post-switch CBS affiliation and evening news carriage. The team guide concurs."
+    },
+    {
       "id": "wcix-later",
       "subject_id": "wcix",
       "relation": "affiliated_with",
@@ -572,6 +817,39 @@ const census = {
       "note": "Prospective agreement reported in October 1988."
     },
     {
+      "id": "wpbf-89",
+      "subject_id": "wpbf",
+      "relation": "affiliated_with",
+      "object_id": "abc-net",
+      "first_year": 1989,
+      "last_year": 1989,
+      "status": "documented",
+      "source_id": "dolphins89",
+      "note": "First appearance in this pair of guides."
+    },
+    {
+      "id": "wpec-88-abc",
+      "subject_id": "wpec",
+      "relation": "affiliated_with",
+      "object_id": "abc-net",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "dolphins88",
+      "note": "Program network listed in the guide."
+    },
+    {
+      "id": "wpec-89-cbs",
+      "subject_id": "wpec",
+      "relation": "affiliated_with",
+      "object_id": "cbs",
+      "first_year": 1989,
+      "last_year": 1989,
+      "status": "documented",
+      "source_id": "dolphins89",
+      "note": "Program network listed in the guide."
+    },
+    {
       "id": "wplg-88",
       "subject_id": "wplg",
       "relation": "affiliated_with",
@@ -581,6 +859,39 @@ const census = {
       "status": "documented",
       "source_id": "dolphins88",
       "note": "Listed as ABC on channel 10."
+    },
+    {
+      "id": "wplg-89-abc",
+      "subject_id": "wplg",
+      "relation": "affiliated_with",
+      "object_id": "abc-net",
+      "first_year": 1989,
+      "last_year": 1989,
+      "status": "documented",
+      "source_id": "bc-jan89",
+      "note": "ABC affiliation continued through the realignment."
+    },
+    {
+      "id": "wptv-88",
+      "subject_id": "wptv",
+      "relation": "affiliated_with",
+      "object_id": "nbc",
+      "first_year": 1988,
+      "last_year": 1988,
+      "status": "documented",
+      "source_id": "dolphins88",
+      "note": "Program network listed in the guide."
+    },
+    {
+      "id": "wptv-89",
+      "subject_id": "wptv",
+      "relation": "affiliated_with",
+      "object_id": "nbc",
+      "first_year": 1989,
+      "last_year": 1989,
+      "status": "documented",
+      "source_id": "dolphins89",
+      "note": "Program network listed in the guide."
     },
     {
       "id": "wsvn-later",
@@ -603,6 +914,17 @@ const census = {
       "status": "announced",
       "source_id": "oct",
       "note": "Prospective agreement reported in October 1988."
+    },
+    {
+      "id": "wtvj-89-nbc",
+      "subject_id": "wtvj",
+      "relation": "affiliated_with",
+      "object_id": "nbc",
+      "first_year": 1989,
+      "last_year": 1989,
+      "status": "documented",
+      "source_id": "bc-jan89",
+      "note": "January ratings report identifies the NBC affiliate. The team guide concurs."
     },
     {
       "id": "wtvj-later",
@@ -679,6 +1001,15 @@ const census = {
       "role": "serves",
       "first_year": 1989,
       "last_year": 1989,
+      "source_id": "bc-jan89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wcix",
+      "place_id": "mia",
+      "role": "serves",
+      "first_year": 1989,
+      "last_year": 1989,
       "source_id": "retro",
       "status": "provisional"
     },
@@ -703,6 +1034,51 @@ const census = {
     {
       "outlet_id": "wltv",
       "place_id": "mia",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wltv",
+      "place_id": "mia",
+      "role": "serves",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "fact88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wpbf",
+      "place_id": "pbg",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wpec",
+      "place_id": "west-palm",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wpec",
+      "place_id": "west-palm",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wplg",
+      "place_id": "mia",
       "role": "serves",
       "first_year": 1988,
       "last_year": 1988,
@@ -713,9 +1089,45 @@ const census = {
       "outlet_id": "wplg",
       "place_id": "mia",
       "role": "serves",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "bc-jan89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wptv",
+      "place_id": "palm",
+      "role": "listed_in",
       "first_year": 1988,
       "last_year": 1988,
-      "source_id": "fact88",
+      "source_id": "dolphins88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wptv",
+      "place_id": "palm",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wscv",
+      "place_id": "hialeah",
+      "role": "listed_in",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "dolphins89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wscv",
+      "place_id": "hollywood-fl",
+      "role": "listed_in",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "dolphins88",
       "status": "documented"
     },
     {
@@ -742,6 +1154,15 @@ const census = {
       "role": "serves",
       "first_year": 1989,
       "last_year": 1989,
+      "source_id": "bc-jan89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wsvn",
+      "place_id": "mia",
+      "role": "serves",
+      "first_year": 1989,
+      "last_year": 1989,
       "source_id": "retro",
       "status": "provisional"
     },
@@ -752,6 +1173,15 @@ const census = {
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "aug",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wtvj",
+      "place_id": "mia",
+      "role": "serves",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "bc-jan89",
       "status": "documented"
     },
     {
@@ -793,9 +1223,25 @@ const census = {
       "scope": "All eight television entries in the team guide. Includes two Palm Beach contacts outside the Miami comparison. Other Florida stations are outside the guide.",
       "source_id": "dolphins88",
       "listed": 8,
-      "matched": 6,
-      "distinct_entities": 6,
-      "resolution_share": 0.75
+      "matched": 8,
+      "distinct_entities": 8,
+      "resolution_share": 1.0
+    },
+    {
+      "id": "fl-team89",
+      "label": "Dolphins television contacts, 1989",
+      "place_id": "fl",
+      "snapshot": "1989",
+      "medium": "television",
+      "unit": "channel_label",
+      "design": "roster",
+      "expected": 9,
+      "scope": "Every television station listed in the 1989 team guide. This contact list includes Palm Beach area entries.",
+      "source_id": "dolphins89",
+      "listed": 9,
+      "matched": 9,
+      "distinct_entities": 9,
+      "resolution_share": 1.0
     },
     {
       "id": "mia-fact88",
@@ -910,8 +1356,8 @@ const census = {
     {
       "frame_id": "fl-team88",
       "entry_key": "WPEC-TV",
-      "entity_id": null,
-      "resolution": "unresolved",
+      "entity_id": "wpec",
+      "resolution": "matched",
       "source_id": "dolphins88"
     },
     {
@@ -924,8 +1370,8 @@ const census = {
     {
       "frame_id": "fl-team88",
       "entry_key": "WPTV-TV",
-      "entity_id": null,
-      "resolution": "unresolved",
+      "entity_id": "wptv",
+      "resolution": "matched",
       "source_id": "dolphins88"
     },
     {
@@ -948,6 +1394,69 @@ const census = {
       "entity_id": "wtvj",
       "resolution": "matched",
       "source_id": "dolphins88"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WCIX-TV",
+      "entity_id": "wcix",
+      "resolution": "matched",
+      "source_id": "dolphins89"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WLTV-TV",
+      "entity_id": "wltv",
+      "resolution": "matched",
+      "source_id": "dolphins89"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WPBF-TV",
+      "entity_id": "wpbf",
+      "resolution": "matched",
+      "source_id": "dolphins89"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WPEC-TV",
+      "entity_id": "wpec",
+      "resolution": "matched",
+      "source_id": "dolphins89"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WPLG-TV",
+      "entity_id": "wplg",
+      "resolution": "matched",
+      "source_id": "dolphins89"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WPTV-TV",
+      "entity_id": "wptv",
+      "resolution": "matched",
+      "source_id": "dolphins89"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WSCV-TV",
+      "entity_id": "wscv",
+      "resolution": "matched",
+      "source_id": "dolphins89"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WSVN-TV",
+      "entity_id": "wsvn",
+      "resolution": "matched",
+      "source_id": "dolphins89"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WTVJ-TV",
+      "entity_id": "wtvj",
+      "resolution": "matched",
+      "source_id": "dolphins89"
     },
     {
       "frame_id": "mia-fact88",
@@ -1146,6 +1655,38 @@ const census = {
       "unknown": 8
     },
     {
+      "frame_id": "fl-team89",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 9
+    },
+    {
+      "frame_id": "fl-team89",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 9
+    },
+    {
+      "frame_id": "fl-team89",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 9
+    },
+    {
+      "frame_id": "fl-team89",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 9
+    },
+    {
       "frame_id": "mia-fact88",
       "stage": "access",
       "complete": 0,
@@ -1292,6 +1833,60 @@ const census = {
       "description": "CBS"
     },
     {
+      "frame_id": "fl-team89",
+      "entry_key": "WCIX-TV",
+      "channel": 6,
+      "description": "CBS"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WLTV-TV",
+      "channel": 23,
+      "description": "Spanish"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WPBF-TV",
+      "channel": 25,
+      "description": "ABC, Palm Beach Gardens"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WPEC-TV",
+      "channel": 12,
+      "description": "CBS, West Palm Beach"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WPLG-TV",
+      "channel": 10,
+      "description": "ABC"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WPTV-TV",
+      "channel": 5,
+      "description": "NBC, Palm Beach"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WSCV-TV",
+      "channel": 51,
+      "description": "Spanish"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WSVN-TV",
+      "channel": 7,
+      "description": "Independent"
+    },
+    {
+      "frame_id": "fl-team89",
+      "entry_key": "WTVJ-TV",
+      "channel": 4,
+      "description": "NBC"
+    },
+    {
       "frame_id": "mia-fact88",
       "entry_key": "WBFS-TV",
       "channel": 33,
@@ -1352,6 +1947,12 @@ const census = {
       "primary_frame": "mia-fact88",
       "comparison_frame": "fl-team88",
       "interpretation": "The team guide covers sports contacts and includes Palm Beach stations. Differences reflect list scope and may also reflect omissions. The sources have different publishers, but shared upstream material remains possible."
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_frame": "fl-team88",
+      "comparison_frame": "fl-team89",
+      "interpretation": "Compare successive editions from one publisher. A new listing shows a change in the guide. The date a station began broadcasting needs separate evidence."
     }
   ],
   "station_crosswalk": [
@@ -1362,7 +1963,9 @@ const census = {
       "comparison_entry": "WPTV-TV",
       "comparison_channel": 5,
       "primary_id": null,
-      "comparison_id": null,
+      "comparison_id": "wptv",
+      "primary_description": null,
+      "comparison_description": "NBC, Palm Beach",
       "result": "comparison only"
     },
     {
@@ -1372,7 +1975,9 @@ const census = {
       "comparison_entry": "WPEC-TV",
       "comparison_channel": 12,
       "primary_id": null,
-      "comparison_id": null,
+      "comparison_id": "wpec",
+      "primary_description": null,
+      "comparison_description": "ABC, West Palm Beach",
       "result": "comparison only"
     },
     {
@@ -1383,6 +1988,8 @@ const census = {
       "comparison_channel": null,
       "primary_id": "wbfs",
       "comparison_id": null,
+      "primary_description": null,
+      "comparison_description": null,
       "result": "primary only"
     },
     {
@@ -1393,6 +2000,8 @@ const census = {
       "comparison_channel": 6,
       "primary_id": "wcix",
       "comparison_id": "wcix",
+      "primary_description": null,
+      "comparison_description": "Independent",
       "result": "agreement"
     },
     {
@@ -1403,6 +2012,8 @@ const census = {
       "comparison_channel": null,
       "primary_id": "wdzl",
       "comparison_id": null,
+      "primary_description": null,
+      "comparison_description": null,
       "result": "primary only"
     },
     {
@@ -1413,6 +2024,8 @@ const census = {
       "comparison_channel": null,
       "primary_id": "whft",
       "comparison_id": null,
+      "primary_description": null,
+      "comparison_description": null,
       "result": "primary only"
     },
     {
@@ -1423,6 +2036,8 @@ const census = {
       "comparison_channel": 23,
       "primary_id": "wltv",
       "comparison_id": "wltv",
+      "primary_description": null,
+      "comparison_description": "Spanish",
       "result": "agreement"
     },
     {
@@ -1433,6 +2048,8 @@ const census = {
       "comparison_channel": 10,
       "primary_id": "wplg",
       "comparison_id": "wplg",
+      "primary_description": null,
+      "comparison_description": "ABC",
       "result": "agreement"
     },
     {
@@ -1443,6 +2060,8 @@ const census = {
       "comparison_channel": 51,
       "primary_id": "wscv",
       "comparison_id": "wscv",
+      "primary_description": null,
+      "comparison_description": "Spanish",
       "result": "agreement"
     },
     {
@@ -1453,6 +2072,8 @@ const census = {
       "comparison_channel": 7,
       "primary_id": "wsvn",
       "comparison_id": "wsvn",
+      "primary_description": null,
+      "comparison_description": "NBC",
       "result": "agreement"
     },
     {
@@ -1463,6 +2084,116 @@ const census = {
       "comparison_channel": 4,
       "primary_id": "wtvj",
       "comparison_id": "wtvj",
+      "primary_description": null,
+      "comparison_description": "CBS",
+      "result": "agreement"
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_entry": null,
+      "primary_channel": null,
+      "comparison_entry": "WPBF-TV",
+      "comparison_channel": 25,
+      "primary_id": null,
+      "comparison_id": "wpbf",
+      "primary_description": null,
+      "comparison_description": "ABC, Palm Beach Gardens",
+      "result": "comparison only"
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_entry": "WCIX-TV",
+      "primary_channel": 6,
+      "comparison_entry": "WCIX-TV",
+      "comparison_channel": 6,
+      "primary_id": "wcix",
+      "comparison_id": "wcix",
+      "primary_description": "Independent",
+      "comparison_description": "CBS",
+      "result": "agreement"
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_entry": "WLTV-TV",
+      "primary_channel": 23,
+      "comparison_entry": "WLTV-TV",
+      "comparison_channel": 23,
+      "primary_id": "wltv",
+      "comparison_id": "wltv",
+      "primary_description": "Spanish",
+      "comparison_description": "Spanish",
+      "result": "agreement"
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_entry": "WPEC-TV",
+      "primary_channel": 12,
+      "comparison_entry": "WPEC-TV",
+      "comparison_channel": 12,
+      "primary_id": "wpec",
+      "comparison_id": "wpec",
+      "primary_description": "ABC, West Palm Beach",
+      "comparison_description": "CBS, West Palm Beach",
+      "result": "agreement"
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_entry": "WPLG-TV",
+      "primary_channel": 10,
+      "comparison_entry": "WPLG-TV",
+      "comparison_channel": 10,
+      "primary_id": "wplg",
+      "comparison_id": "wplg",
+      "primary_description": "ABC",
+      "comparison_description": "ABC",
+      "result": "agreement"
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_entry": "WPTV-TV",
+      "primary_channel": 5,
+      "comparison_entry": "WPTV-TV",
+      "comparison_channel": 5,
+      "primary_id": "wptv",
+      "comparison_id": "wptv",
+      "primary_description": "NBC, Palm Beach",
+      "comparison_description": "NBC, Palm Beach",
+      "result": "agreement"
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_entry": "WSCV-TV",
+      "primary_channel": 51,
+      "comparison_entry": "WSCV-TV",
+      "comparison_channel": 51,
+      "primary_id": "wscv",
+      "comparison_id": "wscv",
+      "primary_description": "Spanish",
+      "comparison_description": "Spanish",
+      "result": "agreement"
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_entry": "WSVN-TV",
+      "primary_channel": 7,
+      "comparison_entry": "WSVN-TV",
+      "comparison_channel": 7,
+      "primary_id": "wsvn",
+      "comparison_id": "wsvn",
+      "primary_description": "NBC",
+      "comparison_description": "Independent",
+      "result": "agreement"
+    },
+    {
+      "id": "team-1988-1989",
+      "primary_entry": "WTVJ-TV",
+      "primary_channel": 4,
+      "comparison_entry": "WTVJ-TV",
+      "comparison_channel": 4,
+      "primary_id": "wtvj",
+      "comparison_id": "wtvj",
+      "primary_description": "CBS",
+      "comparison_description": "NBC",
       "result": "agreement"
     }
   ]

@@ -18,3 +18,5 @@ December 18 evening. The database contains 79 candidates, 19 programs, three doc
 Census pilot v1. Six outlet identities, five scoped frames, two national license totals, three selected local panels and seven source records. The 1989 affiliation evidence remains provisional. No nationwide outlet coverage estimate is available.
 
 December 19. Miami crosswalk completed at edition precision. Query station_crosswalk and inspect census.html. Six matches across nine commercial entries and eight team contacts. National completeness remains unknown. Local SQLite and the browser export are restored.
+
+December 19. Compared scans from both Dolphins directories, verified WTVJ and WCIX after the change, and linked three reported January 1989 program slots. See station_crosswalk and reported_slots. No new individual episode counts.
