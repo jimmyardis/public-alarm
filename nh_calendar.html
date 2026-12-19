@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NewsHour coverage calendar | Atlas of Public Alarm</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1120px;padding:2rem 5vw 5rem;background:#f5f1e8;color:#282c29;font:18px/1.5 Georgia,serif}
+nav,label,select,button,small,summary,output,.legend,.month{font:15px/1.45 system-ui,sans-serif}
+a,summary{color:#1d5554;text-underline-offset:3px}
+h1,h2,h3{font-weight:normal;line-height:1.06;margin:1rem 0}
+h1{font-size:clamp(36px,6vw,70px);letter-spacing:-.04em}
+h2{font-size:30px}
+p{max-width:74ch}
+small{display:block;color:#66513a}
+section{margin-top:2rem;padding-top:1rem;border-top:2px solid #2b433e}
+.controls,.legend{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+label{display:grid;gap:4px}
+select,button{padding:9px 12px;background:#fffdf7;border:1px solid #878e82;border-radius:3px;color:inherit;max-width:100%}
+button,summary,select{cursor:pointer}
+button:hover,button:focus-visible,button[aria-pressed=true]{outline:2px solid #1f3732;outline-offset:2px}
+output{display:block;padding:1rem 0}
+#calendar{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:18px 24px;margin-top:1rem}
+.month{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;align-content:start;text-align:center}
+.month h3{grid-column:span 5;border-top:1px solid #bbc4b9;padding-top:.7rem;text-align:left;font-weight:600}
+.month button{font-size:14px;padding:6px 0;border-color:transparent;font-variant-numeric:tabular-nums}
+.month .reviewed,.legend .reviewed{background:#164842;color:white;font-weight:700;text-decoration:underline}
+.confirmed{background:#bdd9ce}
+.candidate{background:#edd2a0}
+.hold{background:#eac3b9}
+.gap{background:#e7e3db;color:#5c605a}
+.legend span{padding:4px 7px;border-radius:3px}
+#detail{border-left:4px solid #31645a;padding:6px 16px;margin:1.4rem 0;background:#fffaf0;scroll-margin:1rem}
+#detail h3{font-size:22px}
+#detail a{overflow-wrap:anywhere}
+@media(max-width:540px){label{width:100%}body{font-size:17px}.month button{min-height:42px}}
+</style>
+</head>
+<body>
+<nav><a href="index.html">Atlas of Public Alarm</a> / <a href="newshour.html">NewsHour date index</a></nav>
+<main>
+<section>
+<small>THE MACNEIL/LEHRER NEWSHOUR &nbsp; / &nbsp; THE NEWSHOUR WITH JIM LEHRER</small>
+<h1>What can we locate?</h1>
+<p>Explore every weekday of 1988 or the 300 dates selected across 1985&ndash;1999. Each colored square represents a target date. Select one to inspect the evidence. A gap means we have no matching record in this release. The program may still have aired.</p>
+<div class="controls">
+<label>Calendar<select id="panel">
+<option value="weekdays-1988">1988 weekdays</option>
+<option value="quarterly">Constructed weeks</option>
+<option value="fall-1988-pilot">Five-date pilot</option>
+</select></label>
+<label>Year<select id="year"></select></label>
+<button id="example">See two records on one day</button>
+</div>
+<output id="counts" aria-live="polite"></output>
+<div class="legend">
+<span class="reviewed">Excerpt reviewed</span>
+<span class="confirmed">Air date supported</span>
+<span class="candidate">Creation date only</span>
+<span class="hold">Held for review</span>
+<span class="gap">No match</span>
+</div>
+<div id="detail" tabindex="-1" aria-live="polite"></div>
+<div id="calendar"></div>
+</section>
+<section>
+<h2>How the sample works</h2>
+<p>Each quarter contributes one of each weekday. A fixed rule selects from all dates in each group, including holidays. Blank spaces fall outside the selected dates. The separate 1988 calendar includes all 261 weekdays. These panels overlap. Adding their totals would double count dates.</p>
+<p id="overview"></p>
+<p id="receipt"></p>
+<p>The public metadata feed and indexed search results come from the same archive. We match identifiers across them. A catalog creation date alone cannot confirm transmission. Dates with several kinds of evidence display the strongest available status, with individual records in the detail view.</p>
+<p><a href="data/nh_weekdays.csv">Target dates and stratum sizes</a> / <a href="data/nh_mods.json">Metadata and retrieval receipts</a> / <a href="research/television.md">Sampling protocol</a></p>
+</section>
+</main>
+<script src="data/newshour.js"></script>
+<script src="data/nh_panel.js"></script>
+<script src="nh_calendar.js"></script>
+</body>
+</html>

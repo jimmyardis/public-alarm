@@ -32,12 +32,22 @@ def exports(db):
             SELECT * FROM syndication_sources ORDER BY program_id,reference_year,source_id
         """)],
     }
+    panel = {
+        "dates": [dict(r) for r in db.execute("SELECT * FROM nh_target_evidence ORDER BY panel,target_date")],
+        "records": [dict(r) for r in db.execute("SELECT * FROM nh_reconciliation ORDER BY created,archive_id")],
+        "air": [dict(r) for r in db.execute("""
+            SELECT b.air_date,s.url FROM broadcast b JOIN broadcast_source s ON b.id=s.broadcast_id
+            WHERE b.program_id='newshour' AND b.status='broadcast_confirmed' ORDER BY b.air_date,s.url
+        """)],
+        "harvest": dict(db.execute("SELECT count(*) AS pages,sum(size) AS records FROM nh_mods_page").fetchone())
+    }
     news = [dict(row) for row in db.execute("SELECT * FROM nh_index ORDER BY catalog_date,archive_id")]
     retrospective = [dict(r) for r in db.execute("""
         SELECT * FROM retrospective_catalog WHERE program_id='oprah' ORDER BY reference_date,guid
     """)]
     episodes = json.dumps(registry, indent=2, ensure_ascii=False)
     return {
+        "data/nh_panel.js": "const nhPanel = " + json.dumps(panel, indent=2) + ";\n",
         "data/newshour.js": "const newsIndex = " + json.dumps(news, indent=2) + ";\n",
         "data/oprah.js": "const oprahCatalog = " + json.dumps(retrospective, indent=2) + ";\n",
         "data/guides.js": "const guides = " + json.dumps(guide, indent=2) + ";\n",

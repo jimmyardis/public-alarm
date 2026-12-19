@@ -5,7 +5,7 @@ from pathlib import Path
 import sqlite3
 import tempfile
 
-from pipelines import census, oprah_feed, newshour_index
+from pipelines import census, oprah_feed, newshour_index, nh_panel
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -22,6 +22,7 @@ def build(destination):
                 "ontology/schema.sql", "ontology/broadcast.sql",
                 "ontology/schedule.sql", "ontology/benchmark.sql",
                 "ontology/forecast.sql", "ontology/retrospective.sql", "ontology/newshour_index.sql",
+                "ontology/nh_panel.sql",
             ):
                 conn.executescript((ROOT / name).read_text(encoding="utf-8"))
             for table, file in (("episode", "episodes"), ("program", "programs")):
@@ -36,6 +37,7 @@ def build(destination):
             ):
                 conn.executescript((ROOT / "data" / name).read_text(encoding="utf-8"))
             newshour_index.load(conn)
+            nh_panel.load(conn)
             oprah_feed.load(conn)
             census.load(conn)
             for name in ("ontology/carriage.sql", "data/carriage.sql"):

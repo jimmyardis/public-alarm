@@ -112,8 +112,24 @@ def check(browser, db, width):
     page.fill("#query", "NH-1122")
     assert page.locator("#items a").get_attribute("href").endswith("507-kk94747k1z")
     assert page.evaluate("document.documentElement.scrollWidth") <= width
+    page.get_by_text("Coverage calendar").click()
+    page.wait_for_url("**/nh_calendar.html")
+    page.locator("#calendar button").first.wait_for()
+    assert page.locator("#calendar button").count() == 261
+    assert page.locator("#calendar .reviewed").count() == 2
+    assert page.locator("#calendar button").evaluate_all(
+        "(xs) => new Set(xs.map(x => x.offsetTop + ',' + x.offsetLeft)).size") == 261
+    page.locator("#example").click()
+    assert page.locator("#detail a").count() >= 2
+    page.select_option("#panel","quarterly")
+    for y in ("1985","1988","1999"):
+        page.select_option("#year",y)
+        assert page.locator("#calendar button").count() == 20
+    page.select_option("#panel","fall-1988-pilot")
+    assert page.locator("#calendar button").count() == 5
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
     assert not errors, errors
-    print(f"{width}px verified directory, {total} comparison rows, complete export, five guides, podcast and NewsHour indexes")
+    print(f"{width}px verified directory, {total} comparison rows, complete export, five guides, podcast, NewsHour and calendar")
     page.close()
 
 
