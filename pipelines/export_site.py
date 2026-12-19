@@ -45,8 +45,17 @@ def exports(db):
     retrospective = [dict(r) for r in db.execute("""
         SELECT * FROM retrospective_catalog WHERE program_id='oprah' ORDER BY reference_date,guid
     """)]
+    y2k = {
+        "polls": [dict(r) for r in db.execute("""
+            SELECT * FROM poll_series WHERE episode_id='apa-0040' ORDER BY field_start,id
+        """)],
+        "events": [dict(r) for r in db.execute("""
+            SELECT * FROM case_timeline WHERE episode_id='apa-0040' ORDER BY event_date,id
+        """)]
+    }
     episodes = json.dumps(registry, indent=2, ensure_ascii=False)
     return {
+        "data/y2k.js": "const y2k = " + json.dumps(y2k, indent=2) + ";\n",
         "data/nh_panel.js": "const nhPanel = " + json.dumps(panel, indent=2) + ";\n",
         "data/newshour.js": "const newsIndex = " + json.dumps(news, indent=2) + ";\n",
         "data/oprah.js": "const oprahCatalog = " + json.dumps(retrospective, indent=2) + ";\n",

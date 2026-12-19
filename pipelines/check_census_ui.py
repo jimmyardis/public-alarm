@@ -128,17 +128,28 @@ def check(browser, db, width):
     page.select_option("#panel","fall-1988-pilot")
     assert page.locator("#calendar button").count() == 5
     assert page.evaluate("document.documentElement.scrollWidth") <= width
+    page.goto((census.ROOT / "y2k.html").as_uri())
+    assert page.locator("#waves tr").count() == 5
+    assert page.locator("#waves tr").last.locator("td").all_text_contents() == ["67%", "7%", "3%"]
+    assert page.locator("#events article").count() == 8
+    page.select_option("#filter","incident")
+    assert page.locator("#events article").count() == 3
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
+    with page.expect_download() as download:
+        page.locator("#download").click()
+    assert download.value.suggested_filename == "atlas-y2k.json"
+    assert len(json.loads(download.value.path().read_text())["polls"]) == 15
     assert not errors, errors
-    print(f"{width}px verified directory, {total} comparison rows, complete export, five guides, podcast, NewsHour and calendar")
+    print(f"{width}px verified directory, {total} comparison rows, complete export, five guides, podcast, NewsHour, calendar and Y2K")
     page.close()
 
 
 if __name__ == "__main__":
     with closing(sqlite3.connect(":memory:")) as db, sync_playwright() as p:
         census.load(db)
-        browser = p.chromium.launch(channel="msedge", headless=True)
-        try:
-            for width in (390, 1280):
+        for width in (390, 1280):
+            browser = p.chromium.launch(channel="msedge", headless=True)
+            try:
                 check(browser, db, width)
-        finally:
-            browser.close()
+            finally:
+                browser.close()

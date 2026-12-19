@@ -22,7 +22,7 @@ def build(destination):
                 "ontology/schema.sql", "ontology/broadcast.sql",
                 "ontology/schedule.sql", "ontology/benchmark.sql",
                 "ontology/forecast.sql", "ontology/retrospective.sql", "ontology/newshour_index.sql",
-                "ontology/nh_panel.sql",
+                "ontology/nh_panel.sql", "ontology/poll.sql",
             ):
                 conn.executescript((ROOT / name).read_text(encoding="utf-8"))
             for table, file in (("episode", "episodes"), ("program", "programs")):
@@ -33,9 +33,11 @@ def build(destination):
                     conn.executemany(f"INSERT INTO {table} ({columns}) VALUES ({values})", rows)
             for name in (
                 "broadcast_records.sql", "schedule_records.sql",
-                "newshour.sql", "missing_children.sql", "youth_crime.sql",
+                "newshour.sql", "missing_children.sql", "youth_crime.sql", "y2k.sql",
             ):
                 conn.executescript((ROOT / "data" / name).read_text(encoding="utf-8"))
+            if conn.execute("SELECT * FROM poll_violations").fetchall():
+                raise ValueError("Invalid poll base or field dates")
             newshour_index.load(conn)
             nh_panel.load(conn)
             oprah_feed.load(conn)

@@ -20,3 +20,5 @@ Distinguish reference dates in publisher retrospectives from transmission dates 
 Accept a cataloged NewsHour date when an explicit unsuffixed NH Air Date matches the catalog date and all variant identifiers share that date. Keep date conflicts, suffix-only cases and out-of-period records out of broadcast. Do not treat multiple search queries or OAI metadata records as independent corroboration. These records meet the date-documentation threshold only. No transmission is inferred from a dateCreated field by itself.
 
 Freeze one constructed week per calendar quarter across 1985-1999. Use a fixed digest ranking within each quarter and weekday to avoid selecting by archive availability. Include holidays. Treat the full 1988 weekday calendar and original fall pilot separately. Retain the AAPB OAI dateCreated as an independent field, with exact archive-ID linkage to the date index. The two discovery routes share one archive.
+
+December 19 · Retain total survey sample and question-specific base separately. Poll estimates describe shares of respondents. Scoring them against federal systems would substitute a different population and outcome.

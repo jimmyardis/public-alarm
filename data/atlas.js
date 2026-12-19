@@ -408,7 +408,7 @@ const episodes = [
     "topic": "technology",
     "status": "candidate",
     "date_precision": "year",
-    "evidence_status": "unreviewed"
+    "evidence_status": "partial"
   },
   {
     "id": "apa-0041",

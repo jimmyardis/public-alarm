@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expecting Y2K · Atlas of Public Alarm</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:28px 5%;max-width:1050px;background:#f7f4ed;color:#1f302e;font:18px/1.5 Georgia,serif}
+a{color:#00635d;text-underline-offset:3px}header,small,button,th,td,time,footer,select,label{font:14px/1.5 system-ui}
+header,footer{border-bottom:1px solid #aba99d;padding:12px 0;display:flex;flex-wrap:wrap;gap:1em;justify-content:space-between}
+h1{font-size:clamp(42px,7vw,84px);letter-spacing:-.05em;line-height:1;margin:40px 0 15px}h2{font-size:30px;margin:36px 0 8px}
+p{max-width:70ch;margin:.5em 0 1em}.lead{font-size:22px}table{width:100%;border-collapse:collapse;table-layout:fixed}
+th,td{text-align:left;border-bottom:1px solid #cbc7ba;padding:10px 5px;vertical-align:bottom;font-variant-numeric:tabular-nums}
+th{font-weight:600}th:first-child{width:25%}td span{display:block;height:7px;background:var(--ink);margin-top:7px}
+td:nth-child(2){--ink:#00675f}td:nth-child(3){--ink:#ab4726}td:nth-child(4){--ink:#604c7d}
+article{display:grid;grid-template-columns:150px 1fr;gap:16px;border-top:1px solid #cbc7ba;padding:20px 0}
+article p{margin:0 0 5px}article small{display:block;color:#565950}time{font-weight:bold;color:#974123}button,select{color:inherit;background:transparent;padding:8px;border:1px solid #827f78;cursor:pointer}
+#events{margin-top:18px}footer{border-top:2px solid #1f302e;align-items:center}
+@media(max-width:570px){article{grid-template-columns:1fr;gap:5px}td,th{font-size:12px;padding:9px 2px}th:first-child{width:27%}}
+</style>
+<header><a href="index.html">Atlas of Public Alarm</a><span>UNITED STATES &nbsp; / &nbsp; CASE 0040</span></header>
+<main>
+<h1>Expecting Y2K</h1>
+<p class="lead">As more Americans heard about the computer bug, fewer expected major trouble. By December 1999, seven in ten expected minor problems.</p>
+<p>Some computers stored years as two digits. When 99 became 00, software could read the new year as 1900. Agencies tested systems and prepared backups before the switch. What can we learn from the problems that still occurred?</p>
+<h2>Five surveys before midnight</h2>
+<p>Each bar shows the share of US adults giving that answer in a Gallup telephone survey. All bars use a 0–100% scale. Follow a date for the survey methods.</p>
+<table aria-label="Y2K survey responses by field period">
+<thead><tr><th>Field dates<br>Sample size</th><th>Heard a<br>great deal</th><th>Major issues<br>in general</th><th>Major issues<br>personally</th></tr></thead>
+<tbody id="waves"></tbody></table>
+<p><small><a id="poll">Gallup trend tables, December 22, 1999</a> · The questions measure awareness and expectations. Each wave has its own sample. Sample sizes cover the whole wave. Item bases are unverified. Small changes may reflect sampling error.</small></p>
+<h2>What changed on the ground?</h2>
+<p>The timeline distinguishes events from when reports became available. Several entries come from the same federal review.</p>
+<label>Show <select id="filter"><option value="">All events</option><option value="before">Readiness and response</option><option value="incident">Disruptions and recovery</option><option value="assessment">Assessments</option></select></label>
+<div id="events"></div>
+<h2>What remains unknown</h2>
+<p>The surveys asked about broad and personal consequences. Federal incident reports capture only a portion of what respondents could have had in mind. They cannot score those expectations. We also lack a measured media attention series and a comparison showing how systems would have performed without repairs.</p>
+</main>
+<footer><a href="case-studies/y2k.md">Research notes</a><button id="download">Download evidence · JSON</button></footer>
+<script src="data/y2k.js"></script>
+<script>
+const el = (tag,content) => {
+  const node=document.createElement(tag);
+  if (content!==undefined) node.textContent=content;
+  return node;
+};
+const link = (url,title) => {
+  const a=el('a',title);
+  a.href=url;
+  return a;
+};
+const byId = id => document.getElementById(id);
+byId('poll').href=y2k.polls[0].url;
+for (const id of new Set(y2k.polls.map(r=>r.wave_id))) {
+  const wave=y2k.polls.filter(r=>r.wave_id===id);
+  const row=el('tr'), head=el('th'), w=wave[0];
+  head.scope='row';
+  head.append(link(w.method_url,w.field_start+'–'+w.field_end.slice(-2)),el('br'),'n = '+w.sample_size);
+  row.append(head);
+  for (const item of ['awareness','general','personal']) {
+    const result=wave.find(r=>r.id==='y2k-'+item);
+    const cell=el('td',result ? result.pct+'%' : 'Unknown');
+    if(result){
+      const mark=el('span');
+      mark.style.width=result.pct+'%';
+      cell.append(mark);
+    }
+    row.append(cell);
+  }
+  byId('waves').append(row);
+}
+function render(){
+  const filter=byId('filter').value;
+  const kinds={before:['readiness','response'],incident:['disruption','recovery'],assessment:['assessment']};
+  byId('events').replaceChildren();
+  for (const e of y2k.events) {
+    if(filter && !kinds[filter].includes(e.kind)) continue;
+    const article=el('article'), detail=el('div'), meta=el('div');
+    meta.append(el('time',e.event_date),el('br'),el('small',e.kind.toUpperCase()));
+    const source=el('small');
+    source.append(link(e.url,e.publisher+' · '+e.locator),' · Published '+e.published_at);
+    detail.append(el('p',e.description),el('small',e.limitation),source);
+    article.append(meta,detail);
+    byId('events').append(article);
+  }
+}
+byId('filter').onchange=render;
+render();
+byId('download').onclick=()=>{
+  const url=URL.createObjectURL(new Blob([JSON.stringify(y2k,null,2)],{type:'application/json'}));
+  const a=link(url,'Evidence');
+  a.download='atlas-y2k.json';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+</script>
+</html>
