@@ -111,3 +111,22 @@ class CensusTest(unittest.TestCase):
         self.db.execute("UPDATE census_frame SET place_id='ftl' WHERE id='newspaper88'")
         with self.assertRaisesRegex(ValueError, 'no dated identity'):
             census.validate(self.db)
+
+    def test_radio_crosswalk_preserves_conflicts(self):
+        for panel,total in [('am-1988',16),('am-1989',15)]:
+            counts = dict(self.db.execute('''
+                SELECT result,count(*) FROM station_crosswalk WHERE id=? GROUP BY result
+            ''', (panel,)))
+            self.assertEqual(counts, {'agreement':5,'primary only':total-5})
+        self.assertEqual(self.db.execute('''
+            SELECT primary_khz,comparison_khz,primary_channel,comparison_id,result
+            FROM station_crosswalk WHERE id='am-change' AND primary_entry='WVCG'
+        ''').fetchone(), (1080,1060,None,None,'frequency conflict'))
+        self.assertEqual(self.db.execute('''
+            SELECT count(*) FROM station_crosswalk WHERE id='am-change' AND result='agreement'
+        ''').fetchone()[0], 14)
+
+    def test_comparison_requires_compatible_media(self):
+        self.db.execute("UPDATE roster_comparison SET primary_frame='fl-team88' WHERE id='am-1988'")
+        with self.assertRaisesRegex(ValueError, 'ambiguous'):
+            census.validate(self.db)

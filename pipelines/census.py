@@ -22,10 +22,17 @@ def validate(db):
             UNION SELECT comparison_frame FROM roster_comparison
         )
         SELECT f.id FROM comparison_frames c JOIN census_frame f ON f.id=c.id
-        LEFT JOIN station_listing l ON l.frame_id=f.id
+        LEFT JOIN station_observation l ON l.frame_id=f.id
         GROUP BY f.id HAVING f.design<>'roster' OR count(l.entry_key)<>f.expected
-            OR count(DISTINCT CASE WHEN l.entry_key LIKE '%-TV'
-                 THEN substr(l.entry_key,1,length(l.entry_key)-3) ELSE l.entry_key END)<>f.expected
+            OR count(DISTINCT l.callsign)<>f.expected
+            OR (f.medium='radio' AND count(l.frequency_khz)<>f.expected)
+            OR (f.medium='television' AND count(l.channel)<>f.expected)
+            OR f.medium NOT IN ('radio','television')
+        UNION ALL
+        SELECT c.id FROM roster_comparison c
+        JOIN census_frame a ON a.id=c.primary_frame
+        JOIN census_frame b ON b.id=c.comparison_frame
+        WHERE a.medium<>b.medium
     """).fetchall()
     if invalid_frames:
         raise ValueError("Incomplete or ambiguous station roster")
@@ -41,7 +48,7 @@ def validate(db):
 
 def load(db):
     for filename in ("ontology/census.sql", "data/census.sql", "data/miami_1988.sql", "data/florida_1989.sql",
-                     "data/florida_contacts.sql"):
+                     "data/florida_contacts.sql", "data/miami_radio.sql"):
         db.executescript((ROOT / filename).read_text(encoding="utf-8"))
     validate(db)
 

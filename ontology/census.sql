@@ -54,7 +54,7 @@ CREATE TABLE media_link (
 CREATE TABLE media_presence (
     outlet_id TEXT NOT NULL REFERENCES media_entity(id),
     place_id TEXT NOT NULL REFERENCES census_place(id),
-    role TEXT NOT NULL CHECK(role IN ('listed_in','published_in','licensed_to','serves','carried_in','headquartered_in')),
+    role TEXT NOT NULL CHECK(role IN ('listed_in','listed_in_market','published_in','licensed_to','serves','carried_in','headquartered_in')),
     first_year INTEGER NOT NULL,
     last_year INTEGER NOT NULL CHECK(last_year >= first_year),
     source_id TEXT NOT NULL REFERENCES census_source(id),
@@ -174,33 +174,6 @@ CREATE TABLE roster_comparison (
     interpretation TEXT NOT NULL,
     CHECK(primary_frame <> comparison_frame)
 );
-CREATE VIEW station_crosswalk AS
-WITH entries AS (
-    SELECT l.*, m.entity_id, m.resolution,
-           CASE WHEN l.entry_key LIKE '%-TV' THEN substr(l.entry_key,1,length(l.entry_key)-3)
-                ELSE l.entry_key END AS callsign
-    FROM station_listing l JOIN census_member m USING(frame_id,entry_key)
-), pairs AS (
-    SELECT c.id, a.entry_key AS primary_entry, a.channel AS primary_channel,
-           b.entry_key AS comparison_entry, b.channel AS comparison_channel,
-           a.entity_id AS primary_id, b.entity_id AS comparison_id,
-           a.description AS primary_description, b.description AS comparison_description
-    FROM roster_comparison c JOIN entries a ON a.frame_id=c.primary_frame
-    LEFT JOIN entries b ON b.frame_id=c.comparison_frame AND b.callsign=a.callsign
-    UNION ALL
-    SELECT c.id, NULL, NULL, b.entry_key, b.channel, NULL, b.entity_id, NULL, b.description
-    FROM roster_comparison c JOIN entries b ON b.frame_id=c.comparison_frame
-    WHERE NOT EXISTS (SELECT 1 FROM entries a
-                      WHERE a.frame_id=c.primary_frame AND a.callsign=b.callsign)
-)
-SELECT *, CASE WHEN primary_entry IS NULL THEN 'comparison only'
-               WHEN comparison_entry IS NULL THEN 'primary only'
-               WHEN primary_channel<>comparison_channel THEN 'channel conflict'
-               WHEN primary_id IS NULL OR comparison_id IS NULL THEN 'unresolved'
-               WHEN primary_id<>comparison_id THEN 'identity conflict'
-               ELSE 'agreement' END AS result
-FROM pairs;
-
 -- Multiple names can share a printed contact. Keep page order independent of identity.
 CREATE TABLE directory_section (
     source_id TEXT PRIMARY KEY NOT NULL REFERENCES census_source(id),
@@ -265,3 +238,39 @@ WHERE f.expected IS NOT f.listed
 UNION ALL
 SELECT i.frame_id,'wrong directory source' FROM directory_item i
 JOIN census_frame f ON f.id=i.frame_id WHERE i.source_id<>f.source_id;
+
+CREATE VIEW station_observation AS
+SELECT frame_id,entry_key,channel,description,NULL AS frequency_khz,
+       CASE WHEN entry_key LIKE '%-TV' THEN substr(entry_key,1,length(entry_key)-3)
+            ELSE entry_key END AS callsign
+FROM station_listing
+UNION ALL
+SELECT frame_id,entry_key,NULL,descriptor,frequency_khz,entry_key
+FROM directory_item WHERE frequency_khz IS NOT NULL;
+
+CREATE VIEW station_crosswalk AS
+WITH entries AS (
+    SELECT l.*, m.entity_id, m.resolution
+    FROM station_observation l JOIN census_member m USING(frame_id,entry_key)
+), pairs AS (
+    SELECT c.id, a.entry_key AS primary_entry, a.channel AS primary_channel,
+           b.entry_key AS comparison_entry, b.channel AS comparison_channel,
+           a.entity_id AS primary_id, b.entity_id AS comparison_id,
+           a.description AS primary_description, b.description AS comparison_description,
+           a.frequency_khz AS primary_khz, b.frequency_khz AS comparison_khz
+    FROM roster_comparison c JOIN entries a ON a.frame_id=c.primary_frame
+    LEFT JOIN entries b ON b.frame_id=c.comparison_frame AND b.callsign=a.callsign
+    UNION ALL
+    SELECT c.id, NULL, NULL, b.entry_key, b.channel, NULL, b.entity_id, NULL, b.description, NULL, b.frequency_khz
+    FROM roster_comparison c JOIN entries b ON b.frame_id=c.comparison_frame
+    WHERE NOT EXISTS (SELECT 1 FROM entries a
+                      WHERE a.frame_id=c.primary_frame AND a.callsign=b.callsign)
+)
+SELECT *, CASE WHEN primary_entry IS NULL THEN 'comparison only'
+               WHEN comparison_entry IS NULL THEN 'primary only'
+               WHEN primary_channel<>comparison_channel THEN 'channel conflict'
+               WHEN primary_khz<>comparison_khz THEN 'frequency conflict'
+               WHEN primary_id IS NULL OR comparison_id IS NULL THEN 'unresolved'
+               WHEN primary_id<>comparison_id THEN 'identity conflict'
+               ELSE 'agreement' END AS result
+FROM pairs;

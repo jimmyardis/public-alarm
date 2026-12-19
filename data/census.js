@@ -2,6 +2,36 @@ const census = {
   "schema_version": 1,
   "census_source": [
     {
+      "id": "am88",
+      "title": "American Radio, Winter 1988",
+      "url": "https://www.worldradiohistory.com/Archive-Duncan-American-Radio/Duncan-1988-Winter.pdf#page=59",
+      "published": "1988",
+      "retrieved": "2026-12-19",
+      "locator": "Miami AM Stations block, WAQI through WWNN. Indexed text, page image pending.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "am89",
+      "title": "American Radio, Winter 1989",
+      "url": "https://www.worldradiohistory.com/Archive-Duncan-American-Radio/Duncan-1989-Winter.pdf#page=58",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Miami AM Stations block, WAQI through WWNN. Indexed text, page image pending.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
+      "id": "am89-summer",
+      "title": "American Radio, Summer 1989",
+      "url": "https://www.worldradiohistory.com/Archive-Duncan-American-Radio/Duncan-1989-Summer.pdf#page=61",
+      "published": "1989",
+      "retrieved": "2026-12-19",
+      "locator": "Miami Other Rated Stations, WVCG, Coral Gables, 1080. Indexed text.",
+      "source_type": "trade",
+      "rights": "Metadata and links only"
+    },
+    {
       "id": "aug",
       "title": "Broadcasting, CBS purchases WCIX",
       "url": "https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1988/BC-1988-08-15.pdf#page=65",
@@ -447,6 +477,13 @@ const census = {
       "source_id": "press88"
     },
     {
+      "id": "waqi",
+      "label": "WAQI",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
+    },
+    {
       "id": "wbfs",
       "label": "WBFS-TV",
       "kind": "outlet",
@@ -461,11 +498,25 @@ const census = {
       "source_id": "aug"
     },
     {
+      "id": "wcmq",
+      "label": "WCMQ",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
+    },
+    {
       "id": "wdzl",
       "label": "WDZL",
       "kind": "outlet",
       "medium": "television",
       "source_id": "fact88"
+    },
+    {
+      "id": "wftl",
+      "label": "WFTL",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
     },
     {
       "id": "whft",
@@ -489,6 +540,13 @@ const census = {
       "source_id": "radio88"
     },
     {
+      "id": "wkat",
+      "label": "WKAT",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
+    },
+    {
       "id": "wltv",
       "label": "WLTV",
       "kind": "outlet",
@@ -496,11 +554,25 @@ const census = {
       "source_id": "fact88"
     },
     {
+      "id": "wmbm",
+      "label": "WMBM",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
+    },
+    {
       "id": "wnws",
       "label": "WNWS",
       "kind": "outlet",
       "medium": "radio",
       "source_id": "radio88"
+    },
+    {
+      "id": "wocn",
+      "label": "WOCN",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
     },
     {
       "id": "wpbf",
@@ -545,11 +617,32 @@ const census = {
       "source_id": "radio88"
     },
     {
+      "id": "wrbd",
+      "label": "WRBD",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
+    },
+    {
+      "id": "wrhc",
+      "label": "WRHC",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
+    },
+    {
       "id": "wscv",
       "label": "WSCV",
       "kind": "outlet",
       "medium": "television",
       "source_id": "fact88"
+    },
+    {
+      "id": "wsua",
+      "label": "WSUA",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
     },
     {
       "id": "wsvn",
@@ -564,9 +657,293 @@ const census = {
       "kind": "outlet",
       "medium": "television",
       "source_id": "aug"
+    },
+    {
+      "id": "wvcg",
+      "label": "WVCG",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
+    },
+    {
+      "id": "wwnn",
+      "label": "WWNN",
+      "kind": "outlet",
+      "medium": "radio",
+      "source_id": "am88"
     }
   ],
   "media_identity": [
+    {
+      "id": "am88-waqi",
+      "entity_id": "waqi",
+      "scheme": "call sign",
+      "identifier": "WAQI",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wcmq",
+      "entity_id": "wcmq",
+      "scheme": "call sign",
+      "identifier": "WCMQ",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wftl",
+      "entity_id": "wftl",
+      "scheme": "call sign",
+      "identifier": "WFTL",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-winz",
+      "entity_id": "winz",
+      "scheme": "call sign",
+      "identifier": "WINZ",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wiod",
+      "entity_id": "wiod",
+      "scheme": "call sign",
+      "identifier": "WIOD",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wkat",
+      "entity_id": "wkat",
+      "scheme": "call sign",
+      "identifier": "WKAT",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wmbm",
+      "entity_id": "wmbm",
+      "scheme": "call sign",
+      "identifier": "WMBM",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wnws",
+      "entity_id": "wnws",
+      "scheme": "call sign",
+      "identifier": "WNWS",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wocn",
+      "entity_id": "wocn",
+      "scheme": "call sign",
+      "identifier": "WOCN",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wqam",
+      "entity_id": "wqam",
+      "scheme": "call sign",
+      "identifier": "WQAM",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wqba",
+      "entity_id": "wqba",
+      "scheme": "call sign",
+      "identifier": "WQBA",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wrbd",
+      "entity_id": "wrbd",
+      "scheme": "call sign",
+      "identifier": "WRBD",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wrhc",
+      "entity_id": "wrhc",
+      "scheme": "call sign",
+      "identifier": "WRHC",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wsua",
+      "entity_id": "wsua",
+      "scheme": "call sign",
+      "identifier": "WSUA",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wvcg",
+      "entity_id": "wvcg",
+      "scheme": "call sign",
+      "identifier": "WVCG",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am88-wwnn",
+      "entity_id": "wwnn",
+      "scheme": "call sign",
+      "identifier": "WWNN",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88"
+    },
+    {
+      "id": "am89-waqi",
+      "entity_id": "waqi",
+      "scheme": "call sign",
+      "identifier": "WAQI",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wcmq",
+      "entity_id": "wcmq",
+      "scheme": "call sign",
+      "identifier": "WCMQ",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wftl",
+      "entity_id": "wftl",
+      "scheme": "call sign",
+      "identifier": "WFTL",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-winz",
+      "entity_id": "winz",
+      "scheme": "call sign",
+      "identifier": "WINZ",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wiod",
+      "entity_id": "wiod",
+      "scheme": "call sign",
+      "identifier": "WIOD",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wkat",
+      "entity_id": "wkat",
+      "scheme": "call sign",
+      "identifier": "WKAT",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wmbm",
+      "entity_id": "wmbm",
+      "scheme": "call sign",
+      "identifier": "WMBM",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wnws",
+      "entity_id": "wnws",
+      "scheme": "call sign",
+      "identifier": "WNWS",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wocn",
+      "entity_id": "wocn",
+      "scheme": "call sign",
+      "identifier": "WOCN",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wqam",
+      "entity_id": "wqam",
+      "scheme": "call sign",
+      "identifier": "WQAM",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wqba",
+      "entity_id": "wqba",
+      "scheme": "call sign",
+      "identifier": "WQBA",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wrhc",
+      "entity_id": "wrhc",
+      "scheme": "call sign",
+      "identifier": "WRHC",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wsua",
+      "entity_id": "wsua",
+      "scheme": "call sign",
+      "identifier": "WSUA",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
+    {
+      "id": "am89-wwnn",
+      "entity_id": "wwnn",
+      "scheme": "call sign",
+      "identifier": "WWNN",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89"
+    },
     {
       "id": "ap-88",
       "entity_id": "ap",
@@ -1697,9 +2074,27 @@ const census = {
       "status": "documented"
     },
     {
+      "outlet_id": "waqi",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "waqi",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "wbfs",
       "place_id": "mia",
-      "role": "serves",
+      "role": "listed_in_market",
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "fact88",
@@ -1733,18 +2128,54 @@ const census = {
       "status": "provisional"
     },
     {
+      "outlet_id": "wcmq",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wcmq",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "wdzl",
       "place_id": "mia",
-      "role": "serves",
+      "role": "listed_in_market",
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "fact88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wftl",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wftl",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
       "status": "documented"
     },
     {
       "outlet_id": "whft",
       "place_id": "mia",
-      "role": "serves",
+      "role": "listed_in_market",
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "fact88",
@@ -1769,6 +2200,24 @@ const census = {
       "status": "documented"
     },
     {
+      "outlet_id": "winz",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "winz",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "wiod",
       "place_id": "fl",
       "role": "listed_in",
@@ -1784,6 +2233,42 @@ const census = {
       "first_year": 1989,
       "last_year": 1989,
       "source_id": "radio89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wiod",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wiod",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wkat",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wkat",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
       "status": "documented"
     },
     {
@@ -1798,10 +2283,28 @@ const census = {
     {
       "outlet_id": "wltv",
       "place_id": "mia",
-      "role": "serves",
+      "role": "listed_in_market",
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "fact88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wmbm",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wmbm",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
       "status": "documented"
     },
     {
@@ -1820,6 +2323,42 @@ const census = {
       "first_year": 1989,
       "last_year": 1989,
       "source_id": "radio89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wnws",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wnws",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wocn",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wocn",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
       "status": "documented"
     },
     {
@@ -1852,7 +2391,7 @@ const census = {
     {
       "outlet_id": "wplg",
       "place_id": "mia",
-      "role": "serves",
+      "role": "listed_in_market",
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "fact88",
@@ -1904,6 +2443,24 @@ const census = {
       "status": "documented"
     },
     {
+      "outlet_id": "wqam",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wqam",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "wqba",
       "place_id": "fl",
       "role": "listed_in",
@@ -1919,6 +2476,51 @@ const census = {
       "first_year": 1989,
       "last_year": 1989,
       "source_id": "radio89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wqba",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wqba",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wrbd",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wrhc",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wrhc",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
       "status": "documented"
     },
     {
@@ -1942,13 +2544,31 @@ const census = {
     {
       "outlet_id": "wscv",
       "place_id": "mia",
-      "role": "serves",
+      "role": "listed_in_market",
       "first_year": 1988,
       "last_year": 1988,
       "source_id": "fact88",
       "status": "documented"
     },
     {
+      "outlet_id": "wsua",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wsua",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
+      "status": "documented"
+    },
+    {
       "outlet_id": "wsvn",
       "place_id": "mia",
       "role": "serves",
@@ -2001,6 +2621,33 @@ const census = {
       "last_year": 1989,
       "source_id": "retro",
       "status": "provisional"
+    },
+    {
+      "outlet_id": "wvcg",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wwnn",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1988,
+      "last_year": 1988,
+      "source_id": "am88",
+      "status": "documented"
+    },
+    {
+      "outlet_id": "wwnn",
+      "place_id": "mia",
+      "role": "listed_in_market",
+      "first_year": 1989,
+      "last_year": 1989,
+      "source_id": "am89",
+      "status": "documented"
     }
   ],
   "census_coverage": [
@@ -2051,6 +2698,38 @@ const census = {
       "matched": 9,
       "distinct_entities": 9,
       "resolution_share": 1.0
+    },
+    {
+      "id": "mia-am88",
+      "label": "Miami AM directory",
+      "place_id": "mia",
+      "snapshot": "1988",
+      "medium": "radio",
+      "unit": "outlet",
+      "design": "roster",
+      "expected": 16,
+      "scope": "Winter supplement, AM Stations block only. Excludes the separate ratings tables, FM and any unlisted AM outlets.",
+      "source_id": "am88",
+      "listed": 16,
+      "matched": 16,
+      "distinct_entities": 16,
+      "resolution_share": 1.0
+    },
+    {
+      "id": "mia-am89",
+      "label": "Miami AM directory",
+      "place_id": "mia",
+      "snapshot": "1989",
+      "medium": "radio",
+      "unit": "outlet",
+      "design": "roster",
+      "expected": 15,
+      "scope": "Winter supplement, same block. The separate ratings table includes additional names. A missing listing cannot date a closure.",
+      "source_id": "am89",
+      "listed": 15,
+      "matched": 14,
+      "distinct_entities": 14,
+      "resolution_share": 0.9333333333333333
     },
     {
       "id": "mia-fact88",
@@ -2396,6 +3075,223 @@ const census = {
       "source_id": "dolphins89"
     },
     {
+      "frame_id": "mia-am88",
+      "entry_key": "WAQI",
+      "entity_id": "waqi",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WCMQ",
+      "entity_id": "wcmq",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WFTL",
+      "entity_id": "wftl",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WINZ",
+      "entity_id": "winz",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WIOD",
+      "entity_id": "wiod",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WKAT",
+      "entity_id": "wkat",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WMBM",
+      "entity_id": "wmbm",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WNWS",
+      "entity_id": "wnws",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WOCN",
+      "entity_id": "wocn",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WQAM",
+      "entity_id": "wqam",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WQBA",
+      "entity_id": "wqba",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WRBD",
+      "entity_id": "wrbd",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WRHC",
+      "entity_id": "wrhc",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WSUA",
+      "entity_id": "wsua",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WVCG",
+      "entity_id": "wvcg",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am88",
+      "entry_key": "WWNN",
+      "entity_id": "wwnn",
+      "resolution": "matched",
+      "source_id": "am88"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WAQI",
+      "entity_id": "waqi",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WCMQ",
+      "entity_id": "wcmq",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WFTL",
+      "entity_id": "wftl",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WINZ",
+      "entity_id": "winz",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WIOD",
+      "entity_id": "wiod",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WKAT",
+      "entity_id": "wkat",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WMBM",
+      "entity_id": "wmbm",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WNWS",
+      "entity_id": "wnws",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WOCN",
+      "entity_id": "wocn",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WQAM",
+      "entity_id": "wqam",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WQBA",
+      "entity_id": "wqba",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WRHC",
+      "entity_id": "wrhc",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WSUA",
+      "entity_id": "wsua",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WVCG",
+      "entity_id": null,
+      "resolution": "disputed",
+      "source_id": "am89"
+    },
+    {
+      "frame_id": "mia-am89",
+      "entry_key": "WWNN",
+      "entity_id": "wwnn",
+      "resolution": "matched",
+      "source_id": "am89"
+    },
+    {
       "frame_id": "mia-fact88",
       "entry_key": "WBFS-TV",
       "entity_id": "wbfs",
@@ -2734,6 +3630,16 @@ const census = {
   ],
   "directory_section": [
     {
+      "source_id": "am88",
+      "heading": "AM Stations",
+      "row_count": 16
+    },
+    {
+      "source_id": "am89",
+      "heading": "AM Stations",
+      "row_count": 15
+    },
+    {
       "source_id": "press88",
       "heading": "News Organizations",
       "row_count": 9
@@ -2755,6 +3661,285 @@ const census = {
     }
   ],
   "directory_item": [
+    {
+      "source_id": "am88",
+      "row_no": 1,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WAQI",
+      "descriptor": "Spanish news/talk",
+      "frequency_khz": 710
+    },
+    {
+      "source_id": "am88",
+      "row_no": 2,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WCMQ",
+      "descriptor": "Spanish MOR",
+      "frequency_khz": 1210
+    },
+    {
+      "source_id": "am88",
+      "row_no": 3,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WINZ",
+      "descriptor": "News/talk",
+      "frequency_khz": 940
+    },
+    {
+      "source_id": "am88",
+      "row_no": 4,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WIOD",
+      "descriptor": "Talk",
+      "frequency_khz": 610
+    },
+    {
+      "source_id": "am88",
+      "row_no": 5,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WKAT",
+      "descriptor": "Oldies",
+      "frequency_khz": 1360
+    },
+    {
+      "source_id": "am88",
+      "row_no": 6,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WMBM",
+      "descriptor": "Gospel",
+      "frequency_khz": 1490
+    },
+    {
+      "source_id": "am88",
+      "row_no": 7,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WNWS",
+      "descriptor": "Talk/news",
+      "frequency_khz": 790
+    },
+    {
+      "source_id": "am88",
+      "row_no": 8,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WOCN",
+      "descriptor": "Spanish news/talk",
+      "frequency_khz": 1450
+    },
+    {
+      "source_id": "am88",
+      "row_no": 9,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WQAM",
+      "descriptor": "Country",
+      "frequency_khz": 560
+    },
+    {
+      "source_id": "am88",
+      "row_no": 10,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WQBA",
+      "descriptor": "Spanish news/talk",
+      "frequency_khz": 1140
+    },
+    {
+      "source_id": "am88",
+      "row_no": 11,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WRBD",
+      "descriptor": "Black",
+      "frequency_khz": 1470
+    },
+    {
+      "source_id": "am88",
+      "row_no": 12,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WRHC",
+      "descriptor": "Spanish news/talk",
+      "frequency_khz": 1550
+    },
+    {
+      "source_id": "am88",
+      "row_no": 13,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WSUA",
+      "descriptor": "Spanish AC",
+      "frequency_khz": 1260
+    },
+    {
+      "source_id": "am88",
+      "row_no": 14,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WVCG",
+      "descriptor": "Religion",
+      "frequency_khz": 1080
+    },
+    {
+      "source_id": "am88",
+      "row_no": 15,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WFTL",
+      "descriptor": "Nostalgia",
+      "frequency_khz": 1400
+    },
+    {
+      "source_id": "am88",
+      "row_no": 16,
+      "position": 1,
+      "frame_id": "mia-am88",
+      "entry_key": "WWNN",
+      "descriptor": "Talk",
+      "frequency_khz": 980
+    },
+    {
+      "source_id": "am89",
+      "row_no": 1,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WAQI",
+      "descriptor": "News/talk (first word unclear)",
+      "frequency_khz": 710
+    },
+    {
+      "source_id": "am89",
+      "row_no": 2,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WCMQ",
+      "descriptor": "Hispanic MOR",
+      "frequency_khz": 1210
+    },
+    {
+      "source_id": "am89",
+      "row_no": 3,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WINZ",
+      "descriptor": "News/talk",
+      "frequency_khz": 940
+    },
+    {
+      "source_id": "am89",
+      "row_no": 4,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WIOD",
+      "descriptor": "Talk",
+      "frequency_khz": 610
+    },
+    {
+      "source_id": "am89",
+      "row_no": 5,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WFTL",
+      "descriptor": "Nostalgia",
+      "frequency_khz": 1400
+    },
+    {
+      "source_id": "am89",
+      "row_no": 6,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WKAT",
+      "descriptor": "Ethnic/barter",
+      "frequency_khz": 1360
+    },
+    {
+      "source_id": "am89",
+      "row_no": 7,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WMBM",
+      "descriptor": "Gospel",
+      "frequency_khz": 1490
+    },
+    {
+      "source_id": "am89",
+      "row_no": 8,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WNWS",
+      "descriptor": "Talk/news",
+      "frequency_khz": 790
+    },
+    {
+      "source_id": "am89",
+      "row_no": 9,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WOCN",
+      "descriptor": "Hispanic",
+      "frequency_khz": 1450
+    },
+    {
+      "source_id": "am89",
+      "row_no": 10,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WQAM",
+      "descriptor": "Country",
+      "frequency_khz": 560
+    },
+    {
+      "source_id": "am89",
+      "row_no": 11,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WQBA",
+      "descriptor": "Hispanic",
+      "frequency_khz": 1140
+    },
+    {
+      "source_id": "am89",
+      "row_no": 12,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WRHC",
+      "descriptor": "Hispanic",
+      "frequency_khz": 1550
+    },
+    {
+      "source_id": "am89",
+      "row_no": 13,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WSUA",
+      "descriptor": "Hispanic",
+      "frequency_khz": 1260
+    },
+    {
+      "source_id": "am89",
+      "row_no": 14,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WVCG",
+      "descriptor": "Unclear",
+      "frequency_khz": 1060
+    },
+    {
+      "source_id": "am89",
+      "row_no": 15,
+      "position": 1,
+      "frame_id": "mia-am89",
+      "entry_key": "WWNN",
+      "descriptor": "Talk",
+      "frequency_khz": 980
+    },
     {
       "source_id": "press88",
       "row_no": 1,
@@ -3046,6 +4231,13 @@ const census = {
   ],
   "directory_dispute": [
     {
+      "frame_id": "mia-am89",
+      "entry_key": "WVCG",
+      "candidate_id": "wvcg",
+      "source_id": "am89-summer",
+      "reason": "Winter text reads 1060. Summer lists 1080, consistent with winter 1988. Check for OCR error before resolving."
+    },
+    {
       "frame_id": "newspaper88",
       "entry_key": "Evening Times",
       "candidate_id": "timespb",
@@ -3188,6 +4380,70 @@ const census = {
       "partial": 0,
       "negative": 0,
       "unknown": 9
+    },
+    {
+      "frame_id": "mia-am88",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 16
+    },
+    {
+      "frame_id": "mia-am88",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 16
+    },
+    {
+      "frame_id": "mia-am88",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 16
+    },
+    {
+      "frame_id": "mia-am88",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 16
+    },
+    {
+      "frame_id": "mia-am89",
+      "stage": "access",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 15
+    },
+    {
+      "frame_id": "mia-am89",
+      "stage": "acquisition",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 15
+    },
+    {
+      "frame_id": "mia-am89",
+      "stage": "review",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 15
+    },
+    {
+      "frame_id": "mia-am89",
+      "stage": "survival",
+      "complete": 0,
+      "partial": 0,
+      "negative": 0,
+      "unknown": 15
     },
     {
       "frame_id": "mia-fact88",
@@ -3702,6 +4958,24 @@ const census = {
   ],
   "roster_comparison": [
     {
+      "id": "am-1988",
+      "primary_frame": "mia-am88",
+      "comparison_frame": "radio88",
+      "interpretation": "Five team entries match. The remaining eleven include gospel and Spanish news/talk listings. The directory covers a broader range of formats."
+    },
+    {
+      "id": "am-1989",
+      "primary_frame": "mia-am89",
+      "comparison_frame": "radio89",
+      "interpretation": "The same five team entries recur. An unresolved WVCG frequency remains in the directory denominator."
+    },
+    {
+      "id": "am-change",
+      "primary_frame": "mia-am88",
+      "comparison_frame": "mia-am89",
+      "interpretation": "Successive winter editions. WRBD disappears from this block. WVCG requires inspection of the scan. A changed format label can reflect editorial coding."
+    },
+    {
       "id": "miami-1988",
       "primary_frame": "mia-fact88",
       "comparison_frame": "fl-team88",
@@ -3716,16 +4990,662 @@ const census = {
   ],
   "station_crosswalk": [
     {
-      "id": "miami-1988",
-      "primary_entry": null,
+      "id": "am-1988",
+      "primary_entry": "WAQI",
       "primary_channel": null,
-      "comparison_entry": "WPTV-TV",
-      "comparison_channel": 5,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "waqi",
+      "comparison_id": null,
+      "primary_description": "Spanish news/talk",
+      "comparison_description": null,
+      "primary_khz": 710,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WCMQ",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wcmq",
+      "comparison_id": null,
+      "primary_description": "Spanish MOR",
+      "comparison_description": null,
+      "primary_khz": 1210,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WFTL",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wftl",
+      "comparison_id": null,
+      "primary_description": "Nostalgia",
+      "comparison_description": null,
+      "primary_khz": 1400,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WINZ",
+      "primary_channel": null,
+      "comparison_entry": "WINZ",
+      "comparison_channel": null,
+      "primary_id": "winz",
+      "comparison_id": "winz",
+      "primary_description": "News/talk",
+      "comparison_description": "Radio Stations",
+      "primary_khz": 940,
+      "comparison_khz": 940,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WIOD",
+      "primary_channel": null,
+      "comparison_entry": "WIOD",
+      "comparison_channel": null,
+      "primary_id": "wiod",
+      "comparison_id": "wiod",
+      "primary_description": "Talk",
+      "comparison_description": "Flagship",
+      "primary_khz": 610,
+      "comparison_khz": 610,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WKAT",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wkat",
+      "comparison_id": null,
+      "primary_description": "Oldies",
+      "comparison_description": null,
+      "primary_khz": 1360,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WMBM",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wmbm",
+      "comparison_id": null,
+      "primary_description": "Gospel",
+      "comparison_description": null,
+      "primary_khz": 1490,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WNWS",
+      "primary_channel": null,
+      "comparison_entry": "WNWS",
+      "comparison_channel": null,
+      "primary_id": "wnws",
+      "comparison_id": "wnws",
+      "primary_description": "Talk/news",
+      "comparison_description": "Radio Stations",
+      "primary_khz": 790,
+      "comparison_khz": 790,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WOCN",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wocn",
+      "comparison_id": null,
+      "primary_description": "Spanish news/talk",
+      "comparison_description": null,
+      "primary_khz": 1450,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WQAM",
+      "primary_channel": null,
+      "comparison_entry": "WQAM",
+      "comparison_channel": null,
+      "primary_id": "wqam",
+      "comparison_id": "wqam",
+      "primary_description": "Country",
+      "comparison_description": "Radio Stations",
+      "primary_khz": 560,
+      "comparison_khz": 560,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WQBA",
+      "primary_channel": null,
+      "comparison_entry": "WQBA",
+      "comparison_channel": null,
+      "primary_id": "wqba",
+      "comparison_id": "wqba",
+      "primary_description": "Spanish news/talk",
+      "comparison_description": "Flagship, Spanish",
+      "primary_khz": 1140,
+      "comparison_khz": 1140,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WRBD",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wrbd",
+      "comparison_id": null,
+      "primary_description": "Black",
+      "comparison_description": null,
+      "primary_khz": 1470,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WRHC",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wrhc",
+      "comparison_id": null,
+      "primary_description": "Spanish news/talk",
+      "comparison_description": null,
+      "primary_khz": 1550,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WSUA",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wsua",
+      "comparison_id": null,
+      "primary_description": "Spanish AC",
+      "comparison_description": null,
+      "primary_khz": 1260,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WVCG",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wvcg",
+      "comparison_id": null,
+      "primary_description": "Religion",
+      "comparison_description": null,
+      "primary_khz": 1080,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1988",
+      "primary_entry": "WWNN",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wwnn",
+      "comparison_id": null,
+      "primary_description": "Talk",
+      "comparison_description": null,
+      "primary_khz": 980,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WAQI",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "waqi",
+      "comparison_id": null,
+      "primary_description": "News/talk (first word unclear)",
+      "comparison_description": null,
+      "primary_khz": 710,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WCMQ",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wcmq",
+      "comparison_id": null,
+      "primary_description": "Hispanic MOR",
+      "comparison_description": null,
+      "primary_khz": 1210,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WFTL",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wftl",
+      "comparison_id": null,
+      "primary_description": "Nostalgia",
+      "comparison_description": null,
+      "primary_khz": 1400,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WINZ",
+      "primary_channel": null,
+      "comparison_entry": "WINZ",
+      "comparison_channel": null,
+      "primary_id": "winz",
+      "comparison_id": "winz",
+      "primary_description": "News/talk",
+      "comparison_description": "Radio Stations",
+      "primary_khz": 940,
+      "comparison_khz": 940,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WIOD",
+      "primary_channel": null,
+      "comparison_entry": "WIOD",
+      "comparison_channel": null,
+      "primary_id": "wiod",
+      "comparison_id": "wiod",
+      "primary_description": "Talk",
+      "comparison_description": "Flagship",
+      "primary_khz": 610,
+      "comparison_khz": 610,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WKAT",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wkat",
+      "comparison_id": null,
+      "primary_description": "Ethnic/barter",
+      "comparison_description": null,
+      "primary_khz": 1360,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WMBM",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wmbm",
+      "comparison_id": null,
+      "primary_description": "Gospel",
+      "comparison_description": null,
+      "primary_khz": 1490,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WNWS",
+      "primary_channel": null,
+      "comparison_entry": "WNWS",
+      "comparison_channel": null,
+      "primary_id": "wnws",
+      "comparison_id": "wnws",
+      "primary_description": "Talk/news",
+      "comparison_description": "Radio Stations",
+      "primary_khz": 790,
+      "comparison_khz": 790,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WOCN",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wocn",
+      "comparison_id": null,
+      "primary_description": "Hispanic",
+      "comparison_description": null,
+      "primary_khz": 1450,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WQAM",
+      "primary_channel": null,
+      "comparison_entry": "WQAM",
+      "comparison_channel": null,
+      "primary_id": "wqam",
+      "comparison_id": "wqam",
+      "primary_description": "Country",
+      "comparison_description": "Radio Stations",
+      "primary_khz": 560,
+      "comparison_khz": 560,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WQBA",
+      "primary_channel": null,
+      "comparison_entry": "WQBA",
+      "comparison_channel": null,
+      "primary_id": "wqba",
+      "comparison_id": "wqba",
+      "primary_description": "Hispanic",
+      "comparison_description": "Flagship, Spanish",
+      "primary_khz": 1140,
+      "comparison_khz": 1140,
+      "result": "agreement"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WRHC",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wrhc",
+      "comparison_id": null,
+      "primary_description": "Hispanic",
+      "comparison_description": null,
+      "primary_khz": 1550,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WSUA",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wsua",
+      "comparison_id": null,
+      "primary_description": "Hispanic",
+      "comparison_description": null,
+      "primary_khz": 1260,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WVCG",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
       "primary_id": null,
-      "comparison_id": "wptv",
-      "primary_description": null,
-      "comparison_description": "NBC, Palm Beach",
-      "result": "comparison only"
+      "comparison_id": null,
+      "primary_description": "Unclear",
+      "comparison_description": null,
+      "primary_khz": 1060,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-1989",
+      "primary_entry": "WWNN",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wwnn",
+      "comparison_id": null,
+      "primary_description": "Talk",
+      "comparison_description": null,
+      "primary_khz": 980,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WAQI",
+      "primary_channel": null,
+      "comparison_entry": "WAQI",
+      "comparison_channel": null,
+      "primary_id": "waqi",
+      "comparison_id": "waqi",
+      "primary_description": "Spanish news/talk",
+      "comparison_description": "News/talk (first word unclear)",
+      "primary_khz": 710,
+      "comparison_khz": 710,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WCMQ",
+      "primary_channel": null,
+      "comparison_entry": "WCMQ",
+      "comparison_channel": null,
+      "primary_id": "wcmq",
+      "comparison_id": "wcmq",
+      "primary_description": "Spanish MOR",
+      "comparison_description": "Hispanic MOR",
+      "primary_khz": 1210,
+      "comparison_khz": 1210,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WFTL",
+      "primary_channel": null,
+      "comparison_entry": "WFTL",
+      "comparison_channel": null,
+      "primary_id": "wftl",
+      "comparison_id": "wftl",
+      "primary_description": "Nostalgia",
+      "comparison_description": "Nostalgia",
+      "primary_khz": 1400,
+      "comparison_khz": 1400,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WINZ",
+      "primary_channel": null,
+      "comparison_entry": "WINZ",
+      "comparison_channel": null,
+      "primary_id": "winz",
+      "comparison_id": "winz",
+      "primary_description": "News/talk",
+      "comparison_description": "News/talk",
+      "primary_khz": 940,
+      "comparison_khz": 940,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WIOD",
+      "primary_channel": null,
+      "comparison_entry": "WIOD",
+      "comparison_channel": null,
+      "primary_id": "wiod",
+      "comparison_id": "wiod",
+      "primary_description": "Talk",
+      "comparison_description": "Talk",
+      "primary_khz": 610,
+      "comparison_khz": 610,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WKAT",
+      "primary_channel": null,
+      "comparison_entry": "WKAT",
+      "comparison_channel": null,
+      "primary_id": "wkat",
+      "comparison_id": "wkat",
+      "primary_description": "Oldies",
+      "comparison_description": "Ethnic/barter",
+      "primary_khz": 1360,
+      "comparison_khz": 1360,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WMBM",
+      "primary_channel": null,
+      "comparison_entry": "WMBM",
+      "comparison_channel": null,
+      "primary_id": "wmbm",
+      "comparison_id": "wmbm",
+      "primary_description": "Gospel",
+      "comparison_description": "Gospel",
+      "primary_khz": 1490,
+      "comparison_khz": 1490,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WNWS",
+      "primary_channel": null,
+      "comparison_entry": "WNWS",
+      "comparison_channel": null,
+      "primary_id": "wnws",
+      "comparison_id": "wnws",
+      "primary_description": "Talk/news",
+      "comparison_description": "Talk/news",
+      "primary_khz": 790,
+      "comparison_khz": 790,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WOCN",
+      "primary_channel": null,
+      "comparison_entry": "WOCN",
+      "comparison_channel": null,
+      "primary_id": "wocn",
+      "comparison_id": "wocn",
+      "primary_description": "Spanish news/talk",
+      "comparison_description": "Hispanic",
+      "primary_khz": 1450,
+      "comparison_khz": 1450,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WQAM",
+      "primary_channel": null,
+      "comparison_entry": "WQAM",
+      "comparison_channel": null,
+      "primary_id": "wqam",
+      "comparison_id": "wqam",
+      "primary_description": "Country",
+      "comparison_description": "Country",
+      "primary_khz": 560,
+      "comparison_khz": 560,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WQBA",
+      "primary_channel": null,
+      "comparison_entry": "WQBA",
+      "comparison_channel": null,
+      "primary_id": "wqba",
+      "comparison_id": "wqba",
+      "primary_description": "Spanish news/talk",
+      "comparison_description": "Hispanic",
+      "primary_khz": 1140,
+      "comparison_khz": 1140,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WRBD",
+      "primary_channel": null,
+      "comparison_entry": null,
+      "comparison_channel": null,
+      "primary_id": "wrbd",
+      "comparison_id": null,
+      "primary_description": "Black",
+      "comparison_description": null,
+      "primary_khz": 1470,
+      "comparison_khz": null,
+      "result": "primary only"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WRHC",
+      "primary_channel": null,
+      "comparison_entry": "WRHC",
+      "comparison_channel": null,
+      "primary_id": "wrhc",
+      "comparison_id": "wrhc",
+      "primary_description": "Spanish news/talk",
+      "comparison_description": "Hispanic",
+      "primary_khz": 1550,
+      "comparison_khz": 1550,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WSUA",
+      "primary_channel": null,
+      "comparison_entry": "WSUA",
+      "comparison_channel": null,
+      "primary_id": "wsua",
+      "comparison_id": "wsua",
+      "primary_description": "Spanish AC",
+      "comparison_description": "Hispanic",
+      "primary_khz": 1260,
+      "comparison_khz": 1260,
+      "result": "agreement"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WVCG",
+      "primary_channel": null,
+      "comparison_entry": "WVCG",
+      "comparison_channel": null,
+      "primary_id": "wvcg",
+      "comparison_id": null,
+      "primary_description": "Religion",
+      "comparison_description": "Unclear",
+      "primary_khz": 1080,
+      "comparison_khz": 1060,
+      "result": "frequency conflict"
+    },
+    {
+      "id": "am-change",
+      "primary_entry": "WWNN",
+      "primary_channel": null,
+      "comparison_entry": "WWNN",
+      "comparison_channel": null,
+      "primary_id": "wwnn",
+      "comparison_id": "wwnn",
+      "primary_description": "Talk",
+      "comparison_description": "Talk",
+      "primary_khz": 980,
+      "comparison_khz": 980,
+      "result": "agreement"
     },
     {
       "id": "miami-1988",
@@ -3737,6 +5657,22 @@ const census = {
       "comparison_id": "wpec",
       "primary_description": null,
       "comparison_description": "ABC, West Palm Beach",
+      "primary_khz": null,
+      "comparison_khz": null,
+      "result": "comparison only"
+    },
+    {
+      "id": "miami-1988",
+      "primary_entry": null,
+      "primary_channel": null,
+      "comparison_entry": "WPTV-TV",
+      "comparison_channel": 5,
+      "primary_id": null,
+      "comparison_id": "wptv",
+      "primary_description": null,
+      "comparison_description": "NBC, Palm Beach",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "comparison only"
     },
     {
@@ -3749,6 +5685,8 @@ const census = {
       "comparison_id": null,
       "primary_description": null,
       "comparison_description": null,
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "primary only"
     },
     {
@@ -3761,6 +5699,8 @@ const census = {
       "comparison_id": "wcix",
       "primary_description": null,
       "comparison_description": "Independent",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3773,6 +5713,8 @@ const census = {
       "comparison_id": null,
       "primary_description": null,
       "comparison_description": null,
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "primary only"
     },
     {
@@ -3785,6 +5727,8 @@ const census = {
       "comparison_id": null,
       "primary_description": null,
       "comparison_description": null,
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "primary only"
     },
     {
@@ -3797,6 +5741,8 @@ const census = {
       "comparison_id": "wltv",
       "primary_description": null,
       "comparison_description": "Spanish",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3809,6 +5755,8 @@ const census = {
       "comparison_id": "wplg",
       "primary_description": null,
       "comparison_description": "ABC",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3821,6 +5769,8 @@ const census = {
       "comparison_id": "wscv",
       "primary_description": null,
       "comparison_description": "Spanish",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3833,6 +5783,8 @@ const census = {
       "comparison_id": "wsvn",
       "primary_description": null,
       "comparison_description": "NBC",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3845,6 +5797,8 @@ const census = {
       "comparison_id": "wtvj",
       "primary_description": null,
       "comparison_description": "CBS",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3857,6 +5811,8 @@ const census = {
       "comparison_id": "wpbf",
       "primary_description": null,
       "comparison_description": "ABC, Palm Beach Gardens",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "comparison only"
     },
     {
@@ -3869,6 +5825,8 @@ const census = {
       "comparison_id": "wcix",
       "primary_description": "Independent",
       "comparison_description": "CBS",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3881,6 +5839,8 @@ const census = {
       "comparison_id": "wltv",
       "primary_description": "Spanish",
       "comparison_description": "Spanish",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3893,6 +5853,8 @@ const census = {
       "comparison_id": "wpec",
       "primary_description": "ABC, West Palm Beach",
       "comparison_description": "CBS, West Palm Beach",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3905,6 +5867,8 @@ const census = {
       "comparison_id": "wplg",
       "primary_description": "ABC",
       "comparison_description": "ABC",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3917,6 +5881,8 @@ const census = {
       "comparison_id": "wptv",
       "primary_description": "NBC, Palm Beach",
       "comparison_description": "NBC, Palm Beach",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3929,6 +5895,8 @@ const census = {
       "comparison_id": "wscv",
       "primary_description": "Spanish",
       "comparison_description": "Spanish",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3941,6 +5909,8 @@ const census = {
       "comparison_id": "wsvn",
       "primary_description": "NBC",
       "comparison_description": "Independent",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     },
     {
@@ -3953,6 +5923,8 @@ const census = {
       "comparison_id": "wtvj",
       "primary_description": "CBS",
       "comparison_description": "NBC",
+      "primary_khz": null,
+      "comparison_khz": null,
       "result": "agreement"
     }
   ]

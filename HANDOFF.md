@@ -37,3 +37,5 @@ December 19 census checkpoint. The first bounded 1988 reconciliation is in data/
 Florida update. Inspect data/florida_1989.sql and SELECT * FROM reported_slots. Verify WSVN Fox carriage using dated program listings. Independently check Palm Beach rank 54 from the 1988 Factbook before enumerating its roster. The local Dolphins guide scans are cached under runs/team88.pdf and runs/team89.pdf and excluded from Git.
 
 The two Florida press and radio snapshots are in data/florida_contacts.sql. Join directory_item to census_member on (frame_id, entry_key), group by source_id and row_no to reconstruct contacts, and read directory_dispute before using matched counts. Check WQBA and other frequencies independently. Preserve repeated stale labels.
+
+December 19 radio update. Rebuild the site, then run python -m pipelines.check_census_ui with Playwright and Edge for desktop and phone checks. Inspect data/miami_radio.sql. Check the original winter 1989 scan for WVCG before resolving its frequency. Confirm the American Radio owner and network legend before converting codes into relationships. Next separate the Dolphins distribution table from station addresses.

@@ -1,0 +1,61 @@
+"""Optional browser smoke test. Run python -m pipelines.check_census_ui with Playwright and Edge."""
+import json
+import sqlite3
+from contextlib import closing
+
+from playwright.sync_api import sync_playwright
+
+from pipelines import census
+
+
+def check(browser, db, width):
+    page = browser.new_page(viewport={"width": width, "height": 900})
+    errors = []
+    page.on("pageerror", lambda exc: errors.append(str(exc)))
+    page.set_default_timeout(5000)
+    page.goto((census.ROOT / "index.html").as_uri())
+    page.get_by_text("Historical media census").click()
+
+    def compare_directory(year, medium="", documented=False):
+        expected = db.execute("""
+            SELECT count(DISTINCT outlet_id) FROM media_presence p JOIN media_entity e ON e.id=p.outlet_id
+            WHERE ? BETWEEN first_year AND last_year AND (?='' OR medium=?)
+                  AND (NOT ? OR status='documented')
+        """, (year, medium, medium, documented)).fetchone()[0]
+        assert page.locator("#directory article").count() == expected
+        assert page.evaluate("document.documentElement.scrollWidth") <= width
+
+    compare_directory(1988)
+    total = db.execute("SELECT count(*) FROM station_crosswalk").fetchone()[0]
+    assert page.locator("#comparisons tbody tr").count() == total
+    page.locator('button[data-year="1972"]').click()
+    compare_directory(1972)
+    page.locator('button[data-year="1989"]').click()
+    page.select_option("#quality", "documented")
+    compare_directory(1989, documented=True)
+    page.select_option("#medium", "radio")
+    compare_directory(1989, "radio", True)
+    assert "1140 kHz AM" in page.locator("#directory").inner_text()
+    assert page.locator("#frames").get_by_text("This title ceased", exact=False).count() == 2
+    conflict = page.locator("#comparisons details").filter(has_text="WVCG (1060)").filter(
+        has_text="WVCG (1080)")
+    conflict.locator("summary").click()
+    assert "frequency conflict" in conflict.inner_text()
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
+    with page.expect_download() as event:
+        page.locator("#download").click()
+    assert json.loads(event.value.path().read_bytes()) == census.dataset(db)
+    assert not errors, errors
+    print(f"{width}px verified directory, {total} comparison rows and complete export")
+    page.close()
+
+
+if __name__ == "__main__":
+    with closing(sqlite3.connect(":memory:")) as db, sync_playwright() as p:
+        census.load(db)
+        browser = p.chromium.launch(channel="msedge", headless=True)
+        try:
+            for width in (390, 1280):
+                check(browser, db, width)
+        finally:
+            browser.close()

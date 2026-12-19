@@ -68,7 +68,10 @@ function render() {
     for (const member of census.census_member.filter(m => m.entity_id === entity.id &&
         sources.get(m.source_id).published === String(year))) {
       const listing = census.directory_item.find(i => i.frame_id === member.frame_id && i.entry_key === member.entry_key);
-      if (listing?.frequency_khz) add(body, 'div', listing.frequency_khz + ' kHz AM / ' + listing.descriptor);
+      if (listing?.frequency_khz) {
+        const line = add(body, 'div', listing.frequency_khz + ' kHz AM / ' + listing.descriptor);
+        cite(line, listing.source_id);
+      }
     }
     const relations = census.media_link.filter(r => r.subject_id === entity.id && visible(r));
     for (const relation of relations) {
@@ -178,11 +181,16 @@ function compareRosters(comparison) {
   const primary = frames.get(comparison.primary_frame);
   const secondary = frames.get(comparison.comparison_frame);
   const rows = census.station_crosswalk.filter(row => row.id === comparison.id);
-  add(container, 'h3', primary.snapshot + ' / ' + secondary.snapshot);
+  const radio = primary.medium === 'radio';
+  const field = radio ? '_khz' : '_channel';
+  const unit = radio ? 'frequency' : 'channel';
+  add(container, 'h3', (radio ? 'AM radio' : 'Television') + ' / ' + primary.snapshot + ' / ' + secondary.snapshot);
   const matches = rows.filter(row => row.result === 'agreement').length;
-  add(container, 'strong', matches + ' of ' + primary.expected + ' primary entries match by call sign and channel.');
+  add(container, 'strong', matches + ' of ' + primary.expected + ' primary entries match by call sign, identity and ' + unit + '.');
   add(container, 'p', comparison.interpretation);
-  const table = add(add(container, 'div'), 'table');
+  const details = add(container, 'details');
+  add(details, 'summary', 'Compare ' + rows.length + ' station rows');
+  const table = add(add(details, 'div'), 'table');
   table.parentNode.className = 'scroll';
   const header = table.createTHead().insertRow();
   for (const label of [primary.label, secondary.label, 'Comparison']) add(header, 'th', label);
@@ -191,13 +199,15 @@ function compareRosters(comparison) {
     const tr = body.insertRow();
     for (const side of ['primary', 'comparison']) {
       const key = row[side + '_entry'];
-      const value = key ? key + ' (' + row[side + '_channel'] + ')' : 'Absent from list';
+      const value = key ? key + ' (' + row[side + field] + ')' : 'Absent from list';
       const cell = add(tr, side === 'primary' ? 'th' : 'td', value);
       if (row[side + '_description']) add(cell, 'small', row[side + '_description']);
     }
     add(tr, 'td', row.result);
   }
-  add(container, 'small', 'Numbers in parentheses are channels. Matching ignores a terminal -TV suffix. Absence applies only to the named list.');
+  add(details, 'small', radio
+    ? 'AM frequencies in kHz. A frequency conflict can reflect transcription error. Absence applies only to the named list.'
+    : 'Numbers in parentheses are channels. Matching ignores a terminal -TV suffix. Absence applies only to the named list.');
   cite(container, primary.source_id);
   cite(container, secondary.source_id);
 }

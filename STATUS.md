@@ -22,3 +22,5 @@ December 19. Miami crosswalk completed at edition precision. Query station_cross
 December 19. Compared scans from both Dolphins directories, verified WTVJ and WCIX after the change, and linked three reported January 1989 program slots. See station_crosswalk and reported_slots. No new individual episode counts.
 
 December 19. Two Florida contact panels add 32 dated names, including two disputed Evening Times records. The 1988 census view now represents 24 distinct outlets across media and the 1989 view represents 22. Counts reflect changing source coverage. The two wire services remain outside the outlet count.
+
+December 19 radio expansion. Both five-station sports lists match completely by AM frequency, call and reviewed identity within Miami AM directory blocks of 16 and 15 respectively. Fourteen stations align across winter editions. WVCG conflicts and WRBD is missing from the second block. The directory now shows 35 outlets for 1988 and 31 for 1989. The mix of sources changes by year.

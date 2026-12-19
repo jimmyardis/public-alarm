@@ -30,7 +30,7 @@ INSERT INTO station_listing VALUES
 ('fl-team88','WCIX-TV',6,'Independent'),('fl-team88','WLTV-TV',23,'Spanish'),('fl-team88','WSCV-TV',51,'Spanish'),
 ('fl-team88','WPTV-TV',5,'NBC, Palm Beach'),('fl-team88','WPEC-TV',12,'ABC, West Palm Beach');
 INSERT INTO media_presence
-SELECT entity_id,'mia','serves',1988,1988,'fact88','documented'
+SELECT entity_id,'mia','listed_in_market',1988,1988,'fact88','documented'
 FROM census_member WHERE frame_id='mia-fact88' AND entity_id NOT IN ('wtvj','wcix','wsvn');
 INSERT INTO media_identity
 SELECT 'fact88-' || entity_id,entity_id,'directory call sign',entry_key,1988,1988,'fact88'
